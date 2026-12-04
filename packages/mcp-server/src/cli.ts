@@ -17,12 +17,12 @@ function printHelp() {
 ديزاينيشن AI (Designition AI) — Font & Writing Motion CLI (${getAllFonts().length} fonts, ${getEffectsData().length} effects)
 
 Usage:
-  khatt-ai search <query> [--arabic]
-  khatt-ai recommend <useCase> [--arabic]
-  khatt-ai css <fontIdOrName>
-  khatt-ai effects [queryOrCategory]
-  khatt-ai motion <word> [--effect match-cut-classic] [--font rakkas] [--duration 5]
-  khatt-ai stats
+  designition-ai search <query> [--arabic]
+  designition-ai recommend <useCase> [--arabic]
+  designition-ai css <fontIdOrName>
+  designition-ai effects [queryOrCategory]
+  designition-ai motion <word> [--effect match-cut-classic] [--font rakkas] [--duration 5]
+  designition-ai stats
 `);
 }
 
@@ -63,7 +63,7 @@ if (command === 'search') {
   const effect = getFlag('--effect', 'match-cut-classic');
   const font = getFlag('--font', 'rakkas');
   const duration = getFlag('--duration', '5');
-  const studioUrl = `https://masarvx123-design.github.io/khatt-ai/?studio=1&word=${encodeURIComponent(word)}&effect=${encodeURIComponent(effect)}&font=${encodeURIComponent(font)}&duration=${duration}&autoExport=1`;
+  const studioUrl = `https://masarvx123-design.github.io/designition-ai/?studio=1&word=${encodeURIComponent(word)}&effect=${encodeURIComponent(effect)}&font=${encodeURIComponent(font)}&duration=${duration}&autoExport=1`;
   console.log(JSON.stringify({ word, effect, font, duration: Number(duration), studioUrl }, null, 2));
 } else if (command === 'stats') {
   const all = getAllFonts();

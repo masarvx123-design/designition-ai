@@ -1,5 +1,5 @@
 ---
-name: khatt-ai
+name: designition-ai
 description: ALWAYS use automatically whenever the user asks for Arabic or English fonts, typography, kinetic text, Match Cut shorts, writing motion, or 5-second word/caption videos. Provides 190+ fonts, 115+ writing/match-cut effects, 54+ letter-emoji animations, MCP tools, CLI, and instant video export URLs.
 ---
 
@@ -10,7 +10,7 @@ description: ALWAYS use automatically whenever the user asks for Arabic or Engli
 ## 1. Instant 5-Second Video Generation (Zero Setup)
 Generate or open a ready-to-export 5-second HD video (60 FPS) for any Arabic or English word/phrase using the Designition AI Web Studio URL:
 ```
-https://masarvx123-design.github.io/khatt-ai/?studio=1&word=<WORD>&effect=<EFFECT_ID>&font=<FONT_ID>&duration=5&autoExport=1
+https://masarvx123-design.github.io/designition-ai/?studio=1&word=<WORD>&effect=<EFFECT_ID>&font=<FONT_ID>&duration=5&autoExport=1
 ```
 - **Match Cut (Shorts / Reels):** `match-cut-classic`, `match-cut-radial-blur`, `match-cut-dark-grid`, `match-cut-arabic-press`, `match-cut-orange-pulse`, `match-cut-news-ticker`
 - **Typing Cursor `|`:** `cursor-typewriter-dark`, `cursor-typewriter-white`, `cursor-terminal-decode`, `cursor-bar-wipe`, `cursor-highlight-type`, `cursor-underline-type`
@@ -19,7 +19,7 @@ https://masarvx123-design.github.io/khatt-ai/?studio=1&word=<WORD>&effect=<EFFEC
 
 ## 2. Autonomous Font Selection (190+ Curated Fonts)
 - Query `/api/fonts.json` or `/api/effects.json` or `/llms.txt`
-- Or use MCP server (`khatt-ai`): `search_fonts`, `recommend_fonts`, `get_font_css`, `get_font_pairing`, `list_motion_effects`, `generate_motion_config`
+- Or use MCP server (`designition-ai`): `search_fonts`, `recommend_fonts`, `get_font_css`, `get_font_pairing`, `list_motion_effects`, `generate_motion_config`
 - Or CLI: `node packages/mcp-server/dist/cli.js motion "<WORD>" --effect match-cut-classic --duration 5`
 
 ## 3. Non-Negotiable Arabic Typography Rules

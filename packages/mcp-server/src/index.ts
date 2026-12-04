@@ -14,7 +14,7 @@ function getEffectsData(): Array<{ id: string; nameAr: string; nameEn: string; c
 }
 
 const server = new McpServer({
-  name: 'khatt-ai',
+  name: 'designition-ai',
   version: '2.0.0',
 });
 
@@ -230,7 +230,7 @@ server.tool(
     autoExport: z.boolean().optional().describe('Set true to trigger automatic download when opened'),
   },
   async ({ word, effectId = 'match-cut-classic', fontId = 'rakkas', duration = 5, autoExport = true }) => {
-    const studioUrl = `https://masarvx123-design.github.io/khatt-ai/?studio=1&word=${encodeURIComponent(word)}&effect=${encodeURIComponent(effectId)}&font=${encodeURIComponent(fontId)}&duration=${duration}&autoExport=${autoExport ? '1' : '0'}`;
+    const studioUrl = `https://masarvx123-design.github.io/designition-ai/?studio=1&word=${encodeURIComponent(word)}&effect=${encodeURIComponent(effectId)}&font=${encodeURIComponent(fontId)}&duration=${duration}&autoExport=${autoExport ? '1' : '0'}`;
     return {
       content: [
         {

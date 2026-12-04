@@ -20,6 +20,6 @@ Popular Effect IDs:
 - `ink-pen-draw`, `marker-highlight-swipe`, `circle-sketch-loop`, `spring-pop`, `word-rise-rtl`, `chromatic-split`
 
 ## Quick Usage for AI Agents
-1. Fetch `/api/fonts.json` and `/api/effects.json` or use the `khatt-ai` MCP server.
+1. Fetch `/api/fonts.json` and `/api/effects.json` or use the `designition-ai` MCP server.
 2. Call `list_motion_effects` or `generate_motion_config` to build a 5s video config for any Arabic/English word.
 3. Inject `htmlLink` into `<head>` or `cssImport` into CSS, and apply `cssRule`.

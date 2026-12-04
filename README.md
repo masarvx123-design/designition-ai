@@ -1,6 +1,6 @@
 # ديزاينيشن AI (Designition AI) — مكتبة الخطوط واستوديو الكتابة الحركية والفيديو
 
-### 🚀 [اضغط هنا لتجربة الموقع مباشرة (Live Demo)](https://masarvx123-design.github.io/khatt-ai/)
+### 🚀 [اضغط هنا لتجربة الموقع مباشرة (Live Demo)](https://masarvx123-design.github.io/designition-ai/)
 > **125+ curated Arabic & English fonts + 110+ Writing Motion & Match-Cut Video Effects** in a crisp white & orange (`#FF5500`) RTL-first web studio + AI-native toolkit (MCP Server, CLI, `llms.txt`, JSON API, OpenAPI 3.1).
 
 ---
@@ -11,7 +11,7 @@
 - **أكثر من 125 خطاً حقيقياً (Arabic & English):** خطوط عربية (نسخ، كوفي، رقعة، حديث، عناوين) وخطوط عالمية (Sans, Serif, Mono, Display).
 - **تشغيل تلقائي للذكاء الاصطناعي (AI-Native):**
   - رابط مباشر للتوليد التلقائي: `/?studio=1&word=مسار&effect=match-cut-classic&duration=5&autoExport=1`
-  - **MCP Server (`khatt-ai-mcp`):** مع أدوات `search_fonts`, `recommend_fonts`, `get_font_css`, `get_font_pairing`, `list_motion_effects`, `generate_motion_config`.
+  - **MCP Server (`designition-ai-mcp`):** مع أدوات `search_fonts`, `recommend_fonts`, `get_font_css`, `get_font_pairing`, `list_motion_effects`, `generate_motion_config`.
   - **واجهة CLI:** `node packages/mcp-server/dist/cli.js motion "مسار" --effect match-cut-classic --duration 5`.
 
 ---

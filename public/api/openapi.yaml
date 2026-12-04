@@ -5,7 +5,7 @@ info:
   description: >
     Query 190+ curated Arabic and English fonts and 216+ writing motion / match-cut video effects.
 servers:
-  - url: https://masarvx123-design.github.io/khatt-ai
+  - url: https://masarvx123-design.github.io/designition-ai
     description: Designition AI GitHub Pages deployment
 paths:
   /api/fonts.json:

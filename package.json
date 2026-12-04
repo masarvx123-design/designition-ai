@@ -1,8 +1,8 @@
 {
-  "name": "khatt-ai",
+  "name": "designition-ai",
   "version": "2.0.0",
   "private": false,
-  "description": "خَطّ AI (Khatt AI) — Open-source Arabic & English Font Library (125+ fonts) & 100+ Writing Motion / Match-Cut Video Studio built for humans and AI agents (Antigravity, Claude, ChatGPT, Cursor, Copilot).",
+  "description": "ديزاينيشن AI (Khatt AI) — Open-source Arabic & English Font Library (125+ fonts) & 100+ Writing Motion / Match-Cut Video Studio built for humans and AI agents (Antigravity, Claude, ChatGPT, Cursor, Copilot).",
   "type": "module",
   "scripts": {
     "dev": "vite",

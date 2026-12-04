@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "khatt-ai": {
+    "designition-ai": {
       "command": "node",
       "args": ["packages/mcp-server/dist/index.js"]
     }

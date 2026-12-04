@@ -57,7 +57,7 @@ export function Header({
           <div className="flex flex-col">
             <div className="flex items-center gap-1.5">
               <span className="text-xl font-extrabold tracking-tight text-slate-900 dark:text-white">
-                خَطّ
+                ديزاينيشن
               </span>
               <span className="inline-flex items-center gap-0.5 rounded-full bg-[#FF5500] px-2 py-0.5 text-[10px] font-bold text-white">
                 <Sparkles className="h-2.5 w-2.5" />
@@ -66,10 +66,10 @@ export function Header({
             </div>
             <div className="flex items-center gap-1.5 text-[11px] text-slate-500 dark:text-slate-400">
               <span dir="ltr" className="font-semibold tracking-wider text-[#FF5500]">
-                Designition AI
+                DESIGNITION AI
               </span>
               <span>•</span>
-              <span>{totalFonts}+ خطاً • +100 حركة كتابة</span>
+              <span>{totalFonts}+ خطاً • +216 حركة • 50 صوتاً</span>
             </div>
           </div>
         </div>

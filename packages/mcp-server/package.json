@@ -1,12 +1,12 @@
 {
-  "name": "khatt-ai-mcp",
+  "name": "designition-ai-mcp",
   "version": "2.0.0",
-  "description": "MCP Server & CLI for خَطّ AI (Khatt AI) — 125+ Arabic & English fonts + 110+ Writing Motion & Match-Cut video effects.",
+  "description": "MCP Server & CLI for ديزاينيشن AI (Khatt AI) — 125+ Arabic & English fonts + 110+ Writing Motion & Match-Cut video effects.",
   "type": "module",
   "main": "dist/index.js",
   "bin": {
-    "khatt-ai": "dist/cli.js",
-    "khatt-ai-mcp": "dist/index.js"
+    "designition-ai": "dist/cli.js",
+    "designition-ai-mcp": "dist/index.js"
   },
   "scripts": {
     "build": "tsc && node -e \"const fs=require('fs'); fs.copyFileSync('src/fonts-data.json','dist/fonts-data.json'); fs.copyFileSync('src/effects-data.json','dist/effects-data.json');\""
