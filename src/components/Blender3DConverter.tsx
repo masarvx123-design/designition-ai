@@ -7,12 +7,13 @@ import { loadGoogleFont } from '../utils/fontLoader';
 import {
   build3DMeshGroup,
   BUILTIN_SVG_LOGOS,
+  ColoredShape,
   exportGroupToGLB,
   exportGroupToOBJ,
   exportGroupToSTL,
   generateBlenderPythonScript,
   imageTo3DShapes,
-  svgTo3DShapes,
+  svgTo3DColoredShapes,
   textTo3DShapes,
 } from '../utils/mesh3dConverter';
 
@@ -61,6 +62,7 @@ export function Blender3DConverter({
   const [imageDataUrl, setImageDataUrl] = useState<string>('');
   const [imgThreshold, setImgThreshold] = useState(140);
   const [imgInvert, setImgInvert] = useState(false);
+  const [preserveColors, setPreserveColors] = useState(true);
 
   useEffect(() => {
     if (initialText) {
@@ -187,7 +189,7 @@ export function Blender3DConverter({
     const scene = sceneRef.current;
     if (!scene) return;
 
-    const applyShapes = (shapes: THREE.Shape[], flipY: boolean) => {
+    const applyShapes = (shapes: THREE.Shape[] | ColoredShape[], flipY: boolean) => {
       if (cancelled || !sceneRef.current) return;
       if (currentGroupRef.current) {
         sceneRef.current.remove(currentGroupRef.current);
@@ -209,6 +211,8 @@ export function Blender3DConverter({
           roughness: activeMat.roughness,
           emissive: activeMat.emissive,
           emissiveIntensity: activeMat.emissiveIntensity,
+          preserveColors,
+          textureDataUrl: mode === 'image' ? imageDataUrl : undefined,
         },
         flipY
       );
@@ -225,7 +229,7 @@ export function Blender3DConverter({
       );
       applyShapes(shapes, false);
     } else if (mode === 'svg') {
-      applyShapes(svgTo3DShapes(svgCode), true);
+      applyShapes(svgTo3DColoredShapes(svgCode), true);
     } else if (mode === 'image' && imageDataUrl) {
       imageTo3DShapes(imageDataUrl, imgThreshold, imgInvert).then((shapes) => {
         applyShapes(shapes, false);
@@ -235,7 +239,7 @@ export function Blender3DConverter({
     return () => {
       cancelled = true;
     };
-  }, [mode, text, svgCode, imageDataUrl, imgThreshold, imgInvert, selectedFont, depth, bevel, customColor, activeMat, fontReadyTick]);
+  }, [mode, text, svgCode, imageDataUrl, imgThreshold, imgInvert, preserveColors, selectedFont, depth, bevel, customColor, activeMat, fontReadyTick]);
 
   const handleLogoUpload = async (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
@@ -437,6 +441,15 @@ export function Blender3DConverter({
                     }`}
                   >
                     عكس التحديد
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setPreserveColors((v) => !v)}
+                    className={`rounded-lg px-2.5 py-1 font-bold transition ${
+                      preserveColors ? 'bg-[#FF5500] text-white' : 'bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-200'
+                    }`}
+                  >
+                    ألوان الصورة الأصلية
                   </button>
                 </div>
               )}

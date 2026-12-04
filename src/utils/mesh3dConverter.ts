@@ -4,6 +4,11 @@ import { GLTFExporter } from 'three/examples/jsm/exporters/GLTFExporter.js';
 import { OBJExporter } from 'three/examples/jsm/exporters/OBJExporter.js';
 import { STLExporter } from 'three/examples/jsm/exporters/STLExporter.js';
 
+export interface ColoredShape {
+  shape: THREE.Shape;
+  color?: string;
+}
+
 export interface Mesh3DOptions {
   depth: number;
   bevelThickness: number;
@@ -14,6 +19,8 @@ export interface Mesh3DOptions {
   roughness: number;
   emissive?: string;
   emissiveIntensity?: number;
+  preserveColors?: boolean;
+  textureDataUrl?: string;
 }
 
 export const BUILTIN_SVG_LOGOS: { id: string; nameAr: string; svg: string }[] = [
@@ -158,8 +165,8 @@ function traceBinaryContours(grid: Uint8Array, w: number, h: number): [number, n
         } while ((cx !== x || cy !== y) && steps < maxSteps);
 
         if (poly.length >= 6) {
-          const simplified = simplifyPoints(poly, 0.9);
-          if (simplified.length >= 3 && Math.abs(polygonArea(simplified)) > 16) {
+          const simplified = simplifyPoints(poly, 0.45);
+          if (simplified.length >= 3 && Math.abs(polygonArea(simplified)) > 12) {
             contours.push(simplified);
           }
         }
@@ -275,7 +282,7 @@ export async function imageTo3DShapes(
     el.src = dataUrl;
   });
 
-  const maxDim = 480;
+  const maxDim = 760;
   const scale = Math.min(1, maxDim / Math.max(img.width || 1, img.height || 1));
   const w = Math.max(32, Math.round(img.width * scale));
   const h = Math.max(32, Math.round(img.height * scale));
@@ -353,25 +360,41 @@ export async function imageTo3DShapes(
   return shapes;
 }
 
+export function svgTo3DColoredShapes(svgMarkup: string): ColoredShape[] {
+  const loader = new SVGLoader();
+  const data = loader.parse(svgMarkup);
+  const items: ColoredShape[] = [];
+
+  for (const path of data.paths) {
+    const styleObj = path.userData?.style as { fill?: string } | undefined;
+    const fillHex =
+      path.color && styleObj?.fill !== 'none'
+        ? `#${path.color.getHexString()}`
+        : undefined;
+    const subShapes = SVGLoader.createShapes(path);
+    for (const s of subShapes) {
+      items.push({ shape: s, color: fillHex });
+    }
+  }
+  return items;
+}
+
 /**
- * Builds a centered, normalized 3D Mesh Group ready for Three.js viewport & Blender export
+ * Builds a centered, normalized 3D Mesh Group ready for Three.js viewport & Blender export.
+ * Supports exact pixel-accurate UV texture mapping for PNG/JPG logos and per-path colors for SVG!
  */
 export function build3DMeshGroup(
-  shapes: THREE.Shape[],
+  shapesInput: THREE.Shape[] | ColoredShape[],
   opts: Mesh3DOptions,
   flipY = false
 ): THREE.Group {
   const group = new THREE.Group();
   group.name = 'KhattAI_3D_Object';
-  if (shapes.length === 0) return group;
+  if (shapesInput.length === 0) return group;
 
-  const material = new THREE.MeshStandardMaterial({
-    color: new THREE.Color(opts.color),
-    metalness: opts.metalness,
-    roughness: opts.roughness,
-    emissive: opts.emissive ? new THREE.Color(opts.emissive) : new THREE.Color('#000000'),
-    emissiveIntensity: opts.emissiveIntensity ?? 0,
-  });
+  const items: ColoredShape[] = shapesInput.map((item) =>
+    item instanceof THREE.Shape ? { shape: item } : item
+  );
 
   const extrudeSettings: THREE.ExtrudeGeometryOptions = {
     depth: opts.depth,
@@ -379,22 +402,57 @@ export function build3DMeshGroup(
     bevelThickness: opts.bevelThickness,
     bevelSize: opts.bevelSize,
     bevelSegments: opts.bevelSegments,
-    curveSegments: 8,
+    curveSegments: 16,
   };
 
-  for (let i = 0; i < shapes.length; i++) {
-    const geom = new THREE.ExtrudeGeometry(shapes[i], extrudeSettings);
+  let frontTexture: THREE.Texture | null = null;
+  if (opts.preserveColors && opts.textureDataUrl) {
+    frontTexture = new THREE.TextureLoader().load(opts.textureDataUrl);
+    frontTexture.colorSpace = THREE.SRGBColorSpace;
+    frontTexture.needsUpdate = true;
+  }
+
+  const defaultMaterial = new THREE.MeshStandardMaterial({
+    color: new THREE.Color(opts.color),
+    metalness: opts.metalness,
+    roughness: opts.roughness,
+    emissive: opts.emissive ? new THREE.Color(opts.emissive) : new THREE.Color('#000000'),
+    emissiveIntensity: opts.emissiveIntensity ?? 0,
+  });
+
+  const texturedFrontMat = frontTexture
+    ? new THREE.MeshStandardMaterial({
+        map: frontTexture,
+        metalness: 0.08,
+        roughness: 0.35,
+      })
+    : null;
+
+  for (let i = 0; i < items.length; i++) {
+    const { shape, color } = items[i];
+    const geom = new THREE.ExtrudeGeometry(shape, extrudeSettings);
     if (flipY) {
       geom.scale(1, -1, 1);
     }
-    const mesh = new THREE.Mesh(geom, material);
+
+    let mat: THREE.Material | THREE.Material[] = defaultMaterial;
+    if (texturedFrontMat) {
+      mat = [texturedFrontMat, defaultMaterial];
+    } else if (opts.preserveColors && color) {
+      mat = new THREE.MeshStandardMaterial({
+        color: new THREE.Color(color),
+        metalness: opts.metalness,
+        roughness: opts.roughness,
+      });
+    }
+
+    const mesh = new THREE.Mesh(geom, mat);
     mesh.name = `Khatt_Part_${i + 1}`;
     mesh.castShadow = true;
     mesh.receiveShadow = true;
     group.add(mesh);
   }
 
-  // Normalize scale and center at origin (0, 0, 0)
   const box = new THREE.Box3().setFromObject(group);
   const size = new THREE.Vector3();
   const center = new THREE.Vector3();
@@ -406,6 +464,16 @@ export function build3DMeshGroup(
 
   for (const child of group.children) {
     const m = child as THREE.Mesh;
+    const pos = m.geometry.attributes.position;
+    if (texturedFrontMat && pos && m.geometry.attributes.uv) {
+      const uv = m.geometry.attributes.uv;
+      for (let k = 0; k < pos.count; k++) {
+        const u = (pos.getX(k) - box.min.x) / Math.max(1e-5, size.x);
+        const v = (pos.getY(k) - box.min.y) / Math.max(1e-5, size.y);
+        uv.setXY(k, u, v);
+      }
+      uv.needsUpdate = true;
+    }
     m.geometry.translate(-center.x, -center.y, -center.z);
     m.geometry.scale(targetScale, targetScale, targetScale);
   }
