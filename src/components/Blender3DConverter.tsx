@@ -1,9 +1,14 @@
-import { Box, Code2, Download, RotateCw, Sparkles, Upload } from 'lucide-react';
+import { Box, Brain, Code2, Download, KeyRound, RotateCw, Sparkles, Upload } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import * as THREE from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import { FONTS_CATALOG, FontEntry } from '../../data/fonts';
 import { loadGoogleFont } from '../utils/fontLoader';
+import {
+  analyzeLogoWithGeminiBrain,
+  loadGeminiKeys,
+  saveGeminiKeys,
+} from '../utils/geminiVisionHelper';
 import {
   build3DMeshGroup,
   BUILTIN_SVG_LOGOS,
@@ -60,9 +65,19 @@ export function Blender3DConverter({
   const [selectedFontId, setSelectedFontId] = useState(initialFontId);
   const [svgCode, setSvgCode] = useState(BUILTIN_SVG_LOGOS[0].svg);
   const [imageDataUrl, setImageDataUrl] = useState<string>('');
+  const [backImage, setBackImage] = useState<string>('');
+  const [rightImage, setRightImage] = useState<string>('');
+  const [leftImage, setLeftImage] = useState<string>('');
   const [imgThreshold, setImgThreshold] = useState(140);
   const [imgInvert, setImgInvert] = useState(false);
   const [preserveColors, setPreserveColors] = useState(true);
+
+  // Gemini AI Brain (4 keys in localStorage — AI thinks & tunes parameters, local engine cuts)
+  const [aiPrompt, setAiPrompt] = useState('');
+  const [aiLoading, setAiLoading] = useState(false);
+  const [aiStatusMsg, setAiStatusMsg] = useState<string | null>(null);
+  const [showKeysBox, setShowKeysBox] = useState(false);
+  const [geminiKeys, setGeminiKeys] = useState<string[]>(() => loadGeminiKeys());
 
   useEffect(() => {
     if (initialText) {
@@ -219,6 +234,15 @@ export function Blender3DConverter({
           textureDataUrl: mode === 'image' ? imageDataUrl : undefined,
           textureWidth: texDims?.w,
           textureHeight: texDims?.h,
+          sideTextures:
+            mode === 'image'
+              ? {
+                  front: imageDataUrl || undefined,
+                  back: backImage || undefined,
+                  right: rightImage || undefined,
+                  left: leftImage || undefined,
+                }
+              : undefined,
         },
         flipY
       );
@@ -245,7 +269,48 @@ export function Blender3DConverter({
     return () => {
       cancelled = true;
     };
-  }, [mode, text, svgCode, imageDataUrl, imgThreshold, imgInvert, preserveColors, selectedFont, depth, bevel, customColor, activeMat, fontReadyTick]);
+  }, [mode, text, svgCode, imageDataUrl, backImage, rightImage, leftImage, imgThreshold, imgInvert, preserveColors, selectedFont, depth, bevel, customColor, activeMat, fontReadyTick]);
+
+  const handleSideUpload = (setter: (val: string) => void) => (e: React.ChangeEvent<HTMLInputElement>) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      if (typeof reader.result === 'string') {
+        setter(reader.result);
+        setMode('image');
+      }
+    };
+    reader.readAsDataURL(file);
+  };
+
+  const handleRunAiBrain = async () => {
+    const imgs: { label: string; dataUrl: string }[] = [];
+    if (imageDataUrl) imgs.push({ label: 'Front', dataUrl: imageDataUrl });
+    if (backImage) imgs.push({ label: 'Back', dataUrl: backImage });
+    if (rightImage) imgs.push({ label: 'Right', dataUrl: rightImage });
+    if (leftImage) imgs.push({ label: 'Left', dataUrl: leftImage });
+    if (imgs.length === 0) {
+      setAiStatusMsg('ارفع صورة واحدة على الأقل (الأمام) ليحللها الذكاء الاصطناعي.');
+      return;
+    }
+    setAiLoading(true);
+    setAiStatusMsg(null);
+    try {
+      const { plan, usedKeyIndex } = await analyzeLogoWithGeminiBrain(imgs, aiPrompt, geminiKeys);
+      setImgThreshold(plan.threshold);
+      setImgInvert(plan.invert);
+      setDepth(plan.depth);
+      setBevel(plan.bevel);
+      setPreserveColors(plan.preserveColors);
+      setCustomColor(plan.sideColor);
+      setAiStatusMsg(`✓ (مفتاح #${usedKeyIndex + 1}): ${plan.notesAr}`);
+    } catch (err) {
+      setAiStatusMsg(err instanceof Error ? err.message : 'تعذر التحليل');
+    } finally {
+      setAiLoading(false);
+    }
+  };
 
   const handleLogoUpload = async (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
@@ -427,36 +492,133 @@ export function Blender3DConverter({
               </label>
 
               {mode === 'image' && imageDataUrl && (
-                <div className="flex flex-wrap items-center gap-3 rounded-xl border border-orange-200 bg-white p-2.5 text-[11px] dark:border-orange-900/40 dark:bg-[#131622]">
-                  <label className="flex flex-1 items-center gap-2 font-semibold text-slate-600 dark:text-slate-300">
-                    <span>حدة القص ({imgThreshold}):</span>
-                    <input
-                      type="range"
-                      min={30}
-                      max={230}
-                      value={imgThreshold}
-                      onChange={(e) => setImgThreshold(Number(e.target.value))}
-                      className="h-1.5 flex-1 accent-[#FF5500]"
-                    />
-                  </label>
-                  <button
-                    type="button"
-                    onClick={() => setImgInvert((v) => !v)}
-                    className={`rounded-lg px-2.5 py-1 font-bold transition ${
-                      imgInvert ? 'bg-[#FF5500] text-white' : 'bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-200'
-                    }`}
-                  >
-                    عكس التحديد
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => setPreserveColors((v) => !v)}
-                    className={`rounded-lg px-2.5 py-1 font-bold transition ${
-                      preserveColors ? 'bg-[#FF5500] text-white' : 'bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-200'
-                    }`}
-                  >
-                    ألوان الصورة الأصلية
-                  </button>
+                <div className="space-y-2.5">
+                  {/* Multi-View 4 Images Grid (Front / Back / Right / Left) */}
+                  <div className="grid grid-cols-2 gap-1.5 sm:grid-cols-4">
+                    {(
+                      [
+                        ['الأمام (أساسي)', imageDataUrl, setImageDataUrl],
+                        ['الخلف', backImage, setBackImage],
+                        ['اليمين', rightImage, setRightImage],
+                        ['اليسار', leftImage, setLeftImage],
+                      ] as [string, string, (v: string) => void][]
+                    ).map(([label, val, setter]) => (
+                      <label
+                        key={label}
+                        className={`flex cursor-pointer flex-col items-center justify-center rounded-xl border p-2 text-center text-[10px] font-bold transition ${
+                          val
+                            ? 'border-[#FF5500] bg-orange-50/70 text-[#FF5500] dark:bg-orange-950/30'
+                            : 'border-slate-200 bg-white text-slate-500 hover:border-orange-300 dark:border-slate-700 dark:bg-[#131622]'
+                        }`}
+                      >
+                        <span className="truncate">{label}</span>
+                        <span className="mt-0.5 text-[9px] opacity-80">{val ? '✓ مرفوعة' : '+ رفع'}</span>
+                        <input
+                          type="file"
+                          accept=".png,.jpg,.jpeg,.webp,image/*"
+                          onChange={handleSideUpload(setter)}
+                          className="hidden"
+                        />
+                      </label>
+                    ))}
+                  </div>
+
+                  {/* Gemini AI Brain Box */}
+                  <div className="space-y-2 rounded-xl border border-orange-200 bg-white p-2.5 text-[11px] dark:border-orange-900/40 dark:bg-[#131622]">
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="inline-flex items-center gap-1 font-bold text-[#FF5500]">
+                        <Brain className="h-3.5 w-3.5" />
+                        <span>عقل AI لبلندر (يشرح للقص ولا يقص بنفسه)</span>
+                      </span>
+                      <button
+                        type="button"
+                        onClick={() => setShowKeysBox((s) => !s)}
+                        className="inline-flex items-center gap-1 rounded-lg bg-slate-100 px-2 py-0.5 text-[10px] font-bold text-slate-600 hover:text-[#FF5500] dark:bg-slate-800 dark:text-slate-300"
+                      >
+                        <KeyRound className="h-3 w-3" />
+                        <span>مفاتيح AI (4)</span>
+                      </button>
+                    </div>
+
+                    {showKeysBox && (
+                      <div className="grid grid-cols-1 gap-1.5 rounded-lg bg-slate-50 p-2 dark:bg-slate-900">
+                        <span className="text-[10px] text-slate-500">
+                          تُحفظ مفاتيح Gemini محلياً في متصفحك فقط (حتى 4 مفاتيح مع تبديل تلقائي):
+                        </span>
+                        {[0, 1, 2, 3].map((kIdx) => (
+                          <input
+                            key={kIdx}
+                            type="password"
+                            dir="ltr"
+                            value={geminiKeys[kIdx] || ''}
+                            onChange={(e) => {
+                              const next = [...geminiKeys];
+                              next[kIdx] = e.target.value;
+                              setGeminiKeys(next);
+                              saveGeminiKeys(next);
+                            }}
+                            placeholder={`Gemini API Key #${kIdx + 1}`}
+                            className="h-7 rounded border border-slate-200 bg-white px-2 text-[10px] dark:border-slate-700 dark:bg-[#131622]"
+                          />
+                        ))}
+                      </div>
+                    )}
+
+                    <div className="flex gap-1.5">
+                      <input
+                        type="text"
+                        value={aiPrompt}
+                        onChange={(e) => setAiPrompt(e.target.value)}
+                        placeholder="اشرح للـ AI كيف تريد القص والبروز..."
+                        className="h-8 flex-1 rounded-lg border border-slate-200 bg-slate-50 px-2 text-[11px] focus:border-[#FF5500] focus:outline-none dark:border-slate-700 dark:bg-slate-900"
+                      />
+                      <button
+                        type="button"
+                        onClick={handleRunAiBrain}
+                        disabled={aiLoading}
+                        className="inline-flex h-8 shrink-0 items-center gap-1 rounded-lg bg-[#FF5500] px-2.5 text-[11px] font-bold text-white hover:bg-[#E04B00] disabled:opacity-60"
+                      >
+                        <Brain className="h-3.5 w-3.5" />
+                        <span>{aiLoading ? 'يفكر...' : 'ضبط ذكي'}</span>
+                      </button>
+                    </div>
+
+                    {aiStatusMsg && (
+                      <p className="text-[10px] font-semibold text-slate-600 dark:text-slate-300">{aiStatusMsg}</p>
+                    )}
+                  </div>
+
+                  <div className="flex flex-wrap items-center gap-3 rounded-xl border border-orange-200 bg-white p-2.5 text-[11px] dark:border-orange-900/40 dark:bg-[#131622]">
+                    <label className="flex flex-1 items-center gap-2 font-semibold text-slate-600 dark:text-slate-300">
+                      <span>حدة القص ({imgThreshold}):</span>
+                      <input
+                        type="range"
+                        min={30}
+                        max={230}
+                        value={imgThreshold}
+                        onChange={(e) => setImgThreshold(Number(e.target.value))}
+                        className="h-1.5 flex-1 accent-[#FF5500]"
+                      />
+                    </label>
+                    <button
+                      type="button"
+                      onClick={() => setImgInvert((v) => !v)}
+                      className={`rounded-lg px-2.5 py-1 font-bold transition ${
+                        imgInvert ? 'bg-[#FF5500] text-white' : 'bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-200'
+                      }`}
+                    >
+                      عكس التحديد
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => setPreserveColors((v) => !v)}
+                      className={`rounded-lg px-2.5 py-1 font-bold transition ${
+                        preserveColors ? 'bg-[#FF5500] text-white' : 'bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-200'
+                      }`}
+                    >
+                      ألوان الصورة الأصلية
+                    </button>
+                  </div>
                 </div>
               )}
 

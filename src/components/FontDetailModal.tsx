@@ -2,6 +2,7 @@ import { Check, Copy, Download, Image as ImageIcon, Sparkles, Video, Box, X } fr
 import { useEffect, useState } from 'react';
 import { FontEntry, getGoogleFontsCssUrl, getGoogleFontsSpecimenUrl } from '../../data/fonts';
 import { copyToClipboard, loadGoogleFont } from '../utils/fontLoader';
+import { copyAsRichStyledText, getStyledTextVariants } from '../utils/unicodeTextStyler';
 
 interface FontDetailModalProps {
   font: FontEntry | null;
@@ -19,6 +20,7 @@ export function FontDetailModal({ font, previewText, onClose, onConvertToMotion,
   const [customModalText, setCustomModalText] = useState(previewText);
   const [copiedSample, setCopiedSample] = useState(false);
   const [copiedPng, setCopiedPng] = useState(false);
+  const [copiedVariantId, setCopiedVariantId] = useState<string | null>(null);
 
   useEffect(() => {
     setCustomModalText(previewText);
@@ -90,12 +92,14 @@ export function FontDetailModal({ font, previewText, onClose, onConvertToMotion,
       : font.sampleTextEn || 'Khatt AI — Modern Typography System');
 
   const handleCopySample = async () => {
-    const ok = await copyToClipboard(sample);
+    const ok = await copyAsRichStyledText(sample, font.family, font.isArabic);
     if (ok) {
       setCopiedSample(true);
       setTimeout(() => setCopiedSample(false), 1800);
     }
   };
+
+  const styledTextVariants = getStyledTextVariants(sample);
 
   const handleCopyAsTransparentPng = async () => {
     const weight = font.weights.includes(700) ? 700 : font.weights[0] || 400;
@@ -264,6 +268,26 @@ export function FontDetailModal({ font, previewText, onClose, onConvertToMotion,
             className="w-full resize-none rounded-xl border border-slate-200 bg-white px-3 py-2 text-2xl leading-relaxed text-slate-900 focus:border-orange-500 focus:outline-none dark:border-slate-800 dark:bg-[#0D0F17] dark:text-white"
             style={{ fontFamily: `'${font.family}', ${fallback}` }}
           />
+          <div className="flex flex-wrap items-center gap-1.5 pt-1">
+            <span className="text-[11px] font-bold text-slate-500">نسخ كنص مزخرف (يلصق كنص في أي تطبيق):</span>
+            {styledTextVariants.map((v) => (
+              <button
+                key={v.id}
+                type="button"
+                onClick={async () => {
+                  const ok = await copyToClipboard(v.value);
+                  if (ok) {
+                    setCopiedVariantId(v.id);
+                    setTimeout(() => setCopiedVariantId(null), 1500);
+                  }
+                }}
+                className="rounded-lg border border-orange-200 bg-white px-2 py-1 text-[11px] font-semibold text-slate-800 transition hover:border-[#FF5500] hover:text-[#FF5500] dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
+                title={v.label}
+              >
+                {copiedVariantId === v.id ? '✓ نُسخ' : v.value}
+              </button>
+            ))}
+          </div>
         </div>
 
         {/* All Weights Preview */}
