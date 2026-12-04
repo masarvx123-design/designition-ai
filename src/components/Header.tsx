@@ -1,4 +1,4 @@
-import { Moon, Sun, Bot, Layers, Sparkles, Video, Box } from 'lucide-react';
+import { Moon, Sun, Bot, Layers, Sparkles, Video, Box, Smartphone, Monitor } from 'lucide-react';
 
 interface HeaderProps {
   darkMode: boolean;
@@ -11,6 +11,8 @@ interface HeaderProps {
   onToggleStudio: () => void;
   blenderOpen: boolean;
   onToggleBlender: () => void;
+  mobileView: boolean;
+  onToggleMobileView: () => void;
 }
 
 export function Header({
@@ -24,6 +26,8 @@ export function Header({
   onToggleStudio,
   blenderOpen,
   onToggleBlender,
+  mobileView,
+  onToggleMobileView,
 }: HeaderProps) {
   return (
     <header className="sticky top-0 z-30 border-b border-slate-200/80 bg-white/95 backdrop-blur-md dark:border-slate-800/80 dark:bg-[#0B0D14]/90">
@@ -121,6 +125,21 @@ export function Header({
                 {compareCount}
               </span>
             )}
+          </button>
+
+          <button
+            type="button"
+            onClick={onToggleMobileView}
+            className={`inline-flex h-9 items-center gap-1.5 rounded-xl border px-2.5 text-xs font-bold transition active:scale-95 focus:outline-none focus:ring-2 focus:ring-[#FF5500] ${
+              mobileView
+                ? 'border-[#FF5500] bg-[#FF5500] text-white'
+                : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50 dark:border-slate-800 dark:bg-[#131622] dark:text-slate-200'
+            }`}
+            title={mobileView ? 'العودة لوضع الكمبيوتر' : 'تحويل العرض لاستخدام الهاتف'}
+            aria-label="وضع الهاتف"
+          >
+            {mobileView ? <Monitor className="h-4 w-4" /> : <Smartphone className="h-4 w-4" />}
+            <span className="hidden lg:inline">{mobileView ? 'كمبيوتر' : 'الهاتف'}</span>
           </button>
 
           <button

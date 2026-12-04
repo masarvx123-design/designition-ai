@@ -173,8 +173,8 @@ function traceBinaryContours(grid: Uint8Array, w: number, h: number): [number, n
         } while ((cx !== x || cy !== y) && steps < maxSteps);
 
         if (poly.length >= 6) {
-          const simplified = simplifyPoints(poly, 0.45);
-          if (simplified.length >= 3 && Math.abs(polygonArea(simplified)) > 12) {
+          const simplified = simplifyPoints(poly, 0.65);
+          if (simplified.length >= 3 && Math.abs(polygonArea(simplified)) > 14) {
             contours.push(simplified);
           }
         }
@@ -290,7 +290,7 @@ export async function imageTo3DShapes(
     el.src = dataUrl;
   });
 
-  const maxDim = 760;
+  const maxDim = 560;
   const scale = Math.min(1, maxDim / Math.max(img.width || 1, img.height || 1));
   const w = Math.max(32, Math.round(img.width * scale));
   const h = Math.max(32, Math.round(img.height * scale));
@@ -432,8 +432,8 @@ export function build3DMeshGroup(
     bevelEnabled: opts.bevelThickness > 0 && opts.bevelSize > 0,
     bevelThickness: opts.bevelThickness,
     bevelSize: opts.bevelSize,
-    bevelSegments: opts.bevelSegments,
-    curveSegments: 16,
+    bevelSegments: Math.min(2, opts.bevelSegments),
+    curveSegments: 10,
   };
 
   let frontTexture: THREE.Texture | null = null;

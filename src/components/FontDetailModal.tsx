@@ -1,4 +1,4 @@
-import { Check, Copy, Download, Sparkles, Video, Box, X } from 'lucide-react';
+import { Check, Copy, Download, Image as ImageIcon, Sparkles, Video, Box, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { FontEntry, getGoogleFontsCssUrl, getGoogleFontsSpecimenUrl } from '../../data/fonts';
 import { copyToClipboard, loadGoogleFont } from '../utils/fontLoader';
@@ -18,6 +18,7 @@ export function FontDetailModal({ font, previewText, onClose, onConvertToMotion,
   const [copied, setCopied] = useState(false);
   const [customModalText, setCustomModalText] = useState(previewText);
   const [copiedSample, setCopiedSample] = useState(false);
+  const [copiedPng, setCopiedPng] = useState(false);
 
   useEffect(() => {
     setCustomModalText(previewText);
@@ -96,6 +97,56 @@ export function FontDetailModal({ font, previewText, onClose, onConvertToMotion,
     }
   };
 
+  const handleCopyAsTransparentPng = async () => {
+    const weight = font.weights.includes(700) ? 700 : font.weights[0] || 400;
+    try {
+      await document.fonts.load(`${weight} 120px "${font.family}"`);
+    } catch {
+      // fallback
+    }
+    const canvas = document.createElement('canvas');
+    canvas.width = 1200;
+    canvas.height = 420;
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    ctx.fillStyle = '#111827';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.direction = font.isArabic ? 'rtl' : 'ltr';
+    let sz = 110;
+    ctx.font = `${weight} ${sz}px "${font.family}", "IBM Plex Sans Arabic", sans-serif`;
+    const mw = ctx.measureText(sample).width;
+    if (mw > 1060) {
+      sz = Math.max(36, Math.floor(sz * (1060 / mw)));
+      ctx.font = `${weight} ${sz}px "${font.family}", "IBM Plex Sans Arabic", sans-serif`;
+    }
+    ctx.fillText(sample, 600, 210);
+
+    canvas.toBlob(async (blob) => {
+      if (!blob) return;
+      try {
+        if (navigator.clipboard && 'ClipboardItem' in window) {
+          await navigator.clipboard.write([new ClipboardItem({ 'image/png': blob })]);
+          setCopiedPng(true);
+          setTimeout(() => setCopiedPng(false), 2000);
+          return;
+        }
+      } catch {
+        // Fallback to download
+      }
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `${font.id}-transparent.png`;
+      a.click();
+      URL.revokeObjectURL(url);
+    }, 'image/png');
+  };
+
+  const googleDownloadUrl = `https://fonts.google.com/download?family=${encodeURIComponent(font.family)}`;
+
   return (
     <div
       className="fixed inset-0 z-50 flex items-end justify-center bg-slate-950/60 p-0 backdrop-blur-xs sm:items-center sm:p-4"
@@ -157,6 +208,34 @@ export function FontDetailModal({ font, previewText, onClose, onConvertToMotion,
                   <span>حوّل لمجسم 3D</span>
                 </button>
               )}
+              <button
+                type="button"
+                onClick={handleCopyAsTransparentPng}
+                className="inline-flex items-center gap-1 rounded-lg bg-white px-2.5 py-1 text-xs font-semibold text-slate-700 shadow-2xs transition hover:bg-[#FF5500] hover:text-white dark:bg-slate-900 dark:text-slate-200"
+                title="نسخ النص بنفس الخط كصورة شفافة للصقه في أي برنامج"
+              >
+                {copiedPng ? (
+                  <>
+                    <Check className="h-3.5 w-3.5 text-emerald-500" />
+                    <span>نُسخت الصورة!</span>
+                  </>
+                ) : (
+                  <>
+                    <ImageIcon className="h-3.5 w-3.5" />
+                    <span>نسخ كصورة شفافة</span>
+                  </>
+                )}
+              </button>
+              <a
+                href={googleDownloadUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 rounded-lg bg-white px-2.5 py-1 text-xs font-semibold text-slate-700 shadow-2xs transition hover:bg-[#FF5500] hover:text-white dark:bg-slate-900 dark:text-slate-200"
+                title="تنزيل ملف الخط .TTF لتثبيته على الهاتف أو الكمبيوتر"
+              >
+                <Download className="h-3.5 w-3.5" />
+                <span>تنزيل الخط</span>
+              </a>
               <button
                 type="button"
                 onClick={handleCopySample}

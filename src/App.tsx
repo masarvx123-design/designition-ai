@@ -50,6 +50,7 @@ export function App() {
 
   const [blenderText, setBlenderText] = useState<string>(() => urlParams.get('word') || 'خَطّ');
   const [blenderFontId, setBlenderFontId] = useState<string>(() => urlParams.get('font') || 'rakkas');
+  const [mobileView, setMobileView] = useState<boolean>(false);
 
   const [activeTab, setActiveTab] = useState<NavTab>('arabic');
   const [searchQuery, setSearchQuery] = useState('');
@@ -159,7 +160,11 @@ export function App() {
   };
 
   return (
-    <div className="min-h-screen bg-white pb-24 text-slate-900 md:pb-12 dark:bg-[#0B0D14] dark:text-slate-100">
+    <div
+      className={`min-h-screen bg-white pb-24 text-slate-900 md:pb-12 dark:bg-[#0B0D14] dark:text-slate-100 ${
+        mobileView ? 'mx-auto my-2 max-w-[430px] rounded-[2.2rem] border-4 border-slate-900 shadow-2xl overflow-x-hidden' : ''
+      }`}
+    >
       <Header
         darkMode={darkMode}
         onToggleDarkMode={() => setDarkMode((d) => !d)}
@@ -177,6 +182,8 @@ export function App() {
           setStudioOpen(false);
           setBlenderOpen((b) => !b);
         }}
+        mobileView={mobileView}
+        onToggleMobileView={() => setMobileView((m) => !m)}
       />
 
       <main className="mx-auto max-w-6xl space-y-4 px-3 pt-4 sm:px-6">
