@@ -1,4 +1,4 @@
-import { Check, Copy, Download, Sparkles, Video, X } from 'lucide-react';
+import { Check, Copy, Download, Sparkles, Video, Box, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { FontEntry, getGoogleFontsCssUrl, getGoogleFontsSpecimenUrl } from '../../data/fonts';
 import { copyToClipboard, loadGoogleFont } from '../utils/fontLoader';
@@ -8,11 +8,12 @@ interface FontDetailModalProps {
   previewText: string;
   onClose: () => void;
   onConvertToMotion?: (text: string, fontId: string) => void;
+  onConvertTo3D?: (text: string, fontId: string) => void;
 }
 
 type CodeTab = 'css' | 'tailwind' | 'ai-prompt' | 'json';
 
-export function FontDetailModal({ font, previewText, onClose, onConvertToMotion }: FontDetailModalProps) {
+export function FontDetailModal({ font, previewText, onClose, onConvertToMotion, onConvertTo3D }: FontDetailModalProps) {
   const [activeTab, setActiveTab] = useState<CodeTab>('css');
   const [copied, setCopied] = useState(false);
   const [customModalText, setCustomModalText] = useState(previewText);
@@ -133,7 +134,7 @@ export function FontDetailModal({ font, previewText, onClose, onConvertToMotion 
             <span className="text-xs font-bold text-[#E04B00] dark:text-orange-300">
               ✍️ اكتب وجرّب مباشرة بهذا الخط
             </span>
-            <div className="flex items-center gap-1.5">
+            <div className="flex flex-wrap items-center gap-1.5">
               {onConvertToMotion && (
                 <button
                   type="button"
@@ -143,6 +144,17 @@ export function FontDetailModal({ font, previewText, onClose, onConvertToMotion 
                 >
                   <Video className="h-3.5 w-3.5" />
                   <span>حوّل لموشن ⚡</span>
+                </button>
+              )}
+              {onConvertTo3D && (
+                <button
+                  type="button"
+                  onClick={() => onConvertTo3D(sample, font.id)}
+                  className="inline-flex items-center gap-1 rounded-lg bg-slate-900 px-2.5 py-1 text-xs font-bold text-white shadow-2xs transition hover:bg-slate-800 active:scale-95 dark:bg-white dark:text-slate-900"
+                  title="تحويل هذا النص والخط إلى مجسم 3D لـ Blender"
+                >
+                  <Box className="h-3.5 w-3.5" />
+                  <span>حوّل لمجسم 3D</span>
                 </button>
               )}
               <button

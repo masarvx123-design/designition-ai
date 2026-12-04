@@ -260,6 +260,100 @@ export function svgTo3DShapes(svgMarkup: string): THREE.Shape[] {
 }
 
 /**
+ * Converts any PNG / JPG / WebP logo image (DataURL) into clean 3D Shapes
+ * using alpha channel or luminance thresholding + contour tracing (Zero AI!).
+ */
+export async function imageTo3DShapes(
+  dataUrl: string,
+  threshold = 140,
+  invert = false
+): Promise<THREE.Shape[]> {
+  const img = await new Promise<HTMLImageElement>((resolve, reject) => {
+    const el = new Image();
+    el.onload = () => resolve(el);
+    el.onerror = reject;
+    el.src = dataUrl;
+  });
+
+  const maxDim = 480;
+  const scale = Math.min(1, maxDim / Math.max(img.width || 1, img.height || 1));
+  const w = Math.max(32, Math.round(img.width * scale));
+  const h = Math.max(32, Math.round(img.height * scale));
+
+  const canvas = document.createElement('canvas');
+  canvas.width = w;
+  canvas.height = h;
+  const ctx = canvas.getContext('2d');
+  if (!ctx) return [];
+
+  ctx.clearRect(0, 0, w, h);
+  ctx.drawImage(img, 0, 0, w, h);
+
+  const imgData = ctx.getImageData(0, 0, w, h).data;
+  let hasAlpha = false;
+  for (let i = 3; i < imgData.length; i += 4) {
+    if (imgData[i] < 245) {
+      hasAlpha = true;
+      break;
+    }
+  }
+
+  // Detect background luminance from top-left corner if opaque
+  const cornerLum = 0.299 * imgData[0] + 0.587 * imgData[1] + 0.114 * imgData[2];
+  const bgIsLight = cornerLum > 128;
+
+  const grid = new Uint8Array(w * h);
+  for (let i = 0; i < w * h; i++) {
+    const r = imgData[i * 4];
+    const g = imgData[i * 4 + 1];
+    const b = imgData[i * 4 + 2];
+    const a = imgData[i * 4 + 3];
+
+    let active: boolean;
+    if (hasAlpha) {
+      active = a > 110;
+    } else {
+      const lum = 0.299 * r + 0.587 * g + 0.114 * b;
+      active = bgIsLight ? lum < threshold : lum > 255 - threshold;
+    }
+    if (invert) active = !active;
+    grid[i] = active ? 1 : 0;
+  }
+
+  const rawContours = traceBinaryContours(grid, w, h);
+  rawContours.sort((a, b) => Math.abs(polygonArea(b)) - Math.abs(polygonArea(a)));
+
+  const shapes: THREE.Shape[] = [];
+  const outerPolys: { poly: [number, number][]; shape: THREE.Shape }[] = [];
+
+  for (const poly of rawContours) {
+    let parent: { poly: [number, number][]; shape: THREE.Shape } | null = null;
+    for (const candidate of outerPolys) {
+      if (pointInPoly(poly[0], candidate.poly)) {
+        parent = candidate;
+      }
+    }
+
+    if (parent) {
+      const hole = new THREE.Path();
+      hole.moveTo(poly[0][0], poly[0][1]);
+      for (let i = 1; i < poly.length; i++) hole.lineTo(poly[i][0], poly[i][1]);
+      hole.closePath();
+      parent.shape.holes.push(hole);
+    } else {
+      const shape = new THREE.Shape();
+      shape.moveTo(poly[0][0], poly[0][1]);
+      for (let i = 1; i < poly.length; i++) shape.lineTo(poly[i][0], poly[i][1]);
+      shape.closePath();
+      shapes.push(shape);
+      outerPolys.push({ poly, shape });
+    }
+  }
+
+  return shapes;
+}
+
+/**
  * Builds a centered, normalized 3D Mesh Group ready for Three.js viewport & Blender export
  */
 export function build3DMeshGroup(

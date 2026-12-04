@@ -48,6 +48,9 @@ export function App() {
   const [studioFontId, setStudioFontId] = useState<string>(() => urlParams.get('font') || 'rakkas');
   const autoExportOnMount = urlParams.get('autoExport') === '1';
 
+  const [blenderText, setBlenderText] = useState<string>(() => urlParams.get('word') || 'خَطّ');
+  const [blenderFontId, setBlenderFontId] = useState<string>(() => urlParams.get('font') || 'rakkas');
+
   const [activeTab, setActiveTab] = useState<NavTab>('arabic');
   const [searchQuery, setSearchQuery] = useState('');
   const [previewText, setPreviewText] = useState('');
@@ -196,7 +199,9 @@ export function App() {
           />
         )}
 
-        {blenderOpen && <Blender3DConverter />}
+        {blenderOpen && (
+          <Blender3DConverter initialText={blenderText} initialFontId={blenderFontId} />
+        )}
 
         <SearchFilterBar
           searchQuery={searchQuery}
@@ -311,6 +316,14 @@ export function App() {
         onConvertToMotion={(txt, fId) => {
           setSelectedFont(null);
           handleOpenStudioWithPreset(txt, undefined, fId);
+        }}
+        onConvertTo3D={(txt, fId) => {
+          setSelectedFont(null);
+          setStudioOpen(false);
+          setBlenderText(txt);
+          setBlenderFontId(fId);
+          setBlenderOpen(true);
+          window.scrollTo({ top: 0, behavior: 'smooth' });
         }}
       />
 

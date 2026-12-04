@@ -11,11 +11,17 @@ import {
   exportGroupToOBJ,
   exportGroupToSTL,
   generateBlenderPythonScript,
+  imageTo3DShapes,
   svgTo3DShapes,
   textTo3DShapes,
 } from '../utils/mesh3dConverter';
 
-type InputMode = 'text' | 'svg';
+type InputMode = 'text' | 'svg' | 'image';
+
+interface Blender3DConverterProps {
+  initialText?: string;
+  initialFontId?: string;
+}
 
 interface MaterialPreset {
   id: string;
@@ -44,11 +50,28 @@ function triggerDownload(blob: Blob, filename: string) {
   URL.revokeObjectURL(url);
 }
 
-export function Blender3DConverter() {
+export function Blender3DConverter({
+  initialText = 'خَطّ',
+  initialFontId = 'rakkas',
+}: Blender3DConverterProps) {
   const [mode, setMode] = useState<InputMode>('text');
-  const [text, setText] = useState('خَطّ');
-  const [selectedFontId, setSelectedFontId] = useState('rakkas');
+  const [text, setText] = useState(initialText);
+  const [selectedFontId, setSelectedFontId] = useState(initialFontId);
   const [svgCode, setSvgCode] = useState(BUILTIN_SVG_LOGOS[0].svg);
+  const [imageDataUrl, setImageDataUrl] = useState<string>('');
+  const [imgThreshold, setImgThreshold] = useState(140);
+  const [imgInvert, setImgInvert] = useState(false);
+
+  useEffect(() => {
+    if (initialText) {
+      setText(initialText);
+      setMode('text');
+    }
+  }, [initialText]);
+
+  useEffect(() => {
+    if (initialFontId) setSelectedFontId(initialFontId);
+  }, [initialFontId]);
 
   // 3D Geometry & Material Controls (100% deterministic, zero AI)
   const [depth, setDepth] = useState(14);
@@ -158,50 +181,79 @@ export function Blender3DConverter() {
     };
   }, []);
 
-  // Rebuild 3D Geometry whenever text, SVG, font, depth, bevel, or material changes
+  // Rebuild 3D Geometry whenever text, SVG, image, font, depth, bevel, or material changes
   useEffect(() => {
+    let cancelled = false;
     const scene = sceneRef.current;
     if (!scene) return;
 
-    if (currentGroupRef.current) {
-      scene.remove(currentGroupRef.current);
-      currentGroupRef.current.traverse((obj) => {
-        const m = obj as THREE.Mesh;
-        if (m.geometry) m.geometry.dispose();
+    const applyShapes = (shapes: THREE.Shape[], flipY: boolean) => {
+      if (cancelled || !sceneRef.current) return;
+      if (currentGroupRef.current) {
+        sceneRef.current.remove(currentGroupRef.current);
+        currentGroupRef.current.traverse((obj) => {
+          const m = obj as THREE.Mesh;
+          if (m.geometry) m.geometry.dispose();
+        });
+      }
+
+      const group = build3DMeshGroup(
+        shapes,
+        {
+          depth: depth * 2,
+          bevelThickness: bevel * 0.7,
+          bevelSize: bevel * 0.5,
+          bevelSegments: 3,
+          color: customColor,
+          metalness: activeMat.metalness,
+          roughness: activeMat.roughness,
+          emissive: activeMat.emissive,
+          emissiveIntensity: activeMat.emissiveIntensity,
+        },
+        flipY
+      );
+
+      currentGroupRef.current = group;
+      sceneRef.current.add(group);
+    };
+
+    if (mode === 'text') {
+      const shapes = textTo3DShapes(
+        text,
+        selectedFont.family,
+        selectedFont.weights[selectedFont.weights.length - 1] || 700
+      );
+      applyShapes(shapes, false);
+    } else if (mode === 'svg') {
+      applyShapes(svgTo3DShapes(svgCode), true);
+    } else if (mode === 'image' && imageDataUrl) {
+      imageTo3DShapes(imageDataUrl, imgThreshold, imgInvert).then((shapes) => {
+        applyShapes(shapes, false);
       });
     }
 
-    const shapes =
-      mode === 'text'
-        ? textTo3DShapes(text, selectedFont.family, selectedFont.weights[selectedFont.weights.length - 1] || 700)
-        : svgTo3DShapes(svgCode);
+    return () => {
+      cancelled = true;
+    };
+  }, [mode, text, svgCode, imageDataUrl, imgThreshold, imgInvert, selectedFont, depth, bevel, customColor, activeMat, fontReadyTick]);
 
-    const group = build3DMeshGroup(
-      shapes,
-      {
-        depth: depth * 2,
-        bevelThickness: bevel * 0.7,
-        bevelSize: bevel * 0.5,
-        bevelSegments: 3,
-        color: customColor,
-        metalness: activeMat.metalness,
-        roughness: activeMat.roughness,
-        emissive: activeMat.emissive,
-        emissiveIntensity: activeMat.emissiveIntensity,
-      },
-      mode === 'svg'
-    );
-
-    currentGroupRef.current = group;
-    scene.add(group);
-  }, [mode, text, svgCode, selectedFont, depth, bevel, customColor, activeMat, fontReadyTick]);
-
-  const handleSvgUpload = async (e: React.ChangeEvent<HTMLInputElement>) => {
+  const handleLogoUpload = async (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
     if (!file) return;
-    const content = await file.text();
-    setSvgCode(content);
-    setMode('svg');
+    if (file.name.toLowerCase().endsWith('.svg') || file.type === 'image/svg+xml') {
+      const content = await file.text();
+      setSvgCode(content);
+      setMode('svg');
+    } else {
+      const reader = new FileReader();
+      reader.onload = () => {
+        if (typeof reader.result === 'string') {
+          setImageDataUrl(reader.result);
+          setMode('image');
+        }
+      };
+      reader.readAsDataURL(file);
+    }
   };
 
   const handleExportGLB = async () => {
@@ -224,7 +276,7 @@ export function Blender3DConverter() {
 
   const handleExportBlenderPy = () => {
     const py = generateBlenderPythonScript({
-      mode,
+      mode: mode === 'text' ? 'text' : 'svg',
       text: text.trim() || 'خَطّ',
       depth,
       bevel,
@@ -305,12 +357,14 @@ export function Blender3DConverter() {
             </button>
             <button
               type="button"
-              onClick={() => setMode('svg')}
+              onClick={() => setMode(imageDataUrl ? 'image' : 'svg')}
               className={`flex-1 rounded-xl py-2 text-xs font-bold transition ${
-                mode === 'svg' ? 'bg-[#FF5500] text-white shadow-xs' : 'text-slate-600 dark:text-slate-300'
+                mode === 'svg' || mode === 'image'
+                  ? 'bg-[#FF5500] text-white shadow-xs'
+                  : 'text-slate-600 dark:text-slate-300'
               }`}
             >
-              شعار SVG إلى 3D
+              شعار (SVG / PNG / JPG) إلى 3D
             </button>
           </div>
 
@@ -353,18 +407,51 @@ export function Blender3DConverter() {
             <div className="space-y-2.5 rounded-2xl border border-slate-200 bg-[#FAFAFA] p-4 dark:border-slate-800 dark:bg-[#0B0D14]">
               <label className="flex cursor-pointer items-center justify-center gap-2 rounded-xl border-2 border-dashed border-orange-300 bg-orange-50/50 py-3 text-xs font-bold text-[#FF5500] hover:bg-orange-50 dark:border-orange-900/50 dark:bg-orange-950/20">
                 <Upload className="h-4 w-4" />
-                <span>ارفع ملف شعار .SVG من جهازك</span>
-                <input type="file" accept=".svg,image/svg+xml" onChange={handleSvgUpload} className="hidden" />
+                <span>ارفع شعار (SVG أو صورة PNG / JPG) من جهازك</span>
+                <input
+                  type="file"
+                  accept=".svg,.png,.jpg,.jpeg,.webp,image/*"
+                  onChange={handleLogoUpload}
+                  className="hidden"
+                />
               </label>
+
+              {mode === 'image' && imageDataUrl && (
+                <div className="flex flex-wrap items-center gap-3 rounded-xl border border-orange-200 bg-white p-2.5 text-[11px] dark:border-orange-900/40 dark:bg-[#131622]">
+                  <label className="flex flex-1 items-center gap-2 font-semibold text-slate-600 dark:text-slate-300">
+                    <span>حدة القص ({imgThreshold}):</span>
+                    <input
+                      type="range"
+                      min={30}
+                      max={230}
+                      value={imgThreshold}
+                      onChange={(e) => setImgThreshold(Number(e.target.value))}
+                      className="h-1.5 flex-1 accent-[#FF5500]"
+                    />
+                  </label>
+                  <button
+                    type="button"
+                    onClick={() => setImgInvert((v) => !v)}
+                    className={`rounded-lg px-2.5 py-1 font-bold transition ${
+                      imgInvert ? 'bg-[#FF5500] text-white' : 'bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-200'
+                    }`}
+                  >
+                    عكس التحديد
+                  </button>
+                </div>
+              )}
 
               <div className="flex flex-wrap gap-1.5">
                 {BUILTIN_SVG_LOGOS.map((item) => (
                   <button
                     key={item.id}
                     type="button"
-                    onClick={() => setSvgCode(item.svg)}
+                    onClick={() => {
+                      setSvgCode(item.svg);
+                      setMode('svg');
+                    }}
                     className={`rounded-lg px-2.5 py-1 text-[11px] font-bold ${
-                      svgCode === item.svg
+                      mode === 'svg' && svgCode === item.svg
                         ? 'bg-[#FF5500] text-white'
                         : 'bg-white text-slate-600 hover:text-[#FF5500] dark:bg-slate-800 dark:text-slate-300'
                     }`}
@@ -374,14 +461,16 @@ export function Blender3DConverter() {
                 ))}
               </div>
 
-              <textarea
-                rows={3}
-                value={svgCode}
-                onChange={(e) => setSvgCode(e.target.value)}
-                dir="ltr"
-                placeholder="<svg>...</svg>"
-                className="w-full rounded-xl border border-slate-200 bg-white p-2 font-mono text-[11px] text-slate-700 focus:border-[#FF5500] focus:outline-none dark:border-slate-700 dark:bg-[#131622] dark:text-slate-200"
-              />
+              {mode === 'svg' && (
+                <textarea
+                  rows={3}
+                  value={svgCode}
+                  onChange={(e) => setSvgCode(e.target.value)}
+                  dir="ltr"
+                  placeholder="<svg>...</svg>"
+                  className="w-full rounded-xl border border-slate-200 bg-white p-2 font-mono text-[11px] text-slate-700 focus:border-[#FF5500] focus:outline-none dark:border-slate-700 dark:bg-[#131622] dark:text-slate-200"
+                />
+              )}
             </div>
           )}
 
