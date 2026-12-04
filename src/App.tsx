@@ -6,6 +6,7 @@ import { CategoryNav, NavTab } from './components/BottomNav';
 import { CompareDrawer } from './components/CompareDrawer';
 import { FontCard } from './components/FontCard';
 import { FontDetailModal } from './components/FontDetailModal';
+import { Blender3DConverter } from './components/Blender3DConverter';
 import { Header } from './components/Header';
 import { MotionVideoStudio } from './components/MotionVideoStudio';
 import { PreviewControls } from './components/PreviewControls';
@@ -39,6 +40,7 @@ export function App() {
   const [studioOpen, setStudioOpen] = useState<boolean>(
     () => Boolean(urlParams.get('studio') || urlParams.get('effect') || urlParams.get('autoExport'))
   );
+  const [blenderOpen, setBlenderOpen] = useState<boolean>(() => urlParams.get('3d') === '1');
   const [studioWord, setStudioWord] = useState<string>(() => urlParams.get('word') || 'مسار');
   const [studioEffect, setStudioEffect] = useState<string>(
     () => urlParams.get('effect') || 'match-cut-classic'
@@ -148,6 +150,7 @@ export function App() {
     if (presetWord) setStudioWord(presetWord);
     if (presetEffect) setStudioEffect(presetEffect);
     if (presetFontId) setStudioFontId(presetFontId);
+    setBlenderOpen(false);
     setStudioOpen(true);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
@@ -162,11 +165,27 @@ export function App() {
         onOpenCompare={() => setCompareOpen(true)}
         totalFonts={FONTS_CATALOG.length}
         studioOpen={studioOpen}
-        onToggleStudio={() => setStudioOpen((s) => !s)}
+        onToggleStudio={() => {
+          setBlenderOpen(false);
+          setStudioOpen((s) => !s);
+        }}
+        blenderOpen={blenderOpen}
+        onToggleBlender={() => {
+          setStudioOpen(false);
+          setBlenderOpen((b) => !b);
+        }}
       />
 
       <main className="mx-auto max-w-6xl space-y-4 px-3 pt-4 sm:px-6">
-        <WritingMotionHero onOpenStudio={handleOpenStudioWithPreset} studioOpen={studioOpen} />
+        <WritingMotionHero
+          onOpenStudio={handleOpenStudioWithPreset}
+          onOpenBlender={() => {
+            setStudioOpen(false);
+            setBlenderOpen(true);
+          }}
+          studioOpen={studioOpen}
+          blenderOpen={blenderOpen}
+        />
 
         {studioOpen && (
           <MotionVideoStudio
@@ -176,6 +195,8 @@ export function App() {
             autoExportOnMount={autoExportOnMount}
           />
         )}
+
+        {blenderOpen && <Blender3DConverter />}
 
         <SearchFilterBar
           searchQuery={searchQuery}

@@ -1,4 +1,4 @@
-import { Moon, Sun, Bot, Layers, Sparkles, Video } from 'lucide-react';
+import { Moon, Sun, Bot, Layers, Sparkles, Video, Box } from 'lucide-react';
 
 interface HeaderProps {
   darkMode: boolean;
@@ -9,6 +9,8 @@ interface HeaderProps {
   totalFonts: number;
   studioOpen: boolean;
   onToggleStudio: () => void;
+  blenderOpen: boolean;
+  onToggleBlender: () => void;
 }
 
 export function Header({
@@ -20,6 +22,8 @@ export function Header({
   totalFonts,
   studioOpen,
   onToggleStudio,
+  blenderOpen,
+  onToggleBlender,
 }: HeaderProps) {
   return (
     <header className="sticky top-0 z-30 border-b border-slate-200/80 bg-white/95 backdrop-blur-md dark:border-slate-800/80 dark:bg-[#0B0D14]/90">
@@ -72,11 +76,25 @@ export function Header({
                 ? 'bg-slate-900 text-white hover:bg-slate-800 dark:bg-white dark:text-slate-900'
                 : 'bg-[#FF5500] text-white hover:bg-[#E04B00]'
             }`}
-            title="استوديو الكتابة الحركية والفيديو (Match Cut & +100 تأثير)"
+            title="استوديو الكتابة الحركية والفيديو (Match Cut & +115 تأثير)"
           >
             <Video className="h-4 w-4" />
             <span className="hidden sm:inline">{studioOpen ? 'عرض الخطوط' : 'استوديو الفيديو'}</span>
             <span className="sm:hidden">فيديو</span>
+          </button>
+
+          <button
+            type="button"
+            onClick={onToggleBlender}
+            className={`inline-flex h-9 items-center gap-1.5 rounded-xl border px-3 text-xs font-bold transition active:scale-95 focus:outline-none focus:ring-2 focus:ring-[#FF5500] ${
+              blenderOpen
+                ? 'border-slate-900 bg-slate-900 text-white dark:border-white dark:bg-white dark:text-slate-900'
+                : 'border-orange-200 bg-orange-50 text-[#FF5500] hover:bg-orange-100 dark:border-orange-900/50 dark:bg-orange-950/40 dark:text-orange-400'
+            }`}
+            title="محوّل النصوص والشعارات لمجسمات بلندر 3D (بدون AI)"
+          >
+            <Box className="h-4 w-4" />
+            <span className="hidden md:inline">مجسمات 3D</span>
           </button>
 
           <button

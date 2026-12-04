@@ -1,14 +1,16 @@
-import { Sparkles, Video, Wand2 } from 'lucide-react';
+import { Box, Sparkles, Video, Wand2 } from 'lucide-react';
 import { useEffect, useState } from 'react';
 
 interface WritingMotionHeroProps {
   onOpenStudio: (presetWord?: string, presetEffect?: string) => void;
+  onOpenBlender: () => void;
   studioOpen: boolean;
+  blenderOpen: boolean;
 }
 
 const DEMO_WORDS = ['خَطّ AI', 'AURA', 'مسار', 'Match Cut', 'إبداع'];
 
-export function WritingMotionHero({ onOpenStudio, studioOpen }: WritingMotionHeroProps) {
+export function WritingMotionHero({ onOpenStudio, onOpenBlender, studioOpen, blenderOpen }: WritingMotionHeroProps) {
   const [wordIdx, setWordIdx] = useState(0);
 
   useEffect(() => {
@@ -18,7 +20,7 @@ export function WritingMotionHero({ onOpenStudio, studioOpen }: WritingMotionHer
     return () => clearInterval(timer);
   }, []);
 
-  if (studioOpen) return null;
+  if (studioOpen || blenderOpen) return null;
 
   return (
     <section className="relative overflow-hidden rounded-3xl border border-slate-200 bg-white p-5 shadow-xs sm:p-7 dark:border-slate-800 dark:bg-[#131622]">
@@ -62,6 +64,14 @@ export function WritingMotionHero({ onOpenStudio, studioOpen }: WritingMotionHer
             >
               <Wand2 className="h-3.5 w-3.5" />
               <span>جرّب نمط Match Cut</span>
+            </button>
+            <button
+              type="button"
+              onClick={onOpenBlender}
+              className="inline-flex items-center gap-1.5 rounded-xl border border-orange-200 bg-orange-50 px-3.5 py-2.5 text-xs font-bold text-[#FF5500] transition hover:bg-orange-100 dark:border-orange-900/50 dark:bg-orange-950/40 dark:text-orange-400"
+            >
+              <Box className="h-3.5 w-3.5" />
+              <span>تحويل لمجسم 3D بلندر</span>
             </button>
           </div>
         </div>

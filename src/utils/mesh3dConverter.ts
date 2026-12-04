@@ -1,0 +1,403 @@
+import * as THREE from 'three';
+import { SVGLoader } from 'three/examples/jsm/loaders/SVGLoader.js';
+import { GLTFExporter } from 'three/examples/jsm/exporters/GLTFExporter.js';
+import { OBJExporter } from 'three/examples/jsm/exporters/OBJExporter.js';
+import { STLExporter } from 'three/examples/jsm/exporters/STLExporter.js';
+
+export interface Mesh3DOptions {
+  depth: number;
+  bevelThickness: number;
+  bevelSize: number;
+  bevelSegments: number;
+  color: string;
+  metalness: number;
+  roughness: number;
+  emissive?: string;
+  emissiveIntensity?: number;
+}
+
+export const BUILTIN_SVG_LOGOS: { id: string; nameAr: string; svg: string }[] = [
+  {
+    id: 'khatt-flame',
+    nameAr: 'شعار خَطّ',
+    svg: `<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><path d="M50 8 C68 24, 86 42, 82 66 C78 84, 64 92, 50 92 C34 92, 20 82, 18 64 C16 48, 28 34, 38 24 C34 40, 44 48, 52 44 C56 32, 52 18, 50 8 Z"/></svg>`,
+  },
+  {
+    id: 'star-badge',
+    nameAr: 'نجمة هندسية',
+    svg: `<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><polygon points="50,6 63,35 95,38 71,59 78,91 50,74 22,91 29,59 5,38 37,35"/></svg>`,
+  },
+  {
+    id: 'crown-mark',
+    nameAr: 'تاج ملكي',
+    svg: `<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><path d="M12 76 L10 30 L32 48 L50 18 L68 48 L90 30 L88 76 Z M14 82 L86 82 L86 90 L14 90 Z"/></svg>`,
+  },
+  {
+    id: 'bolt-flash',
+    nameAr: 'برق سريع',
+    svg: `<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><polygon points="56,6 18,56 46,56 38,94 82,42 52,42"/></svg>`,
+  },
+  {
+    id: 'hex-tech',
+    nameAr: 'سداسي تقني',
+    svg: `<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><path d="M50 6 L88 28 L88 72 L50 94 L12 72 L12 28 Z M50 26 L70 38 L70 62 L50 74 L30 62 L30 38 Z"/></svg>`,
+  },
+];
+
+// Douglas-Peucker polyline simplification for clean, lightweight 3D meshes
+function simplifyPoints(pts: [number, number][], eps: number): [number, number][] {
+  if (pts.length <= 3) return pts;
+  let maxDist = 0;
+  let index = 0;
+  const [x1, y1] = pts[0];
+  const [x2, y2] = pts[pts.length - 1];
+  const dx = x2 - x1;
+  const dy = y2 - y1;
+  const lenSq = dx * dx + dy * dy;
+
+  for (let i = 1; i < pts.length - 1; i++) {
+    const [px, py] = pts[i];
+    let d: number;
+    if (lenSq === 0) {
+      d = Math.hypot(px - x1, py - y1);
+    } else {
+      const t = Math.max(0, Math.min(1, ((px - x1) * dx + (py - y1) * dy) / lenSq));
+      d = Math.hypot(px - (x1 + t * dx), py - (y1 + t * dy));
+    }
+    if (d > maxDist) {
+      maxDist = d;
+      index = i;
+    }
+  }
+
+  if (maxDist > eps) {
+    const left = simplifyPoints(pts.slice(0, index + 1), eps);
+    const right = simplifyPoints(pts.slice(index), eps);
+    return [...left.slice(0, -1), ...right];
+  }
+  return [pts[0], pts[pts.length - 1]];
+}
+
+function polygonArea(pts: [number, number][]): number {
+  let a = 0;
+  for (let i = 0; i < pts.length; i++) {
+    const [x1, y1] = pts[i];
+    const [x2, y2] = pts[(i + 1) % pts.length];
+    a += x1 * y2 - x2 * y1;
+  }
+  return a / 2;
+}
+
+function pointInPoly(pt: [number, number], poly: [number, number][]): boolean {
+  let inside = false;
+  for (let i = 0, j = poly.length - 1; i < poly.length; j = i++) {
+    const [xi, yi] = poly[i];
+    const [xj, yj] = poly[j];
+    const intersect = yi > pt[1] !== yj > pt[1] && pt[0] < ((xj - xi) * (pt[1] - yi)) / (yj - yi + 1e-9) + xi;
+    if (intersect) inside = !inside;
+  }
+  return inside;
+}
+
+// Marching-squares / Moore boundary contour tracer from binary alpha mask
+function traceBinaryContours(grid: Uint8Array, w: number, h: number): [number, number][][] {
+  // Pad by 1px so boundary never touches edge
+  const pw = w + 2;
+  const ph = h + 2;
+  const visited = new Uint8Array(pw * ph);
+
+  const get = (x: number, y: number) => {
+    if (x <= 0 || y <= 0 || x >= pw - 1 || y >= ph - 1) return 0;
+    return grid[(y - 1) * w + (x - 1)];
+  };
+
+  // 8-neighbor clockwise offsets starting from West (-1, 0)
+  const dirs: [number, number][] = [
+    [-1, 0],
+    [-1, -1],
+    [0, -1],
+    [1, -1],
+    [1, 0],
+    [1, 1],
+    [0, 1],
+    [-1, 1],
+  ];
+
+  const contours: [number, number][][] = [];
+
+  for (let y = 1; y < ph - 1; y++) {
+    for (let x = 1; x < pw - 1; x++) {
+      const idx = y * pw + x;
+      if (get(x, y) === 1 && get(x - 1, y) === 0 && !visited[idx]) {
+        const poly: [number, number][] = [];
+        let cx = x;
+        let cy = y;
+        let backtrackDir = 0; // entered from West
+        let steps = 0;
+        const maxSteps = pw * ph;
+
+        do {
+          visited[cy * pw + cx] = 1;
+          poly.push([cx - 1, -(cy - 1)]); // flip Y for 3D space
+
+          let found = false;
+          for (let i = 0; i < 8; i++) {
+            const d = (backtrackDir + i) % 8;
+            const nx = cx + dirs[d][0];
+            const ny = cy + dirs[d][1];
+            if (get(nx, ny) === 1) {
+              backtrackDir = (d + 5) % 8; // opposite + 1
+              cx = nx;
+              cy = ny;
+              found = true;
+              break;
+            }
+          }
+          if (!found) break;
+          steps++;
+        } while ((cx !== x || cy !== y) && steps < maxSteps);
+
+        if (poly.length >= 6) {
+          const simplified = simplifyPoints(poly, 0.9);
+          if (simplified.length >= 3 && Math.abs(polygonArea(simplified)) > 16) {
+            contours.push(simplified);
+          }
+        }
+      }
+    }
+  }
+
+  return contours;
+}
+
+/**
+ * Converts ANY Arabic or English text rendered in ANY Google Font into clean 3D Shapes
+ * without breaking Arabic cursive ligatures!
+ */
+export function textTo3DShapes(text: string, fontFamily: string, fontWeight = 700): THREE.Shape[] {
+  const cleanText = text.trim() || 'خَطّ';
+  const isAr = /[\u0600-\u06FF]/.test(cleanText);
+  const w = 640;
+  const h = 220;
+
+  const canvas = document.createElement('canvas');
+  canvas.width = w;
+  canvas.height = h;
+  const ctx = canvas.getContext('2d');
+  if (!ctx) return [];
+
+  ctx.clearRect(0, 0, w, h);
+  ctx.fillStyle = '#000000';
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.direction = isAr ? 'rtl' : 'ltr';
+
+  let fontSize = 128;
+  ctx.font = `${fontWeight} ${fontSize}px "${fontFamily}", "IBM Plex Sans Arabic", "Inter", sans-serif`;
+  const measured = ctx.measureText(cleanText).width;
+  if (measured > w * 0.86) {
+    fontSize = Math.max(36, Math.floor(fontSize * ((w * 0.86) / measured)));
+    ctx.font = `${fontWeight} ${fontSize}px "${fontFamily}", "IBM Plex Sans Arabic", "Inter", sans-serif`;
+  }
+  ctx.fillText(cleanText, w / 2, h / 2);
+
+  const imgData = ctx.getImageData(0, 0, w, h).data;
+  const grid = new Uint8Array(w * h);
+  for (let i = 0; i < w * h; i++) {
+    grid[i] = imgData[i * 4 + 3] > 110 ? 1 : 0;
+  }
+
+  const rawContours = traceBinaryContours(grid, w, h);
+  // Sort largest area first (outer boundaries before holes)
+  rawContours.sort((a, b) => Math.abs(polygonArea(b)) - Math.abs(polygonArea(a)));
+
+  const shapes: THREE.Shape[] = [];
+  const outerPolys: { poly: [number, number][]; shape: THREE.Shape }[] = [];
+
+  for (const poly of rawContours) {
+    // Check if this contour lies inside an already-created outer shape (making it a hole)
+    let parent: { poly: [number, number][]; shape: THREE.Shape } | null = null;
+    for (const candidate of outerPolys) {
+      if (pointInPoly(poly[0], candidate.poly)) {
+        parent = candidate;
+      }
+    }
+
+    if (parent) {
+      const hole = new THREE.Path();
+      hole.moveTo(poly[0][0], poly[0][1]);
+      for (let i = 1; i < poly.length; i++) hole.lineTo(poly[i][0], poly[i][1]);
+      hole.closePath();
+      parent.shape.holes.push(hole);
+    } else {
+      const shape = new THREE.Shape();
+      shape.moveTo(poly[0][0], poly[0][1]);
+      for (let i = 1; i < poly.length; i++) shape.lineTo(poly[i][0], poly[i][1]);
+      shape.closePath();
+      shapes.push(shape);
+      outerPolys.push({ poly, shape });
+    }
+  }
+
+  return shapes;
+}
+
+/**
+ * Converts any SVG string into extruded Three.js Shapes
+ */
+export function svgTo3DShapes(svgMarkup: string): THREE.Shape[] {
+  const loader = new SVGLoader();
+  const data = loader.parse(svgMarkup);
+  const shapes: THREE.Shape[] = [];
+
+  for (const path of data.paths) {
+    const subShapes = SVGLoader.createShapes(path);
+    for (const s of subShapes) {
+      shapes.push(s);
+    }
+  }
+  return shapes;
+}
+
+/**
+ * Builds a centered, normalized 3D Mesh Group ready for Three.js viewport & Blender export
+ */
+export function build3DMeshGroup(
+  shapes: THREE.Shape[],
+  opts: Mesh3DOptions,
+  flipY = false
+): THREE.Group {
+  const group = new THREE.Group();
+  group.name = 'KhattAI_3D_Object';
+  if (shapes.length === 0) return group;
+
+  const material = new THREE.MeshStandardMaterial({
+    color: new THREE.Color(opts.color),
+    metalness: opts.metalness,
+    roughness: opts.roughness,
+    emissive: opts.emissive ? new THREE.Color(opts.emissive) : new THREE.Color('#000000'),
+    emissiveIntensity: opts.emissiveIntensity ?? 0,
+  });
+
+  const extrudeSettings: THREE.ExtrudeGeometryOptions = {
+    depth: opts.depth,
+    bevelEnabled: opts.bevelThickness > 0 && opts.bevelSize > 0,
+    bevelThickness: opts.bevelThickness,
+    bevelSize: opts.bevelSize,
+    bevelSegments: opts.bevelSegments,
+    curveSegments: 8,
+  };
+
+  for (let i = 0; i < shapes.length; i++) {
+    const geom = new THREE.ExtrudeGeometry(shapes[i], extrudeSettings);
+    if (flipY) {
+      geom.scale(1, -1, 1);
+    }
+    const mesh = new THREE.Mesh(geom, material);
+    mesh.name = `Khatt_Part_${i + 1}`;
+    mesh.castShadow = true;
+    mesh.receiveShadow = true;
+    group.add(mesh);
+  }
+
+  // Normalize scale and center at origin (0, 0, 0)
+  const box = new THREE.Box3().setFromObject(group);
+  const size = new THREE.Vector3();
+  const center = new THREE.Vector3();
+  box.getSize(size);
+  box.getCenter(center);
+
+  const maxDim = Math.max(size.x, size.y, 1);
+  const targetScale = 4.2 / maxDim;
+
+  for (const child of group.children) {
+    const m = child as THREE.Mesh;
+    m.geometry.translate(-center.x, -center.y, -center.z);
+    m.geometry.scale(targetScale, targetScale, targetScale);
+  }
+
+  return group;
+}
+
+export async function exportGroupToGLB(group: THREE.Group): Promise<Blob> {
+  const exporter = new GLTFExporter();
+  return new Promise((resolve, reject) => {
+    exporter.parse(
+      group,
+      (result) => {
+        if (result instanceof ArrayBuffer) {
+          resolve(new Blob([result], { type: 'model/gltf-binary' }));
+        } else {
+          resolve(new Blob([JSON.stringify(result)], { type: 'application/json' }));
+        }
+      },
+      (err) => reject(err),
+      { binary: true }
+    );
+  });
+}
+
+export function exportGroupToOBJ(group: THREE.Group): Blob {
+  const exporter = new OBJExporter();
+  const objText = exporter.parse(group);
+  return new Blob([objText], { type: 'text/plain;charset=utf-8' });
+}
+
+export function exportGroupToSTL(group: THREE.Group): Blob {
+  const exporter = new STLExporter();
+  const stlBuffer = exporter.parse(group, { binary: true });
+  return new Blob([stlBuffer as unknown as ArrayBuffer], { type: 'application/octet-stream' });
+}
+
+export function generateBlenderPythonScript(opts: {
+  mode: 'text' | 'svg';
+  text: string;
+  depth: number;
+  bevel: number;
+  color: string;
+  metalness: number;
+  roughness: number;
+}): string {
+  const hex = opts.color.replace('#', '');
+  const r = (parseInt(hex.slice(0, 2), 16) / 255).toFixed(3);
+  const g = (parseInt(hex.slice(2, 4), 16) / 255).toFixed(3);
+  const b = (parseInt(hex.slice(4, 6), 16) / 255).toFixed(3);
+
+  return `# Khatt AI (خَطّ AI) — Deterministic Blender Python Script (Zero AI)
+# Run in Blender: Scripting -> Open -> Run Script
+import bpy
+
+bpy.ops.object.select_all(action='SELECT')
+bpy.ops.object.delete(use_global=False)
+
+# 1. Create 3D Text Object
+bpy.ops.object.text_add(location=(0, 0, 0), rotation=(1.5708, 0, 0))
+obj = bpy.context.active_object
+obj.name = "KhattAI_3D"
+obj.data.body = """${opts.text.replace(/"/g, '\\"')}"""
+obj.data.align_x = 'CENTER'
+obj.data.align_y = 'CENTER'
+obj.data.extrude = ${(opts.depth * 0.015).toFixed(3)}
+obj.data.bevel_depth = ${(opts.bevel * 0.008).toFixed(3)}
+obj.data.bevel_resolution = 4
+
+# 2. Convert to clean Mesh
+bpy.ops.object.convert(target='MESH')
+
+# 3. Assign PBR Material
+mat = bpy.data.materials.new(name="KhattAI_Material")
+mat.use_nodes = True
+bsdf = mat.node_tree.nodes.get("Principled BSDF")
+if bsdf:
+    bsdf.inputs["Base Color"].default_value = (${r}, ${g}, ${b}, 1.0)
+    bsdf.inputs["Metallic"].default_value = ${opts.metalness.toFixed(2)}
+    bsdf.inputs["Roughness"].default_value = ${opts.roughness.toFixed(2)}
+obj.data.materials.append(mat)
+
+# 4. Add Studio Key Light
+bpy.ops.object.light_add(type='AREA', location=(3, -3, 4))
+light = bpy.context.active_object
+light.data.energy = 300
+light.data.size = 3
+`;
+}
