@@ -19,7 +19,7 @@ export function AiIntegrationModal({ open, onClose, totalFonts }: AiIntegrationM
   const configs: Record<PlatformTab, { title: string; desc: string; code: string }> = {
     antigravity: {
       title: 'Google Antigravity (MCP + SKILL.md)',
-      desc: 'أضف سيرفر خَطّ AI إلى إعدادات MCP في Antigravity ليتمكن الوكيل من البحث عن الخطوط واختيار الأوزان والتنسيق تلقائياً.',
+      desc: 'أضف سيرفر ديزاينيشن AI إلى إعدادات MCP في Antigravity ليتمكن الوكيل من البحث عن الخطوط واختيار الأوزان والتنسيق تلقائياً.',
       code: `{
   "mcpServers": {
     "khatt-ai": {
@@ -63,7 +63,7 @@ export function AiIntegrationModal({ open, onClose, totalFonts }: AiIntegrationM
       title: 'Cursor / Windsurf / GitHub Copilot',
       desc: 'انسخ ملف .cursorrules أو copilot-instructions.md من مجلد ai-integrations/ داخل مشروعك، أو أضف رابط llms.txt.',
       code: `# .cursorrules
-When choosing Arabic or English fonts, query the Khatt AI catalog:
+When choosing Arabic or English fonts, query the Designition AI catalog:
 - Catalog JSON: /api/fonts.json (${totalFonts}+ fonts)
 - AI Index: /llms.txt
 - Prefer IBM Plex Sans Arabic, Alexandria, or Cairo for UI/Infographics.
@@ -113,7 +113,7 @@ node packages/mcp-server/dist/index.js`,
             </div>
             <div>
               <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">
-                ربط خَطّ AI مع وكلاء الذكاء الاصطناعي
+                ربط ديزاينيشن AI مع وكلاء الذكاء الاصطناعي
               </h2>
               <p className="text-xs text-slate-500 dark:text-slate-400">
                 أداة مفتوحة المصدر لـ GitHub تدعم Antigravity و Claude و ChatGPT و Cursor

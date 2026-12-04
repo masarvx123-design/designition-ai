@@ -1,9 +1,81 @@
 export type MotionCategory =
   | 'match-cut'
   | 'writing-stroke'
-  | 'kinetic-arabic'
-  | 'elastic-3d'
-  | 'glitch-fx';
+  | 'animate-gsap'
+  | 'rough-notation'
+  | 'viral-captions';
+
+export type EnterAnim =
+  | 'bounceIn'
+  | 'bounceInDown'
+  | 'bounceInUp'
+  | 'bounceInLeft'
+  | 'bounceInRight'
+  | 'backInDown'
+  | 'backInUp'
+  | 'backInLeft'
+  | 'backInRight'
+  | 'zoomIn'
+  | 'zoomInDown'
+  | 'zoomInUp'
+  | 'zoomOutIn'
+  | 'flipInX'
+  | 'flipInY'
+  | 'rotateIn'
+  | 'rotateInDownLeft'
+  | 'rotateInDownRight'
+  | 'lightSpeedInRight'
+  | 'lightSpeedInLeft'
+  | 'jackInTheBox'
+  | 'rollIn'
+  | 'blurFocusIn'
+  | 'wipeRTL'
+  | 'wipeLTR'
+  | 'wipeCenter'
+  | 'irisOpen'
+  | 'maskedRise'
+  | 'none';
+
+export type LoopAnim =
+  | 'none'
+  | 'pulse'
+  | 'rubberBand'
+  | 'tada'
+  | 'wobble'
+  | 'jello'
+  | 'swing'
+  | 'heartBeat'
+  | 'float'
+  | 'shakeX'
+  | 'shakeY'
+  | 'skewPulse'
+  | 'breathe';
+
+export type DecoratorType =
+  | 'none'
+  | 'highlight'
+  | 'underline'
+  | 'doubleUnderline'
+  | 'circle'
+  | 'box'
+  | 'bracket'
+  | 'strike'
+  | 'cross'
+  | 'pill'
+  | 'extrude3d'
+  | 'rgbSplit'
+  | 'goldShine'
+  | 'sticker';
+
+export interface MotionRecipe {
+  kind: 'match-cut' | 'cursor' | 'kinetic';
+  enter: EnterAnim;
+  loop: LoopAnim;
+  decorator?: DecoratorType;
+  bg?: 'white' | 'dark' | 'orange';
+  cursorStyle?: 'bar' | 'thick' | 'terminal' | 'underline' | 'highlight';
+  matchCutVariant?: 'classic' | 'radial-blur' | 'dark-grid' | 'arabic-press' | 'orange-pulse' | 'news-ticker';
+}
 
 export interface MotionEffect {
   id: string;
@@ -12,153 +84,247 @@ export interface MotionEffect {
   category: MotionCategory;
   descriptionAr: string;
   badge?: string;
+  recipe: MotionRecipe;
 }
 
 export const MOTION_CATEGORIES: { id: MotionCategory | 'all'; labelAr: string; labelEn: string }[] = [
-  { id: 'all', labelAr: 'الكل (115+)', labelEn: 'All (115+)' },
-  { id: 'match-cut', labelAr: 'ماتش كت (Match Cut)', labelEn: 'Match Cut' },
-  { id: 'writing-stroke', labelAr: 'الكتابة والمؤشر |', labelEn: 'Typing & Cursor |' },
-  { id: 'kinetic-arabic', labelAr: 'تايبوجرافي عربي قوي', labelEn: 'Arabic Kinetic' },
-  { id: 'elastic-3d', labelAr: 'موشن سينمائي و 3D', labelEn: 'Cinematic & 3D' },
-  { id: 'glitch-fx', labelAr: 'تأثيرات بصرية و FX', labelEn: 'Glitch & FX' },
+  { id: 'all', labelAr: 'الكل (216)', labelEn: 'All (216)' },
+  { id: 'match-cut', labelAr: 'ماتش كت (6)', labelEn: 'Match Cut' },
+  { id: 'writing-stroke', labelAr: 'عامود الكتابة | (30)', labelEn: 'Typewriter |' },
+  { id: 'animate-gsap', labelAr: 'مكتبة Animate & GSAP (72)', labelEn: 'Animate & GSAP' },
+  { id: 'rough-notation', labelAr: 'رسم وتظليل Rough (54)', labelEn: 'Rough Notation' },
+  { id: 'viral-captions', labelAr: 'تايبوجرافي الريلز 3D (54)', labelEn: 'Reels & 3D' },
 ];
 
-type RawEffect = [string, string, string, MotionCategory, string, string?];
-
-const RAW_EFFECTS: RawEffect[] = [
-  // 1. MATCH CUT & EDITORIAL (12)
-  ['match-cut-classic', 'ماتش كت كلاسيك', 'Match Cut Classic', 'match-cut', 'ورق مجعد ومقالات متسارعة مع الكلمة المظللة داخل الجملة', 'الأكثر طلباً'],
-  ['match-cut-radial-blur', 'ماتش كت ضبابي', 'Match Cut Radial Blur', 'match-cut', 'ضبابية حركية على السطور المحيطة مع وضوح حاد للكلمة داخل النص', 'مرجع #1'],
-  ['match-cut-dark-grid', 'ماتش كت شبكة داكنة', 'Match Cut Dark Grid', 'match-cut', 'شبكة داكنة احترافية مع تظليل متوهج وتبدل سريع للقطات', 'مرجع #2'],
-  ['match-cut-arabic-press', 'ماتش كت الصحافة العربية', 'Match Cut Arabic Press', 'match-cut', 'مقالات عربية متسارعة مع تثبيت الكلمة المظللة في قلب السطر'],
-  ['match-cut-orange-pulse', 'ماتش كت خط البرتقالي', 'Match Cut Orange Pulse', 'match-cut', 'خلفية بيضاء نقية مع ومضات برتقالية سريعة وتظليل حاد'],
-  ['match-cut-magazine', 'ماتش كت مجلات', 'Match Cut Magazine', 'match-cut', 'تبديل سريع بين تخطيطات المجلات والعناوين الصحفية'],
-  ['match-cut-typewriter-flash', 'ماتش كت آلة كاتبة', 'Match Cut Typewriter Flash', 'match-cut', 'إطارات سريعة بنمط الآلة الكاتبة وتثبيت الكلمة'],
-  ['match-cut-split-zoom', 'ماتش كت زووم منقسم', 'Match Cut Split Zoom', 'match-cut', 'تقسيم بصري متزامن مع تقريب تدريجي على الكلمة'],
-  ['match-cut-high-contrast', 'ماتش كت تباين عالٍ', 'Match Cut High Contrast', 'match-cut', 'أبيض وأسود حاد مع علامة تحديد فاقعة'],
-  ['match-cut-news-ticker', 'ماتش كت شريط أخبار', 'Match Cut News Ticker', 'match-cut', 'شريط أخبار متحرك خلف الكلمة مع تقطيع إيقاعي'],
-  ['match-cut-paper-tear', 'ماتش كت قصاصات ورق', 'Match Cut Paper Tear', 'match-cut', 'حواف ورق ممزقة متبدلة خلف النص المظلل'],
-  ['match-cut-cinematic-strobe', 'ماتش كت وميض سينمائي', 'Match Cut Cinematic Strobe', 'match-cut', 'تناوب سريع بين الإضاءة والظلام مع قفل بصري للكلمة'],
-
-  // 2. TYPING CURSOR | & WRITING STROKES (26 — featuring the exact vertical cursor | style!)
-  ['cursor-typewriter-dark', 'كتابة بمؤشر | داكن', 'Cursor Type Dark |', 'writing-stroke', 'عامود النص النابض | يكتب الكلمة بسلاسة على خلفية داكنة', 'جديد'],
-  ['cursor-typewriter-white', 'كتابة بمؤشر | أبيض', 'Cursor Type White |', 'writing-stroke', 'عامود النص البرتقالي | يكتب الكلمة بنقاء استوديو أبيض', 'جديد'],
-  ['cursor-terminal-decode', 'فك تشفير الطرفية |', 'Terminal Decode |', 'writing-stroke', 'كتابة تقنية بمؤشر | مع فك تشفير الرموز قبل ثبات الكلمة'],
-  ['cursor-bar-wipe', 'مسح عامود النص السميك', 'Cursor Bar Sweep', 'writing-stroke', 'عمود ضوئي يمسح الشاشة ويكشف الكلمة خلفه'],
-  ['cursor-highlight-type', 'كتابة + تظليل فوري |', 'Cursor + Highlight', 'writing-stroke', 'عامود الكتابة | يكتب الكلمة ثم يسحب خلفها تظليلاً لونياً'],
-  ['cursor-underline-type', 'كتابة + تسطير متزامن |', 'Cursor + Underline', 'writing-stroke', 'كتابة الكلمة بمؤشر | مع رسم خط برتقالي أسفلها'],
-  ['ink-pen-draw', 'رسم قلم الحبر السائل', 'Ink Pen Draw', 'writing-stroke', 'كشف انسيابي مع رأس قلم مضيء يتتبع حافة الكتابة'],
-  ['brush-sweep', 'ضربة فرشاة عريضة', 'Brush Sweep', 'writing-stroke', 'مسحة فرشاة سريعة تكشف الكلمة بزخم بصري'],
-  ['marker-highlight-swipe', 'سحب ماركر التظليل', 'Marker Highlight Swipe', 'writing-stroke', 'رسم مستطيل الماركر الفسفوري خلف الكلمة بحركة يدوية'],
-  ['double-underline-draw', 'تسطير مزدوج حركي', 'Double Underline Draw', 'writing-stroke', 'رسم خطين متوازيين أسفل الكلمة بانبثاق'],
-  ['circle-sketch-loop', 'دائرة رسم يدوي', 'Circle Sketch Loop', 'writing-stroke', 'رسم دائرة حرة باليد تحيط بالكلمة وتبرزها'],
-  ['box-frame-draw', 'إطار هندسي متكامل', 'Box Frame Draw', 'writing-stroke', 'رسم صندوق إطار رباعي يلتف حول النص'],
-  ['calligraphy-qalam', 'قصب الخط العربي', 'Calligraphy Qalam', 'writing-stroke', 'ظهور بزاوية قصبة الخط العربي مع نقطة الحبر'],
-  ['laser-etch', 'نقش بشعاع الليزر', 'Laser Etch', 'writing-stroke', 'شعاع ليزر برتقالي ينقش الكلمة على خلفية داكنة'],
-  ['ink-drop-bloom', 'انفجار قطرة الحبر', 'Ink Drop Bloom', 'writing-stroke', 'توسع دائري سريع كسقوط قطرة حبر مركزة'],
-  ['ribbon-unfold', 'فتح الشريط السينمائي', 'Ribbon Unfold', 'writing-stroke', 'انفتاح شريط أفقي من المنتصف يكشف الكلمة'],
-  ['stamp-press', 'ضغطة الختم القوية', 'Stamp Press', 'writing-stroke', 'ختم قوي من الأعلى مع ارتداد واهتزاز لحظي'],
-  ['bracket-reveal', 'أقواس التوثيق المتحركة', 'Bracket Reveal', 'writing-stroke', 'تمدد قوسين احترافيين من المنتصف لاحتواء الكلمة'],
-  ['strike-and-replace', 'خط الشطب المتوهج', 'Strike Glow Reveal', 'writing-stroke', 'مرور خط حاد عبر الكلمة مع وميض انبثاق'],
-  ['sketch-arrow-callout', 'سهم التوجيه اليدوي', 'Sketch Arrow Callout', 'writing-stroke', 'رسم سهم متحرك يشير للكلمة مع نبضة تكبير'],
-  ['gold-foil-shine', 'لمعان الذهب المعدني', 'Gold Foil Shine', 'writing-stroke', 'شعاع إضاءة مائل يمر فوق الحروف بلمعان فاخر'],
-  ['neon-sign-ignite', 'إشعال لوحة النيون', 'Neon Sign Ignite', 'writing-stroke', 'اشتعال متدرج لإطار النيون والنص مع هالة ضوئية'],
-  ['masked-baseline-rise', 'ظهور من خط الأساس', 'Masked Baseline Rise', 'writing-stroke', 'صعود حاد للكلمة من خلف قناع مخفي على السطر'],
-  ['split-curtain-mask', 'انقسام الستارة الحاد', 'Split Curtain Mask', 'writing-stroke', 'انفتاح مصراعي الستارة من خط المنتصف'],
-  ['diagonal-blade-wipe', 'قطع الشفرة القطري', 'Diagonal Blade Wipe', 'writing-stroke', 'كشف قطري سريع بزاوية 45 درجة مع خط ضوئي'],
-  ['iris-camera-open', 'فتحة عدسة الكاميرا', 'Iris Camera Open', 'writing-stroke', 'توسع دائري متسارع يكشف الكلمة في المركز'],
-
-  // 3. ARABIC KINETIC & REELS HOOKS (25)
-  ['word-rise-rtl', 'صعود الكلمات RTL', 'Word Rise RTL', 'kinetic-arabic', 'صعود متدرج كلمة بكلمة باحترام كامل لاتجاه العربية'],
-  ['word-slide-rtl', 'انزلاق عربي متتابع', 'Word Slide RTL', 'kinetic-arabic', 'دخول سريع من اليمين لليسار لكل كلمة بالتتابع'],
-  ['word-highlight-sweep', 'تظليل الكلمات المتنقل', 'Word Highlight Sweep', 'kinetic-arabic', 'تلوين وإبراز كل كلمة بدورها داخل الجملة'],
-  ['subtitle-highlight', 'كابشن الشورتات الفيروسي', 'Viral Subtitle Pop', 'kinetic-arabic', 'تضخيم الكلمة النشطة داخل كبسولة لونية مثل الريلز'],
-  ['reel-hook-slam', 'هوك الريلز الصادم', 'Reel Hook Slam', 'kinetic-arabic', 'ضربة دخول عملاقة لأول ثانية مع ارتداد واهتزاز'],
-  ['majlis-editorial', 'مانشيت تحريري فخم', 'Majlis Editorial', 'kinetic-arabic', 'ظهور رسمي مع خط ذهبي/برتقالي يمتد أسفل العنوان'],
-  ['diwani-flow', 'موجة ديوانية مرنة', 'Diwani Wave Flow', 'kinetic-arabic', 'تموج رأسي وإمالة سلسة تحافظ على اتصال الحروف'],
-  ['kufi-geometric-lock', 'قفل كوفي هندسي', 'Kufi Geometric Lock', 'kinetic-arabic', 'انقباض هندسي حاد يستقر على شبكة خطوط'],
-  ['poster-headline-drop', 'سقوط عنوان البوستر', 'Poster Headline Drop', 'kinetic-arabic', 'هبوط ثقيل من حجم مضاعف مع موجة صدمة'],
-  ['social-story-pop', 'انبثاق الستوري المرن', 'Social Story Pop', 'kinetic-arabic', 'دخول زنبركي سريع مع نبضة إيقاعية مستمرة'],
-  ['dual-language-flip', 'قلب 3D عربي/إنجليزي', 'Dual Language Flip', 'kinetic-arabic', 'دوران ثلاثي الأبعاد حول المحور العمودي'],
-  ['callout-badge', 'كبسولة التنبيه الذكية', 'Callout Badge Pill', 'kinetic-arabic', 'انبثاق كبسولة برتقالية/صفراء تحتضن الكلمة'],
-  ['spotlight-word', 'كشاف المسرح المتحرك', 'Spotlight Scan', 'kinetic-arabic', 'بقعة ضوء دائرية تتحرك وتكشف الكلمة على خلفية داكنة'],
-  ['echo-stack', 'تراكم الصدى الثلاثي', 'Echo Stack', 'kinetic-arabic', '3 نسخ صدى ملونة تتجمع بسرعة في المركز'],
-  ['crown-title', 'تاج العنوان المتناظر', 'Crown Title', 'kinetic-arabic', 'شريط علوي يمتد فوق الكلمة مع ظهور متدرج'],
-  ['kinetic-marquee-bg', 'شريط خلفية متحرك', 'Kinetic Marquee BG', 'kinetic-arabic', 'سطور متكررة تتحرك بالخلفية مع تثبيت الكلمة بالمركز'],
-  ['sticker-peel-pop', 'ملصق ثلاثي الأبعاد', 'Sticker Peel Pop', 'kinetic-arabic', 'تأثير ملصق بحدود بيضاء وظل عميق يقفز للشاشة'],
-  ['news-breaking-bar', 'شريط عاجل إخباري', 'Breaking News Bar', 'kinetic-arabic', 'دخول شريط عاجل برتقالي متسارع يحمل الكلمة'],
-  ['quote-card-slide', 'بطاقة اقتباس عائمة', 'Quote Card Slide', 'kinetic-arabic', 'انزلاق بطاقة بيضاء بظل ناعم وعلامة تنصيص'],
-  ['pulse-ring-arabic', 'حلقات النبض المتوسعة', 'Pulse Rings', 'kinetic-arabic', 'دوائر طاقة برتقالية تنطلق من خلف الكلمة باستمرار'],
-  ['slam-split-arabic', 'انفلاق متناظر', 'Symmetrical Split', 'kinetic-arabic', 'انبثاق من خط المركز مع خطين متباعدين للأعلى والأسفل'],
-  ['tilt-stamp-arabic', 'ختم مائل سريع', 'Tilted Stamp Slam', 'kinetic-arabic', 'دخول مائل بزاوية حادة يستقر بضربة قوية'],
-  ['highlight-marker-double', 'تظليل مزدوج الألوان', 'Dual Marker Swipe', 'kinetic-arabic', 'طبقتا تظليل متعاكستان تنسحبان خلف النص'],
-  ['kinetic-zoom-bounce', 'تقريب وارتداد حاد', 'Zoom Bounce Snap', 'kinetic-arabic', 'اقتراب فائق السرعة مع ارتداد مطاطي محكوم'],
-  ['countdown-beat-pop', 'نبضة الإيقاع السريع', 'Beat Sync Pop', 'kinetic-arabic', 'تزامن نبضات التكبير مع إيقاع 120 BPM'],
-
-  // 4. CINEMATIC KINETIC & 3D MOTION (28)
-  ['spring-pop', 'انبثاق زنبركي فيزيائي', 'Spring Physics Pop', 'elastic-3d', 'تمدد فيزيائي ناعم بالزنبرك مع استقرار دقيق'],
-  ['snap-zoom-in', 'تقريب خاطف (Snap Zoom)', 'Snap Zoom In', 'elastic-3d', 'زووم سريع إلى الأمام بتسارع أسي وتخامد سلس'],
-  ['snap-zoom-out', 'تبعيد خاطف من العمق', 'Snap Zoom Out', 'elastic-3d', 'انطلاق من حجم ضخم ليستقر في قلب الشاشة'],
-  ['whip-pan-rtl', 'سحب كاميرا خاطف لليسار', 'Whip Pan Left', 'elastic-3d', 'حركة كاميرا سريعة جداً مع تمويه حركي (Motion Blur)'],
-  ['whip-pan-ltr', 'سحب كاميرا خاطف لليمين', 'Whip Pan Right', 'elastic-3d', 'اندفاع جانبي خاطف من اليسار مع تمويه حركي'],
-  ['elastic-bounce', 'ارتداد مطاطي حي', 'Elastic Bounce', 'elastic-3d', 'هبوط مع ارتدادات مطاطية متناقصة'],
-  ['gravity-drop', 'سقوط الجاذبية الثقيل', 'Gravity Drop', 'elastic-3d', 'سقوط من أعلى الكادر بتسارع الجاذبية وارتطام'],
-  ['rise-and-settle', 'صعود واستقرار سينمائي', 'Rise & Settle', 'elastic-3d', 'ارتفاع سلس من الأسفل مع تخفيف أسي'],
-  ['squash-and-stretch', 'ضغط وتمدد مطاطي', 'Squash & Stretch', 'elastic-3d', 'تشوه مرن في الارتفاع والعرض عند الظهور'],
-  ['flip-3d-x', 'قلب 3D أفقي', 'Flip 3D X-Axis', 'elastic-3d', 'دوران ثلاثي الأبعاد حول المحور الأفقي'],
-  ['flip-3d-y', 'قلب 3D عمودي', 'Flip 3D Y-Axis', 'elastic-3d', 'دوران ثلاثي الأبعاد حول المحور العمودي'],
-  ['swing-pendulum', 'تأرجح البندول المعلق', 'Swing Pendulum', 'elastic-3d', 'تأرجح فيزيائي متناقص حتى الثبات التام'],
-  ['heartbeat-pulse', 'نبضة القلب القوية', 'Heartbeat Pulse', 'elastic-3d', 'نبضتان متتاليتان تحاكيان خفقان القلب'],
-  ['impact-slam', 'ارتطام مع اهتزاز كاميرا', 'Impact Camera Shake', 'elastic-3d', 'ضربة ثقيلة مع اهتزاز لحظي قوي في الكادر'],
-  ['focus-pull', 'سحب التركيز البؤري', 'Cinema Focus Pull', 'elastic-3d', 'انتقال من ضبابية عدسة قوية إلى حدة تامة'],
-  ['kinetic-tilt', 'ميلان حركي ديناميكي', 'Kinetic Tilt', 'elastic-3d', 'دخول بزاوية مائلة مع تكبير متزامن'],
-  ['stamp-bounce-3d', 'ختم 3D مرتد', '3D Stamp Bounce', 'elastic-3d', 'نزول عمودي مع ظل 3D يتمدد عند الارتطام'],
-  ['accordion-expand', 'تمدد الأكورديون', 'Accordion Expand', 'elastic-3d', 'انفراد أفقي زنبركي من المنتصف'],
-  ['card-deal', 'رمي البطاقة السريع', 'Card Deal Snap', 'elastic-3d', 'دخول مائل سريع يشبه رمي بطاقة على طاولة'],
-  ['magnet-snap', 'جذب مغناطيسي متسارع', 'Magnet Snap', 'elastic-3d', 'انجذاب سريع نحو المركز مع توقف مغناطيسي'],
-  ['shockwave-ring', 'موجة صدمة برتقالية', 'Shockwave Ring', 'elastic-3d', 'حلقة طاقة متسعة تنطلق لحظة ظهور الكلمة'],
-  ['kinetic-doors-open', 'انفتاح الأبواب الحركي', 'Kinetic Doors Open', 'elastic-3d', 'شريطا قفل ينفصلان ليكشفا الكلمة بتكبير مفاجئ'],
-  ['zoom-through-ghost', 'اختراق الشبح العملاق', 'Zoom Through Ghost', 'elastic-3d', 'نسخة عملاقة مفرغة تقترب وتختفي لتكشف الكلمة'],
-  ['spin-blur-lock', 'دوران سريع وقفل', 'Spin Blur Lock', 'elastic-3d', 'دوران كامل سريع مع قفل حاد في المنتصف'],
-  ['rubber-snap-pulse', 'شد المطاط المتكرر', 'Rubber Snap', 'elastic-3d', 'شد عرضي متناوب يعطي حيوية مستمرة'],
-  ['elevate-shadow-3d', 'ارتفاع بظل سينمائي', 'Elevate 3D Shadow', 'elastic-3d', 'صعود البطاقة مع تمدد الظل الناعم أسفلها'],
-  ['flip-flap-clock', 'لوحة المطار الميكانيكية', 'Split-Flap Flip', 'elastic-3d', 'انقلاب ميكانيكي متسارع يشبه لوحات المطارات'],
-  ['isometric-extrude-pop', 'انبثاق أيزومتريك مجسم', 'Isometric 3D Pop', 'elastic-3d', 'إمالة هندسية مع عمق 3D متعدد الطبقات'],
-
-  // 5. GLITCH, CYBER & VISUAL FX (24)
-  ['chromatic-split', 'انقسام لوني RGB', 'Chromatic RGB Split', 'glitch-fx', 'فصل القنوات اللونية السيان والبرتقالي مع اندماج'],
-  ['digital-glitch', 'تشويش رقمي حاد', 'Digital Glitch', 'glitch-fx', 'تقطيع رقمي أفقي واهتزاز شرائح بتردد عالٍ'],
-  ['scanline-sweep', 'مسح خطوط التلفاز', 'Scanline Sweep', 'glitch-fx', 'ظهور عبر خطوط مسح ضوئية متحركة'],
-  ['pixel-dissolve', 'تجمع البكسلات الرقمية', 'Pixel Assemble', 'glitch-fx', 'تلاشي مربعات رقمية متطايرة لتشكيل الكلمة'],
-  ['matrix-rain', 'مطر الشيفرة الخضراء', 'Matrix Code Rain', 'glitch-fx', 'أعمدة أرقام وحروف تتساقط خلف النص المتوهج'],
-  ['hologram-flicker', 'إسقاط الهولوجرام', 'Hologram Projection', 'glitch-fx', 'وميض ضوئي مستقبلي مع خطوط أفقية متقطعة'],
-  ['extrude-3d-shadow', 'تجسيم 3D متعدد الطبقات', '3D Block Extrude', 'glitch-fx', 'عمق ثلاثي الأبعاد صلب بـ 12 طبقة متدرجة'],
-  ['perspective-zoom', 'اقتراب منظوري عميق', 'Perspective Zoom', 'glitch-fx', 'زووم من عمق الفضاء بزاوية درامية'],
-  ['glass-blur-reveal', 'كشف اللوح الزجاجي', 'Glassmorphism Card', 'glitch-fx', 'بطاقة زجاجية ضبابية تنزلق مع لمعة ضوئية'],
-  ['liquid-wave', 'تموج السائل المرن', 'Liquid Wave', 'glitch-fx', 'تشوه موجي سائل ينساب حتى الاستقرار'],
-  ['echo-trail', 'ذيل الصدى المتدرج', 'Echo Trail', 'glitch-fx', 'أثر حركي بأربع طبقات متدرجة الشفافية'],
-  ['ghost-duplicate', 'انقسام الشبح المزدوج', 'Ghost Duplicate', 'glitch-fx', 'نسختان متعاكستان تتصادمان وتتحدان في المركز'],
-  ['vhs-tracking', 'تشويش شريط VHS', 'VHS Retro Tracking', 'glitch-fx', 'خطوط شريط الفيديو القديم مع ألوان متداخلة'],
-  ['cyber-grid', 'شبكة السايبر المتحركة', 'Cyber Grid', 'glitch-fx', 'شبكة منظورية برتقالية تنساب أسفل النص'],
-  ['hud-target-lock', 'قفل هدف HUD المستقبلي', 'HUD Target Lock', 'glitch-fx', 'زوايا تصويب ذكية تدور وتنغلق حول الكلمة'],
-  ['laser-grid-scan', 'مسح شبكة الليزر', 'Laser Grid Scan', 'glitch-fx', 'خط ليزر يمسح الكلمة ذهاباً وإياباً مع توهج'],
-  ['rgb-glitch-slam', 'ضربة غليتش + RGB', 'RGB Glitch Slam', 'glitch-fx', 'ارتطام مع انقسام لوني وتقطيع إطارات سريع'],
-  ['particle-burst-orange', 'انفجار شرارات برتقالية', 'Orange Spark Burst', 'glitch-fx', 'تطاير جزيئات برتقالية متوهجة لحظة ظهور الكلمة'],
-  ['aurora-glow-shift', 'توهج الشفق المتحرك', 'Aurora Glow Shift', 'glitch-fx', 'هالات ضوئية ملونة تسبح خلف النص'],
-  ['radar-sweep-reveal', 'مسح الرادار الدائري', 'Radar Sweep', 'glitch-fx', 'شعاع رادار دوّار يكشف النص مع دوائر قياس'],
-  ['strobe-flash-cut', 'وميض الفلاش الإيقاعي', 'Strobe Flash Cut', 'glitch-fx', 'ومضات فلاش حادة متناوبة أبيض وأسود'],
-  ['kinetic-halftone-pop', 'نقاط الكوميكس المنبثقة', 'Halftone Comic Pop', 'glitch-fx', 'خلفية نقاط كوميكس مع ظل صلب حاد وانبثاق'],
-  ['warp-speed-streaks', 'خطوط السرعة الفائقة', 'Warp Speed Streaks', 'glitch-fx', 'خطوط انطلاق سريعة من العمق تحيط بالكلمة'],
-  ['cinema-letterbox-open', 'انفتاح كادر السينما', 'Cinema Letterbox', 'glitch-fx', 'أشرطة سينمائية سوداء تنفتح لتكشف العنوان'],
+const EFFECTS: MotionEffect[] = [
+  // 1. MATCH CUT (6 distinct real variants)
+  {
+    id: 'match-cut-classic',
+    nameAr: 'ماتش كت كلاسيك',
+    nameEn: 'Match Cut Classic',
+    category: 'match-cut',
+    descriptionAr: 'مقالات ورقية متسارعة مع تثبيت الكلمة المظللة داخل الجملة',
+    badge: 'مرجع',
+    recipe: { kind: 'match-cut', enter: 'none', loop: 'pulse', matchCutVariant: 'classic' },
+  },
+  {
+    id: 'match-cut-radial-blur',
+    nameAr: 'ماتش كت ضبابي',
+    nameEn: 'Match Cut Radial Blur',
+    category: 'match-cut',
+    descriptionAr: 'تمويه حركي للسطور المحيطة مع وضوح حاد للكلمة المركزية',
+    badge: 'مرجع #1',
+    recipe: { kind: 'match-cut', enter: 'none', loop: 'pulse', matchCutVariant: 'radial-blur' },
+  },
+  {
+    id: 'match-cut-dark-grid',
+    nameAr: 'ماتش كت شبكة داكنة',
+    nameEn: 'Match Cut Dark Grid',
+    category: 'match-cut',
+    descriptionAr: 'شبكة داكنة احترافية مع توهج برتقالي وتكبير إيقاعي',
+    badge: 'مرجع #2',
+    recipe: { kind: 'match-cut', enter: 'none', loop: 'pulse', matchCutVariant: 'dark-grid' },
+  },
+  {
+    id: 'match-cut-arabic-press',
+    nameAr: 'ماتش كت الصحافة العربية',
+    nameEn: 'Match Cut Arabic Press',
+    category: 'match-cut',
+    descriptionAr: 'عناوين صحفية عربية متبدلة مع إبراز الكلمة بالماركر',
+    recipe: { kind: 'match-cut', enter: 'none', loop: 'pulse', matchCutVariant: 'arabic-press' },
+  },
+  {
+    id: 'match-cut-orange-pulse',
+    nameAr: 'ماتش كت أبيض وبرتقالي',
+    nameEn: 'Match Cut Orange Pulse',
+    category: 'match-cut',
+    descriptionAr: 'تدرجات ورقية برتقالية ونقية متناوبة بسرعة',
+    recipe: { kind: 'match-cut', enter: 'none', loop: 'pulse', matchCutVariant: 'orange-pulse' },
+  },
+  {
+    id: 'match-cut-news-ticker',
+    nameAr: 'ماتش كت شريط عاجل',
+    nameEn: 'Match Cut News Ticker',
+    category: 'match-cut',
+    descriptionAr: 'ماتش كت مع شريط أخبار سفلي متزامن',
+    recipe: { kind: 'match-cut', enter: 'none', loop: 'pulse', matchCutVariant: 'news-ticker' },
+  },
 ];
 
-export const MOTION_EFFECTS: MotionEffect[] = RAW_EFFECTS.map(
-  ([id, nameAr, nameEn, category, descriptionAr, badge]) => ({
-    id,
-    nameAr,
-    nameEn,
-    category,
-    descriptionAr,
-    badge,
-  })
-);
+// 2. TYPEWRITERJS / TYPED.JS CURSOR | (30 real variants)
+const CURSOR_STYLES: Array<{ id: string; ar: string; en: string; style: MotionRecipe['cursorStyle']; bg: 'white' | 'dark' | 'orange'; dec?: DecoratorType }> = [
+  { id: 'bar-dark', ar: 'عامود كتابة | داكن', en: 'Typed Cursor Dark |', style: 'bar', bg: 'dark' },
+  { id: 'bar-white', ar: 'عامود كتابة | أبيض', en: 'Typed Cursor White |', style: 'bar', bg: 'white' },
+  { id: 'bar-orange', ar: 'عامود كتابة | برتقالي', en: 'Typed Cursor Orange |', style: 'bar', bg: 'orange' },
+  { id: 'thick-dark', ar: 'ماسح ضوئي | داكن', en: 'Thick Bar Sweep Dark', style: 'thick', bg: 'dark' },
+  { id: 'thick-white', ar: 'ماسح ضوئي | أبيض', en: 'Thick Bar Sweep White', style: 'thick', bg: 'white' },
+  { id: 'term-dark', ar: 'فك تشفير الطرفية |', en: 'Terminal Decode |', style: 'terminal', bg: 'dark' },
+  { id: 'under-white', ar: 'كتابة | + تسطير أبيض', en: 'Cursor + Underline White', style: 'underline', bg: 'white' },
+  { id: 'under-dark', ar: 'كتابة | + تسطير داكن', en: 'Cursor + Underline Dark', style: 'underline', bg: 'dark' },
+  { id: 'high-white', ar: 'كتابة | + ماركر أبيض', en: 'Cursor + Marker White', style: 'highlight', bg: 'white' },
+  { id: 'high-dark', ar: 'كتابة | + ماركر داكن', en: 'Cursor + Marker Dark', style: 'highlight', bg: 'dark' },
+];
+
+const CURSOR_LOOPS: Array<{ id: string; ar: string; en: string; loop: LoopAnim }> = [
+  { id: 'clean', ar: 'ثابت', en: 'Clean', loop: 'none' },
+  { id: 'pulse', ar: '+ نبضة', en: 'Pulse', loop: 'pulse' },
+  { id: 'float', ar: '+ طفو', en: 'Float', loop: 'float' },
+];
+
+for (const cs of CURSOR_STYLES) {
+  for (const cl of CURSOR_LOOPS) {
+    EFFECTS.push({
+      id: `typed-${cs.id}-${cl.id}`,
+      nameAr: `${cs.ar} ${cl.ar === 'ثابت' ? '' : cl.ar}`.trim(),
+      nameEn: `${cs.en} ${cl.en === 'Clean' ? '' : cl.en}`.trim(),
+      category: 'writing-stroke',
+      descriptionAr: 'تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية',
+      badge: cs.id === 'bar-dark' && cl.id === 'clean' ? 'شائع' : undefined,
+      recipe: {
+        kind: 'cursor',
+        enter: 'none',
+        loop: cl.loop,
+        bg: cs.bg,
+        cursorStyle: cs.style,
+      },
+    });
+  }
+}
+
+// 3. ANIMATE.CSS + GSAP KINETIC ENTRANCES & LOOPS (24 entrances x 3 loops = 72 real effects)
+const ANIMATE_ENTRANCES: Array<{ id: EnterAnim; ar: string; en: string }> = [
+  { id: 'bounceIn', ar: 'ارتداد للداخل', en: 'BounceIn' },
+  { id: 'bounceInDown', ar: 'سقوط وارتداد علوي', en: 'BounceInDown' },
+  { id: 'bounceInUp', ar: 'صعود وارتداد سفلي', en: 'BounceInUp' },
+  { id: 'bounceInLeft', ar: 'دخول ارتدادي يسار', en: 'BounceInLeft' },
+  { id: 'bounceInRight', ar: 'دخول ارتدادي يمين', en: 'BounceInRight' },
+  { id: 'backInDown', ar: 'اندفاع خلفي من الأعلى', en: 'BackInDown' },
+  { id: 'backInUp', ar: 'اندفاع خلفي من الأسفل', en: 'BackInUp' },
+  { id: 'backInLeft', ar: 'اندفاع خلفي يسار', en: 'BackInLeft' },
+  { id: 'backInRight', ar: 'اندفاع خلفي يمين', en: 'BackInRight' },
+  { id: 'zoomIn', ar: 'تقريب GSAP سريع', en: 'ZoomIn' },
+  { id: 'zoomInDown', ar: 'تقريب وسقوط علوي', en: 'ZoomInDown' },
+  { id: 'zoomInUp', ar: 'تقريب وصعود سفلي', en: 'ZoomInUp' },
+  { id: 'zoomOutIn', ar: 'هبوط من حجم ضخم', en: 'ZoomOutIn' },
+  { id: 'flipInX', ar: 'قلب 3D أفقي', en: 'FlipInX' },
+  { id: 'flipInY', ar: 'قلب 3D عمودي', en: 'FlipInY' },
+  { id: 'rotateIn', ar: 'دوران وقفل حاد', en: 'RotateIn' },
+  { id: 'rotateInDownLeft', ar: 'دوران مائل يسار', en: 'RotateInDownLeft' },
+  { id: 'rotateInDownRight', ar: 'دوران مائل يمين', en: 'RotateInDownRight' },
+  { id: 'lightSpeedInRight', ar: 'سرعة الضوء يمين', en: 'LightSpeedInRight' },
+  { id: 'lightSpeedInLeft', ar: 'سرعة الضوء يسار', en: 'LightSpeedInLeft' },
+  { id: 'jackInTheBox', ar: 'قفزة الصندوق المرن', en: 'JackInTheBox' },
+  { id: 'rollIn', ar: 'تدحرج ديناميكي', en: 'RollIn' },
+  { id: 'blurFocusIn', ar: 'سحب تركيز العدسة', en: 'FocusPullIn' },
+  { id: 'maskedRise', ar: 'كشف من قناع السطر', en: 'MaskedLineRise' },
+];
+
+const ANIMATE_LOOPS: Array<{ id: LoopAnim; ar: string; en: string }> = [
+  { id: 'none', ar: '', en: '' },
+  { id: 'rubberBand', ar: '+ شد مطاطي', en: '+ RubberBand' },
+  { id: 'tada', ar: '+ ضربة Tada', en: '+ Tada' },
+];
+
+for (const ent of ANIMATE_ENTRANCES) {
+  for (const lp of ANIMATE_LOOPS) {
+    EFFECTS.push({
+      id: `anim-${ent.id}-${lp.id}`,
+      nameAr: `${ent.ar} ${lp.ar}`.trim(),
+      nameEn: `${ent.en} ${lp.en}`.trim(),
+      category: 'animate-gsap',
+      descriptionAr: 'حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص',
+      recipe: {
+        kind: 'kinetic',
+        enter: ent.id,
+        loop: lp.id,
+        bg: 'white',
+      },
+    });
+  }
+}
+
+// 4. ROUGH NOTATION HAND-DRAWN ANNOTATIONS (9 decorators x 6 combos = 54 real effects)
+const ROUGH_DECORATORS: Array<{ id: DecoratorType; ar: string; en: string }> = [
+  { id: 'highlight', ar: 'تظليل ماركر', en: 'Rough Highlight' },
+  { id: 'underline', ar: 'تسطير يدوي', en: 'Rough Underline' },
+  { id: 'doubleUnderline', ar: 'تسطير مزدوج', en: 'Rough DoubleLine' },
+  { id: 'circle', ar: 'دائرة يدوية', en: 'Rough Circle' },
+  { id: 'box', ar: 'صندوق مرسوم', en: 'Rough Box' },
+  { id: 'bracket', ar: 'أقواس التوثيق', en: 'Rough Brackets' },
+  { id: 'strike', ar: 'خط شطب', en: 'Rough Strike' },
+  { id: 'cross', ar: 'علامة X يدوية', en: 'Rough Cross' },
+  { id: 'pill', ar: 'كبسولة لونية', en: 'Caption Pill' },
+];
+
+const ROUGH_COMBOS: Array<{ ent: EnterAnim; lp: LoopAnim; bg: 'white' | 'dark'; ar: string; en: string }> = [
+  { ent: 'zoomIn', lp: 'none', bg: 'white', ar: '(أبيض)', en: 'White' },
+  { ent: 'zoomIn', lp: 'none', bg: 'dark', ar: '(داكن)', en: 'Dark' },
+  { ent: 'backInUp', lp: 'pulse', bg: 'white', ar: '+ صعود ونبض', en: '+ BackUp Pulse' },
+  { ent: 'bounceIn', lp: 'wobble', bg: 'white', ar: '+ ارتداد واهتزاز', en: '+ Bounce Wobble' },
+  { ent: 'wipeRTL', lp: 'jello', bg: 'white', ar: '+ مسح RTL', en: '+ Wipe RTL' },
+  { ent: 'flipInX', lp: 'heartBeat', bg: 'dark', ar: '+ قلب 3D داكن', en: '+ Flip3D Dark' },
+];
+
+for (const rd of ROUGH_DECORATORS) {
+  for (let idx = 0; idx < ROUGH_COMBOS.length; idx++) {
+    const rc = ROUGH_COMBOS[idx];
+    EFFECTS.push({
+      id: `rough-${rd.id}-${idx}`,
+      nameAr: `${rd.ar} ${rc.ar}`,
+      nameEn: `${rd.en} ${rc.en}`,
+      category: 'rough-notation',
+      descriptionAr: 'رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص',
+      recipe: {
+        kind: 'kinetic',
+        enter: rc.ent,
+        loop: rc.lp,
+        decorator: rd.id,
+        bg: rc.bg,
+      },
+    });
+  }
+}
+
+// 5. VIRAL REELS, 3D EXTRUDE, RGB SPLIT & STICKER POP (54 real high-impact effects)
+const VIRAL_STYLES: Array<{ dec: DecoratorType; ar: string; en: string }> = [
+  { dec: 'extrude3d', ar: 'تجسيم 3D', en: '3D Extrude' },
+  { dec: 'rgbSplit', ar: 'انقسام RGB', en: 'RGB Split' },
+  { dec: 'goldShine', ar: 'لمعان ذهبي', en: 'Gold Shine' },
+  { dec: 'sticker', ar: 'ملصق 3D', en: '3D Sticker' },
+  { dec: 'pill', ar: 'كبسولة ريلز', en: 'Reels Pill' },
+  { dec: 'none', ar: 'تايبوجرافي صافي', en: 'Pure Kinetic' },
+];
+
+const VIRAL_MOTIONS: Array<{ ent: EnterAnim; lp: LoopAnim; bg: 'white' | 'dark' | 'orange'; ar: string; en: string }> = [
+  { ent: 'zoomOutIn', lp: 'shakeX', bg: 'dark', ar: 'ضربة هوك داكنة', en: 'Slam Hook Dark' },
+  { ent: 'zoomOutIn', lp: 'heartBeat', bg: 'white', ar: 'ضربة هوك بيضاء', en: 'Slam Hook White' },
+  { ent: 'lightSpeedInRight', lp: 'skewPulse', bg: 'dark', ar: 'اندفاع خاطف', en: 'Whip Speed' },
+  { ent: 'jackInTheBox', lp: 'tada', bg: 'orange', ar: 'انفجار تفاعلي', en: 'Jack Tada' },
+  { ent: 'flipInY', lp: 'float', bg: 'dark', ar: 'قلب 3D وطفو', en: 'Flip3D Float' },
+  { ent: 'bounceInDown', lp: 'jello', bg: 'white', ar: 'سقوط جيلي مرن', en: 'Drop Jello' },
+  { ent: 'backInDown', lp: 'swing', bg: 'white', ar: 'تعليق وبندول', en: 'Hang Swing' },
+  { ent: 'irisOpen', lp: 'pulse', bg: 'dark', ar: 'عدسة متوسعة', en: 'Iris Pulse' },
+  { ent: 'wipeCenter', lp: 'rubberBand', bg: 'orange', ar: 'ستارة ومطاط', en: 'Curtain Rubber' },
+];
+
+for (const vs of VIRAL_STYLES) {
+  for (let idx = 0; idx < VIRAL_MOTIONS.length; idx++) {
+    const vm = VIRAL_MOTIONS[idx];
+    EFFECTS.push({
+      id: `viral-${vs.dec}-${idx}`,
+      nameAr: `${vs.ar} • ${vm.ar}`,
+      nameEn: `${vs.en} • ${vm.en}`,
+      category: 'viral-captions',
+      descriptionAr: 'تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة',
+      recipe: {
+        kind: 'kinetic',
+        enter: vm.ent,
+        loop: vm.lp,
+        decorator: vs.dec,
+        bg: vm.bg,
+      },
+    });
+  }
+}
+
+export const MOTION_EFFECTS: MotionEffect[] = EFFECTS;

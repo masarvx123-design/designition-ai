@@ -8,7 +8,7 @@ interface WritingMotionHeroProps {
   blenderOpen: boolean;
 }
 
-const DEMO_WORDS = ['خَطّ AI', 'AURA', 'مسار', 'Match Cut', 'إبداع'];
+const DEMO_WORDS = ['ديزاينيشن AI', 'AURA', 'مسار', 'Match Cut', 'إبداع'];
 
 export function WritingMotionHero({ onOpenStudio, onOpenBlender, studioOpen, blenderOpen }: WritingMotionHeroProps) {
   const [wordIdx, setWordIdx] = useState(0);
@@ -32,7 +32,7 @@ export function WritingMotionHero({ onOpenStudio, onOpenBlender, studioOpen, ble
         <div className="space-y-2.5">
           <div className="inline-flex items-center gap-1.5 rounded-full border border-orange-200 bg-orange-50 px-3 py-1 text-[11px] font-bold text-[#FF5500] dark:border-orange-900/50 dark:bg-orange-950/40 dark:text-orange-400">
             <Sparkles className="h-3.5 w-3.5" />
-            <span>خَطّ AI — استوديو الكتابة الحركية والماتش كت</span>
+            <span>ديزاينيشن AI — استوديو الكتابة الحركية والماتش كت</span>
           </div>
 
           <h1 className="text-2xl font-extrabold leading-tight text-slate-900 sm:text-3xl dark:text-white">

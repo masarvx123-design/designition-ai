@@ -14,7 +14,7 @@ const [, , command, ...rest] = process.argv;
 
 function printHelp() {
   console.log(`
-خَطّ AI (Khatt AI) — Font & Writing Motion CLI (${getAllFonts().length} fonts, ${getEffectsData().length} effects)
+ديزاينيشن AI (Designition AI) — Font & Writing Motion CLI (${getAllFonts().length} fonts, ${getEffectsData().length} effects)
 
 Usage:
   khatt-ai search <query> [--arabic]

@@ -45,7 +45,7 @@ function applyArabicKashida(text: string, tatweelCount = 1): string {
 }
 
 export function getStyledTextVariants(text: string): StyledTextVariant[] {
-  const clean = text.trim() || 'خَطّ AI';
+  const clean = text.trim() || 'ديزاينيشن AI';
   const hasArabic = /[\u0600-\u06FF]/.test(clean);
   const hasLatin = /[A-Za-z]/.test(clean);
 

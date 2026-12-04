@@ -40,7 +40,7 @@ interface MaterialPreset {
 }
 
 const MATERIAL_PRESETS: MaterialPreset[] = [
-  { id: 'khatt-orange', nameAr: 'برتقالي خَطّ', color: '#FF5500', metalness: 0.25, roughness: 0.28 },
+  { id: 'khatt-orange', nameAr: 'برتقالي ديزاينيشن', color: '#FF5500', metalness: 0.25, roughness: 0.28 },
   { id: 'gold', nameAr: 'ذهب معدني', color: '#F59E0B', metalness: 0.92, roughness: 0.18 },
   { id: 'chrome', nameAr: 'كروم فضي', color: '#E2E8F0', metalness: 0.96, roughness: 0.12 },
   { id: 'obsidian', nameAr: 'أسود لامع', color: '#111827', metalness: 0.45, roughness: 0.16 },
@@ -57,7 +57,7 @@ function triggerDownload(blob: Blob, filename: string) {
 }
 
 export function Blender3DConverter({
-  initialText = 'خَطّ',
+  initialText = 'ديزاينيشن',
   initialFontId = 'rakkas',
 }: Blender3DConverterProps) {
   const [mode, setMode] = useState<InputMode>('text');
@@ -352,7 +352,7 @@ export function Blender3DConverter({
   const handleExportBlenderPy = () => {
     const py = generateBlenderPythonScript({
       mode: mode === 'text' ? 'text' : 'svg',
-      text: text.trim() || 'خَطّ',
+      text: text.trim() || 'ديزاينيشن',
       depth,
       bevel,
       color: customColor,
@@ -464,7 +464,7 @@ export function Blender3DConverter({
                 ))}
               </select>
               <div className="flex flex-wrap gap-1.5">
-                {['خَطّ', 'مسار', 'KHATT', '3D'].map((s) => (
+                {['ديزاينيشن', 'مسار', 'KHATT', '3D'].map((s) => (
                   <button
                     key={s}
                     type="button"

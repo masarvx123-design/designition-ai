@@ -1,11 +1,11 @@
 {
-  "name": "Khatt AI Font & Motion Library (خَطّ AI)",
+  "name": "Designition AI Font & Motion Library (ديزاينيشن AI)",
   "version": "2.0.0",
   "totalFonts": 190,
-  "totalEffects": 115,
+  "totalEffects": 216,
   "arabicFonts": 50,
   "englishFonts": 140,
-  "updatedAt": "2026-12-04T22:57:55.407Z",
+  "updatedAt": "2026-12-04T23:11:22.123Z",
   "fonts": [
     {
       "id": "rakkas",

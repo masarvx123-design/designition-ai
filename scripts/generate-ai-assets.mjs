@@ -36,7 +36,7 @@ const enrichedFonts = FONTS_CATALOG.map((font) => {
 
 // 1. public/api/fonts.json & public/api/effects.json
 const fontsJsonPayload = {
-  name: 'Khatt AI Font & Motion Library (خَطّ AI)',
+  name: 'Designition AI Font & Motion Library (ديزاينيشن AI)',
   version: '2.0.0',
   totalFonts: enrichedFonts.length,
   totalEffects: MOTION_EFFECTS.length,
@@ -47,7 +47,7 @@ const fontsJsonPayload = {
 };
 
 const effectsJsonPayload = {
-  name: 'Khatt AI Writing Motion & Match Cut Effects (خَطّ AI)',
+  name: 'Designition AI Writing Motion & Match Cut Effects (ديزاينيشن AI)',
   version: '2.0.0',
   totalEffects: MOTION_EFFECTS.length,
   defaultDurationSeconds: 5,
@@ -60,7 +60,7 @@ fs.writeFileSync(path.join(mcpSrcDir, 'fonts-data.json'), JSON.stringify(enriche
 fs.writeFileSync(path.join(mcpSrcDir, 'effects-data.json'), JSON.stringify(MOTION_EFFECTS, null, 2), 'utf-8');
 
 // 2. public/llms.txt
-const llmsTxt = `# خَطّ AI (Khatt AI) — AI-First Font Library & Writing Motion Video Studio
+const llmsTxt = `# ديزاينيشن AI (Designition AI) — AI-First Font Library & Writing Motion Video Studio
 
 > Open-source library of ${enrichedFonts.length}+ curated Arabic & English fonts + ${MOTION_EFFECTS.length} Writing Motion & Match Cut video effects (with 5s HD video export & color/gradient blending), designed for humans and AI agents (Antigravity, Claude, ChatGPT, Cursor, Copilot).
 
@@ -91,7 +91,7 @@ fs.writeFileSync(path.join(publicDir, 'llms.txt'), llmsTxt, 'utf-8');
 
 // 3. public/llms-full.txt
 const llmsFullLines = [
-  `# خَطّ AI (Khatt AI) — Complete Font & Motion Catalog (${enrichedFonts.length} Fonts, ${MOTION_EFFECTS.length} Effects)`,
+  `# ديزاينيشن AI (Designition AI) — Complete Font & Motion Catalog (${enrichedFonts.length} Fonts, ${MOTION_EFFECTS.length} Effects)`,
   '',
   '## Motion Effects (110+)',
   ...MOTION_EFFECTS.map((e) => `- \`${e.id}\` (${e.category}): **${e.nameAr}** / ${e.nameEn} — ${e.descriptionAr}`),
@@ -113,13 +113,13 @@ fs.writeFileSync(path.join(publicDir, 'llms-full.txt'), llmsFullLines.join('\n')
 // 4. public/api/openapi.yaml
 const openapiYaml = `openapi: 3.1.0
 info:
-  title: Khatt AI Font & Motion API (خَطّ AI)
+  title: Designition AI Font & Motion API (ديزاينيشن AI)
   version: 2.0.0
   description: >
     Query ${enrichedFonts.length}+ curated Arabic and English fonts and ${MOTION_EFFECTS.length}+ writing motion / match-cut video effects.
 servers:
   - url: https://masarvx123-design.github.io/khatt-ai
-    description: Khatt AI GitHub Pages deployment
+    description: Designition AI GitHub Pages deployment
 paths:
   /api/fonts.json:
     get:
@@ -142,7 +142,7 @@ fs.writeFileSync(path.join(apiDir, 'openapi.yaml'), openapiYaml, 'utf-8');
 // 5. public/.well-known/ai-plugin.json
 const aiPlugin = {
   schema_version: 'v1',
-  name_for_human: 'Khatt AI Font & Motion Studio (خَطّ AI)',
+  name_for_human: 'Designition AI Font & Motion Studio (ديزاينيشن AI)',
   name_for_model: 'khatt_ai',
   description_for_human: `Browse ${enrichedFonts.length}+ Arabic & English fonts and generate 5-second Match Cut & Writing Motion videos with ${MOTION_EFFECTS.length}+ effects.`,
   description_for_model: `Search ${enrichedFonts.length}+ Arabic & English fonts, recommend pairings, and generate 5-second Match Cut & Writing Motion video configurations across ${MOTION_EFFECTS.length}+ effects.`,

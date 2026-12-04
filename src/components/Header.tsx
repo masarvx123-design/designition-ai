@@ -1,4 +1,4 @@
-import { Moon, Sun, Bot, Layers, Sparkles, Video, Box, Smartphone, Monitor } from 'lucide-react';
+import { Moon, Sun, Bot, Layers, Sparkles, Video, Box, Smartphone, Monitor, Volume2 } from 'lucide-react';
 
 interface HeaderProps {
   darkMode: boolean;
@@ -11,6 +11,8 @@ interface HeaderProps {
   onToggleStudio: () => void;
   blenderOpen: boolean;
   onToggleBlender: () => void;
+  sfxOpen: boolean;
+  onToggleSfx: () => void;
   mobileView: boolean;
   onToggleMobileView: () => void;
 }
@@ -26,6 +28,8 @@ export function Header({
   onToggleStudio,
   blenderOpen,
   onToggleBlender,
+  sfxOpen,
+  onToggleSfx,
   mobileView,
   onToggleMobileView,
 }: HeaderProps) {
@@ -35,7 +39,7 @@ export function Header({
         {/* Brand Logo (Right in RTL) */}
         <div className="flex items-center gap-2.5">
           <div className="relative flex h-10 w-10 items-center justify-center overflow-hidden rounded-xl bg-[#FF5500] text-xl font-extrabold text-white shadow-sm shadow-orange-500/30">
-            <span className="relative z-10">خ</span>
+            <span className="relative z-10">د</span>
             <svg
               className="pointer-events-none absolute inset-0 h-full w-full opacity-35"
               viewBox="0 0 40 40"
@@ -62,7 +66,7 @@ export function Header({
             </div>
             <div className="flex items-center gap-1.5 text-[11px] text-slate-500 dark:text-slate-400">
               <span dir="ltr" className="font-semibold tracking-wider text-[#FF5500]">
-                KHATT AI
+                Designition AI
               </span>
               <span>•</span>
               <span>{totalFonts}+ خطاً • +100 حركة كتابة</span>
@@ -99,6 +103,20 @@ export function Header({
           >
             <Box className="h-4 w-4" />
             <span className="hidden md:inline">مجسمات 3D</span>
+          </button>
+
+          <button
+            type="button"
+            onClick={onToggleSfx}
+            className={`inline-flex h-9 items-center gap-1.5 rounded-xl border px-3 text-xs font-bold transition active:scale-95 focus:outline-none focus:ring-2 focus:ring-[#FF5500] ${
+              sfxOpen
+                ? 'border-slate-900 bg-slate-900 text-white dark:border-white dark:bg-white dark:text-slate-900'
+                : 'border-orange-200 bg-orange-50 text-[#FF5500] hover:bg-orange-100 dark:border-orange-900/50 dark:bg-orange-950/40 dark:text-orange-400'
+            }`}
+            title="مكتبة المؤثرات الصوتية المجانية (Z7 SFX Pack)"
+          >
+            <Volume2 className="h-4 w-4" />
+            <span className="hidden md:inline">أصوات SFX</span>
           </button>
 
           <button

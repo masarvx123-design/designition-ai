@@ -1,4 +1,4 @@
-# خَطّ AI (Khatt AI) — مكتبة الخطوط واستوديو الكتابة الحركية والفيديو
+# ديزاينيشن AI (Designition AI) — مكتبة الخطوط واستوديو الكتابة الحركية والفيديو
 
 ### 🚀 [اضغط هنا لتجربة الموقع مباشرة (Live Demo)](https://masarvx123-design.github.io/khatt-ai/)
 > **125+ curated Arabic & English fonts + 110+ Writing Motion & Match-Cut Video Effects** in a crisp white & orange (`#FF5500`) RTL-first web studio + AI-native toolkit (MCP Server, CLI, `llms.txt`, JSON API, OpenAPI 3.1).

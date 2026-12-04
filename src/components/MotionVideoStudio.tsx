@@ -34,7 +34,7 @@ interface MotionVideoStudioProps {
 }
 
 const GRADIENT_PRESETS: { name: string; colors: [string, string, string] }[] = [
-  { name: 'برتقالي خَطّ', colors: ['#FF5500', '#FF8800', '#FFB800'] },
+  { name: 'برتقالي ديزاينيشن', colors: ['#FF5500', '#FF8800', '#FFB800'] },
   { name: 'حبر ملكي', colors: ['#111827', '#374151', '#FF5500'] },
   { name: 'غروب ناري', colors: ['#DC2626', '#FF5500', '#FACC15'] },
   { name: 'سيان مستقبلي', colors: ['#0284C7', '#06B6D4', '#22D3EE'] },
@@ -392,7 +392,7 @@ export function MotionVideoStudio({
           </div>
           <div>
             <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">
-              استوديو خَطّ للحركة والفيديو ({MOTION_EFFECTS.length} تأثير)
+              استوديو ديزاينيشن للحركة والفيديو ({MOTION_EFFECTS.length} تأثير)
             </h2>
             <p className="text-xs text-slate-500 dark:text-slate-400">
               أنشئ فيديو {duration} ثوانٍ جاهز للريلز والشورتس (عربي / إنجليزي) بضغطة زر
@@ -459,7 +459,7 @@ export function MotionVideoStudio({
 
             <div className="flex flex-wrap items-center gap-2 text-xs">
               <span className="text-[11px] text-slate-400">تجربة سريعة:</span>
-              {['مسار', 'خَطّ', 'AURA', 'Match Cut', 'إبداع'].map((sample) => (
+              {['مسار', 'ديزاينيشن', 'AURA', 'Match Cut', 'إبداع'].map((sample) => (
                 <button
                   key={sample}
                   type="button"

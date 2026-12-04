@@ -42,7 +42,7 @@ export interface Mesh3DOptions {
 export const BUILTIN_SVG_LOGOS: { id: string; nameAr: string; svg: string }[] = [
   {
     id: 'khatt-flame',
-    nameAr: 'شعار خَطّ',
+    nameAr: 'شعار ديزاينيشن',
     svg: `<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><path d="M50 8 C68 24, 86 42, 82 66 C78 84, 64 92, 50 92 C34 92, 20 82, 18 64 C16 48, 28 34, 38 24 C34 40, 44 48, 52 44 C56 32, 52 18, 50 8 Z"/></svg>`,
   },
   {
@@ -198,7 +198,7 @@ function traceBinaryContours(grid: Uint8Array, w: number, h: number): [number, n
  * without breaking Arabic cursive ligatures!
  */
 export function textTo3DShapes(text: string, fontFamily: string, fontWeight = 700): THREE.Shape[] {
-  const cleanText = text.trim() || 'خَطّ';
+  const cleanText = text.trim() || 'ديزاينيشن';
   const isAr = /[\u0600-\u06FF]/.test(cleanText);
   const w = 640;
   const h = 220;
@@ -604,7 +604,7 @@ export function generateBlenderPythonScript(opts: {
   const g = (parseInt(hex.slice(2, 4), 16) / 255).toFixed(3);
   const b = (parseInt(hex.slice(4, 6), 16) / 255).toFixed(3);
 
-  return `# Khatt AI (خَطّ AI) — Deterministic Blender Python Script (Zero AI)
+  return `# Designition AI (ديزاينيشن AI) — Deterministic Blender Python Script (Zero AI)
 # Run in Blender: Scripting -> Open -> Run Script
 import bpy
 

@@ -11,6 +11,7 @@ import { Header } from './components/Header';
 import { MotionVideoStudio } from './components/MotionVideoStudio';
 import { PreviewControls } from './components/PreviewControls';
 import { SearchFilterBar } from './components/SearchFilterBar';
+import { SfxLibraryPanel } from './components/SfxLibraryPanel';
 import { WritingMotionHero } from './components/WritingMotionHero';
 import { toArabicDigits } from './utils/fontLoader';
 
@@ -41,6 +42,7 @@ export function App() {
     () => Boolean(urlParams.get('studio') || urlParams.get('effect') || urlParams.get('autoExport'))
   );
   const [blenderOpen, setBlenderOpen] = useState<boolean>(() => urlParams.get('3d') === '1');
+  const [sfxOpen, setSfxOpen] = useState<boolean>(() => urlParams.get('sfx') === '1');
   const [studioWord, setStudioWord] = useState<string>(() => urlParams.get('word') || 'مسار');
   const [studioEffect, setStudioEffect] = useState<string>(
     () => urlParams.get('effect') || 'match-cut-classic'
@@ -48,7 +50,7 @@ export function App() {
   const [studioFontId, setStudioFontId] = useState<string>(() => urlParams.get('font') || 'rakkas');
   const autoExportOnMount = urlParams.get('autoExport') === '1';
 
-  const [blenderText, setBlenderText] = useState<string>(() => urlParams.get('word') || 'خَطّ');
+  const [blenderText, setBlenderText] = useState<string>(() => urlParams.get('word') || 'ديزاينيشن');
   const [blenderFontId, setBlenderFontId] = useState<string>(() => urlParams.get('font') || 'rakkas');
   const [mobileView, setMobileView] = useState<boolean>(false);
 
@@ -175,12 +177,20 @@ export function App() {
         studioOpen={studioOpen}
         onToggleStudio={() => {
           setBlenderOpen(false);
+          setSfxOpen(false);
           setStudioOpen((s) => !s);
         }}
         blenderOpen={blenderOpen}
         onToggleBlender={() => {
           setStudioOpen(false);
+          setSfxOpen(false);
           setBlenderOpen((b) => !b);
+        }}
+        sfxOpen={sfxOpen}
+        onToggleSfx={() => {
+          setStudioOpen(false);
+          setBlenderOpen(false);
+          setSfxOpen((x) => !x);
         }}
         mobileView={mobileView}
         onToggleMobileView={() => setMobileView((m) => !m)}
@@ -191,10 +201,11 @@ export function App() {
           onOpenStudio={handleOpenStudioWithPreset}
           onOpenBlender={() => {
             setStudioOpen(false);
+            setSfxOpen(false);
             setBlenderOpen(true);
           }}
           studioOpen={studioOpen}
-          blenderOpen={blenderOpen}
+          blenderOpen={blenderOpen || sfxOpen}
         />
 
         {studioOpen && (
@@ -209,6 +220,8 @@ export function App() {
         {blenderOpen && (
           <Blender3DConverter initialText={blenderText} initialFontId={blenderFontId} />
         )}
+
+        {sfxOpen && <SfxLibraryPanel />}
 
         <SearchFilterBar
           searchQuery={searchQuery}

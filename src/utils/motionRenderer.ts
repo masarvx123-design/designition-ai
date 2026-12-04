@@ -1,3 +1,5 @@
+import { MOTION_EFFECTS, MotionRecipe } from '../../data/motionEffects';
+
 export type AspectRatio = '9:16' | '1:1' | '16:9';
 export type ColorMode = 'solid' | 'gradient' | 'animated-gradient';
 export type BgMode = 'auto' | 'white' | 'paper' | 'dark-grid' | 'orange-studio' | 'custom';
@@ -26,6 +28,8 @@ export interface MotionRenderParams {
   emojiAttachment?: EmojiAttachment | null;
   disableBlur?: boolean;
 }
+
+const EFFECTS_MAP = new Map(MOTION_EFFECTS.map((e) => [e.id, e]));
 
 export function getCanvasDimensions(ratio: AspectRatio, preview = false): { width: number; height: number } {
   if (preview) {
@@ -73,6 +77,23 @@ function elasticOut(x: number): number {
   return Math.pow(2, -10 * t) * Math.sin((t * 10 - 0.75) * ((2 * Math.PI) / 3)) + 1;
 }
 
+function bounceOut(x: number): number {
+  const t = clamp(x, 0, 1);
+  const n1 = 7.5625;
+  const d1 = 2.75;
+  if (t < 1 / d1) return n1 * t * t;
+  if (t < 2 / d1) {
+    const p = t - 1.5 / d1;
+    return n1 * p * p + 0.75;
+  }
+  if (t < 2.5 / d1) {
+    const p = t - 2.25 / d1;
+    return n1 * p * p + 0.9375;
+  }
+  const p = t - 2.625 / d1;
+  return n1 * p * p + 0.984375;
+}
+
 function seededRand(seed: number): number {
   const x = Math.sin(seed * 12.9898 + 78.233) * 43758.5453;
   return x - Math.floor(x);
@@ -101,7 +122,7 @@ function createTextFill(
   return grad;
 }
 
-// Inline sentence templates where {W} is placed directly inside the sentence at (w/2, h/2)
+// Inline sentence templates for Match Cut
 const EN_INLINE_ARTICLES = [
   {
     crumb: 'Archive / Visual Media / Vol. 14',
@@ -109,12 +130,7 @@ const EN_INLINE_ARTICLES = [
     before: ['Recent studies in visual cognition', 'demonstrate how'],
     centerPrefix: 'the core ',
     centerSuffix: ' principle commands',
-    after: [
-      'immediate retention across fast',
-      'editorial cuts. When surrounding',
-      'context shifts rapidly, the eye',
-      'locks onto high-contrast focus.',
-    ],
+    after: ['immediate retention across fast', 'editorial cuts. When surrounding', 'context shifts rapidly, the eye', 'locks onto high-contrast focus.'],
   },
   {
     crumb: 'Research / Typography / 2026',
@@ -122,12 +138,7 @@ const EN_INLINE_ARTICLES = [
     before: ['By anchoring a single keyword', 'inside shifting layouts,'],
     centerPrefix: 'a true ',
     centerSuffix: ' transition bridges',
-    after: [
-      'disparate frames seamlessly without',
-      'losing typographic continuity or',
-      'forcing the viewer to re-orient',
-      'between rapid editorial cuts.',
-    ],
+    after: ['disparate frames seamlessly without', 'losing typographic continuity or', 'forcing the viewer to re-orient'],
   },
   {
     crumb: 'Journal / Design / Issue 08',
@@ -135,24 +146,7 @@ const EN_INLINE_ARTICLES = [
     before: ['Designers and motion directors', 'rely on'],
     centerPrefix: 'focused ',
     centerSuffix: ' framing to hold',
-    after: [
-      'attention past the first three',
-      'seconds. Notice how peripheral',
-      'blur isolates the highlighted',
-      'word inside the sentence itself.',
-    ],
-  },
-  {
-    crumb: 'Editorial / Creative Lab',
-    title: 'Mastering {W} Today',
-    before: ['Modern short-form storytelling', 'proves that'],
-    centerPrefix: 'every ',
-    centerSuffix: ' frame builds',
-    after: [
-      'unmistakable visual momentum,',
-      'turning ordinary articles into',
-      'high-retention kinetic stories.',
-    ],
+    after: ['attention past the first three', 'seconds. Notice how peripheral', 'blur isolates the highlighted word.'],
   },
 ];
 
@@ -163,12 +157,7 @@ const AR_INLINE_ARTICLES = [
     before: ['تشير أحدث دراسات الإدراك البصري', 'إلى أن توظيف'],
     centerPrefix: 'تقنية ',
     centerSuffix: ' داخل الجملة يرفع',
-    after: [
-      'نسبة التركيز والاحتفاظ بالمشاهد',
-      'إلى أقصى درجة ممكنة، حيث تلتقط',
-      'العين الكلمة المظللة فوراً وسط',
-      'الصفحات المتسارعة بدون تشتيت.',
-    ],
+    after: ['نسبة التركيز والاحتفاظ بالمشاهد', 'إلى أقصى درجة ممكنة، حيث تلتقط', 'العين الكلمة المظللة فوراً.'],
   },
   {
     crumb: 'أبحاث / الخط العربي / ٢٠٢٦',
@@ -176,12 +165,7 @@ const AR_INLINE_ARTICLES = [
     before: ['يربط هذا الأسلوب بين عشرات', 'المقالات المختلفة عبر'],
     centerPrefix: 'إبراز ',
     centerSuffix: ' في قلب السطر',
-    after: [
-      'مع اختلاف الخطوط وملمس الورق',
-      'بين النسخ والكوفي والحديث، مما',
-      'يمنح الفيديو إيقاعاً وثائقياً',
-      'سينمائياً عالي الاحترافية.',
-    ],
+    after: ['مع اختلاف الخطوط وملمس الورق', 'بين النسخ والكوفي والحديث، مما', 'يمنح الفيديو إيقاعاً سينمائياً.'],
   },
   {
     crumb: 'مجلة التصميم / الموشن / الإصدار ٠٨',
@@ -189,11 +173,7 @@ const AR_INLINE_ARTICLES = [
     before: ['تعتمد المنصات الحديثة على', 'تقديم'],
     centerPrefix: 'فكرة ',
     centerSuffix: ' بوضوح حاد وسط',
-    after: [
-      'سياق تحريري متغير بسرعة فائقة،',
-      'لتبقى الكلمة المحورية ثابتة في',
-      'بؤرة العين من اللحظة الأولى.',
-    ],
+    after: ['سياق تحريري متغير بسرعة فائقة،', 'لتبقى الكلمة المحورية ثابتة في', 'بؤرة العين من اللحظة الأولى.'],
   },
 ];
 
@@ -207,21 +187,16 @@ function drawMatchCutFrame(
   t: number,
   params: MotionRenderParams,
   word: string,
-  arabic: boolean
+  arabic: boolean,
+  variant: NonNullable<MotionRecipe['matchCutVariant']>
 ) {
   const safeT = Math.max(0, t);
   const cutInterval = 0.11;
   const frameIdx = Math.floor(safeT / cutInterval);
   const subT = (safeT % cutInterval) / cutInterval;
-  const dur = Math.max(1, params.duration);
-  const progress = clamp(safeT / dur, 0, 1);
-
-  const isDarkGrid =
-    params.effectId === 'match-cut-dark-grid' ||
-    (params.effectId === 'match-cut-cinematic-strobe' && frameIdx % 2 === 1);
-  const isOrangePulse = params.effectId === 'match-cut-orange-pulse';
-  const isHighContrast = params.effectId === 'match-cut-high-contrast';
-  const isRadialBlur = params.effectId === 'match-cut-radial-blur' || params.effectId === 'match-cut-classic';
+  const isDarkGrid = variant === 'dark-grid';
+  const isOrangePulse = variant === 'orange-pulse';
+  const isRadialBlur = variant === 'radial-blur' || variant === 'classic';
 
   const baseUnit = Math.min(w, h);
   const bodySize = Math.round(baseUnit * 0.058 * Math.min(1.15, Math.max(0.75, params.fontSizeScale)));
@@ -252,25 +227,21 @@ function drawMatchCutFrame(
     ctx.fillStyle = glow;
     ctx.fillRect(0, 0, w, h);
   } else {
-    const paperPalette = isHighContrast
-      ? ['#FFFFFF', '#F3F4F6']
-      : isOrangePulse
+    const paperPalette = isOrangePulse
       ? ['#FFFFFF', '#FFF4ED', '#FFEDD5']
       : ['#ECE8DF', '#E5E0D5', '#EFECE6', '#E8E3D9'];
     ctx.fillStyle = paperPalette[frameIdx % paperPalette.length];
     ctx.fillRect(0, 0, w, h);
   }
 
-  const articles = arabic ? AR_INLINE_ARTICLES : EN_INLINE_ARTICLES;
+  const useArabicArticles = variant === 'arabic-press' ? true : arabic;
+  const articles = useArabicArticles ? AR_INLINE_ARTICLES : EN_INLINE_ARTICLES;
   const art = articles[frameIdx % articles.length];
-  const cutFont = arabic
+  const cutFont = useArabicArticles
     ? AR_CUT_FONTS[frameIdx % AR_CUT_FONTS.length]
     : EN_CUT_FONTS[frameIdx % EN_CUT_FONTS.length];
 
-  const camZoom =
-    params.effectId === 'match-cut-split-zoom'
-      ? 0.96 + progress * 0.14
-      : 1 + (1 - easeOutExpo(subT)) * 0.02;
+  const camZoom = 1 + (1 - easeOutExpo(subT)) * 0.02;
   const camRot = isDarkGrid ? 0 : (seededRand(frameIdx * 11) - 0.5) * 0.03;
 
   ctx.save();
@@ -289,10 +260,10 @@ function drawMatchCutFrame(
   if (!isDarkGrid) {
     ctx.save();
     if (isRadialBlur && !params.disableBlur && 'filter' in ctx) {
-      ctx.filter = `blur(${params.effectId === 'match-cut-radial-blur' ? 1.8 : 1.0}px)`;
+      ctx.filter = `blur(${variant === 'radial-blur' ? 1.8 : 1.0}px)`;
     }
 
-    ctx.strokeStyle = isHighContrast ? 'rgba(0,0,0,0.06)' : 'rgba(110, 98, 82, 0.16)';
+    ctx.strokeStyle = 'rgba(110, 98, 82, 0.16)';
     ctx.lineWidth = 2;
     for (let i = 0; i < 10; i++) {
       ctx.beginPath();
@@ -323,14 +294,13 @@ function drawMatchCutFrame(
       anchorX = Math.max(-w * 0.44, -wordW / 2 - gap - prefixW);
     }
 
-    ctx.textAlign = arabic ? 'right' : 'left';
+    ctx.textAlign = useArabicArticles ? 'right' : 'left';
     const maxLineW = w * 0.82;
 
     art.before.forEach((line, i) => {
       const idxFromCenter = art.before.length - i;
-      const y = -idxFromCenter * lineGap;
       ctx.fillStyle = 'rgba(20, 28, 45, 0.72)';
-      ctx.fillText(line, anchorX, y, maxLineW);
+      ctx.fillText(line, anchorX, -idxFromCenter * lineGap, maxLineW);
     });
 
     const titleY = -(art.before.length + 1.35) * lineGap;
@@ -344,18 +314,11 @@ function drawMatchCutFrame(
 
     ctx.font = bodyFont;
     art.after.forEach((line, i) => {
-      const y = (i + 1) * lineGap;
       ctx.fillStyle = i < 2 ? 'rgba(20, 28, 45, 0.75)' : 'rgba(20, 28, 45, 0.55)';
-      ctx.fillText(line, anchorX, y, maxLineW);
+      ctx.fillText(line, anchorX, (i + 1) * lineGap, maxLineW);
     });
 
     ctx.restore();
-
-    const vig = ctx.createRadialGradient(0, 0, baseUnit * 0.18, 0, 0, Math.max(w, h) * 0.72);
-    vig.addColorStop(0, 'rgba(0,0,0,0)');
-    vig.addColorStop(1, 'rgba(15, 23, 42, 0.22)');
-    ctx.fillStyle = vig;
-    ctx.fillRect(-w, -h, w * 2, h * 2);
   }
 
   ctx.font = wordFont;
@@ -363,7 +326,7 @@ function drawMatchCutFrame(
   ctx.textBaseline = 'middle';
   ctx.direction = arabic ? 'rtl' : 'ltr';
 
-  if (!isDarkGrid || isHighContrast) {
+  if (!isDarkGrid) {
     ctx.fillStyle = params.highlightColor;
     ctx.beginPath();
     ctx.roundRect(-wordW / 2 - padX, -bodySize * 0.58 - padY * 0.3, wordW + padX * 2, bodySize * 1.16 + padY * 0.6, 6);
@@ -379,18 +342,17 @@ function drawMatchCutFrame(
       : createTextFill(ctx, w, h, t, params);
   ctx.fillText(word, 0, 1);
 
-  if (params.effectId === 'match-cut-news-ticker' && !isDarkGrid) {
+  if (variant === 'news-ticker' && !isDarkGrid) {
     ctx.fillStyle = params.highlightColor;
     ctx.fillRect(-w / 2, h * 0.34, w, baseUnit * 0.06);
     ctx.fillStyle = '#111827';
     ctx.font = `800 ${Math.round(bodySize * 0.78)}px "${params.fontFamily}", sans-serif`;
-    ctx.fillText(`${word}  •  KHATT AI  •  ${word}`, 0, h * 0.37);
+    ctx.fillText(`${word}  •  DESIGNITION AI  •  ${word}`, 0, h * 0.37);
   }
 
   ctx.restore();
 }
 
-// Helper: Draw crisp blinking vertical text cursor `|` (Image 2 style!)
 function drawCursorBar(
   ctx: CanvasRenderingContext2D,
   x: number,
@@ -421,7 +383,7 @@ export function renderMotionFrame(
   params: MotionRenderParams
 ) {
   const t = Math.max(0, rawT);
-  const word = params.text.trim() || 'خَطّ';
+  const word = params.text.trim() || 'ديزاينيشن';
   const arabic = isArabicText(word);
   const dur = Math.max(1, params.duration);
   const enter = clamp(t / Math.min(0.9, dur * 0.42), 0, 1);
@@ -429,11 +391,18 @@ export function renderMotionFrame(
   const fontSize = Math.round(baseUnit * 0.145 * params.fontSizeScale);
   const fontStr = `${params.fontWeight} ${fontSize}px "${params.fontFamily}", "IBM Plex Sans Arabic", "Inter", sans-serif`;
 
+  const recipe: MotionRecipe = EFFECTS_MAP.get(params.effectId)?.recipe || {
+    kind: 'kinetic',
+    enter: 'bounceIn',
+    loop: 'none',
+    bg: 'white',
+  };
+
   ctx.clearRect(0, 0, w, h);
 
-  // 1. MATCH CUT FAMILY
-  if (params.effectId.startsWith('match-cut-')) {
-    drawMatchCutFrame(ctx, w, h, t, params, word, arabic);
+  // 1. MATCH CUT
+  if (recipe.kind === 'match-cut') {
+    drawMatchCutFrame(ctx, w, h, t, params, word, arabic, recipe.matchCutVariant || 'classic');
     if (params.emojiAttachment && params.emojiAttachment.emoji && word.length > 0) {
       const mcSize = Math.round(baseUnit * 0.058 * Math.min(1.15, Math.max(0.75, params.fontSizeScale)));
       const mcFont = `${params.fontWeight} ${mcSize}px "${params.fontFamily}", "IBM Plex Sans Arabic", sans-serif`;
@@ -442,140 +411,76 @@ export function renderMotionFrame(
     return;
   }
 
-  const id = params.effectId;
-  const darkEffects = new Set([
-    'cursor-typewriter-dark',
-    'cursor-terminal-decode',
-    'laser-etch',
-    'neon-sign-ignite',
-    'spotlight-word',
-    'matrix-rain',
-    'hologram-flicker',
-    'cyber-grid',
-    'hud-target-lock',
-    'laser-grid-scan',
-    'aurora-glow-shift',
-    'radar-sweep-reveal',
-    'warp-speed-streaks',
-    'particle-burst-orange',
-  ]);
-
+  // 2. BACKGROUND RESOLUTION
   const useDarkBg =
     params.bgMode === 'dark-grid' ||
-    (params.bgMode === 'auto' && darkEffects.has(id));
+    (params.bgMode === 'auto' && recipe.bg === 'dark');
 
   let bgFill: string | CanvasGradient = '#FFFFFF';
-  if (params.bgMode === 'custom') {
-    bgFill = params.customBgColor;
-  } else if (params.bgMode === 'orange-studio') {
+  if (params.bgMode === 'custom') bgFill = params.customBgColor;
+  else if (params.bgMode === 'orange-studio' || (params.bgMode === 'auto' && recipe.bg === 'orange')) {
     const g = ctx.createLinearGradient(0, 0, w, h);
     g.addColorStop(0, '#FFF7ED');
     g.addColorStop(1, '#FFEDD5');
     bgFill = g;
-  } else if (params.bgMode === 'paper' || id === 'paper-crumple-pop') {
-    bgFill = '#EFECE6';
-  } else if (useDarkBg) {
-    bgFill = '#0B0D14';
-  }
+  } else if (params.bgMode === 'paper') bgFill = '#EFECE6';
+  else if (useDarkBg) bgFill = '#0B0D14';
 
   ctx.fillStyle = bgFill;
   ctx.fillRect(0, 0, w, h);
 
-  // Ambient Dynamic Backgrounds
-  if (id === 'cyber-grid' || params.bgMode === 'dark-grid') {
-    ctx.save();
-    ctx.strokeStyle = 'rgba(255, 85, 0, 0.2)';
-    ctx.lineWidth = 1.5;
-    const step = Math.round(w / 12);
-    const offset = (t * 55) % step;
-    for (let x = 0; x < w; x += step) {
-      ctx.beginPath();
-      ctx.moveTo(x, 0);
-      ctx.lineTo(x, h);
-      ctx.stroke();
+  const fill =
+    useDarkBg && params.colorMode === 'solid' && params.textColor === '#111827'
+      ? '#FFFFFF'
+      : createTextFill(ctx, w, h, t, params);
+
+  // Compute Loop Transform (runs after/during entrance so every card is alive!)
+  let lsx = 1;
+  let lsy = 1;
+  let ltx = 0;
+  let lty = 0;
+  let lrot = 0;
+  let lskewX = 0;
+  const lp = recipe.loop;
+  if (lp === 'pulse') {
+    const s = 1 + Math.sin(t * 4.5) * 0.08;
+    lsx = lsy = s;
+  } else if (lp === 'breathe') {
+    const s = 1 + Math.sin(t * 2.8) * 0.05;
+    lsx = lsy = s;
+  } else if (lp === 'rubberBand') {
+    const k = Math.sin(t * 5.2) * Math.exp(-((t % 1.4) * 1.4)) * 0.25;
+    lsx = 1 + k;
+    lsy = 1 - k * 0.7;
+  } else if (lp === 'tada') {
+    const p = (t % 1.5) / 1.5;
+    if (p < 0.5) {
+      lsx = lsy = 1 + Math.sin(p * Math.PI * 2) * 0.14;
+      lrot = Math.sin(p * Math.PI * 8) * 0.08;
     }
-    for (let y = offset; y < h; y += step) {
-      ctx.beginPath();
-      ctx.moveTo(0, y);
-      ctx.lineTo(w, y);
-      ctx.stroke();
-    }
-    ctx.restore();
-  } else if (id === 'matrix-rain') {
-    ctx.save();
-    ctx.fillStyle = 'rgba(34, 197, 94, 0.35)';
-    ctx.font = `700 ${Math.round(baseUnit * 0.028)}px monospace`;
-    const cols = 16;
-    for (let c = 0; c < cols; c++) {
-      const x = (c + 0.5) * (w / cols);
-      const y = ((t * (220 + (c % 5) * 65) + c * 97) % (h + 120)) - 60;
-      ctx.fillText(c % 2 === 0 ? '01' : 'خَطّ', x, y);
-    }
-    ctx.restore();
-  } else if (id === 'kinetic-marquee-bg') {
-    ctx.save();
-    ctx.font = `900 ${Math.round(baseUnit * 0.085)}px "${params.fontFamily}", sans-serif`;
-    ctx.fillStyle = 'rgba(255, 85, 0, 0.09)';
-    ctx.textBaseline = 'middle';
-    for (let row = -2; row <= 2; row++) {
-      if (row === 0) continue;
-      const dir = row % 2 === 0 ? 1 : -1;
-      const xShift = ((t * 140 * dir) % (w * 0.8));
-      ctx.fillText(`${word}  •  ${word}  •  ${word}  •  ${word}`, w / 2 + xShift - w * 0.5, h / 2 + row * baseUnit * 0.16);
-    }
-    ctx.restore();
-  } else if (id === 'aurora-glow-shift') {
-    ctx.save();
-    const g1 = ctx.createRadialGradient(
-      w * (0.5 + Math.cos(t * 1.4) * 0.25),
-      h * (0.5 + Math.sin(t * 1.1) * 0.2),
-      10,
-      w / 2,
-      h / 2,
-      baseUnit * 0.6
-    );
-    g1.addColorStop(0, 'rgba(255, 85, 0, 0.45)');
-    g1.addColorStop(0.5, 'rgba(250, 204, 21, 0.2)');
-    g1.addColorStop(1, 'rgba(0,0,0,0)');
-    ctx.fillStyle = g1;
-    ctx.fillRect(0, 0, w, h);
-    ctx.restore();
-  } else if (id === 'kinetic-halftone-pop') {
-    ctx.save();
-    ctx.fillStyle = 'rgba(255, 85, 0, 0.14)';
-    const gap = Math.round(baseUnit * 0.055);
-    for (let x = gap / 2; x < w; x += gap) {
-      for (let y = gap / 2; y < h; y += gap) {
-        ctx.beginPath();
-        ctx.arc(x, y, 2.5, 0, Math.PI * 2);
-        ctx.fill();
-      }
-    }
-    ctx.restore();
-  } else if (id === 'warp-speed-streaks') {
-    ctx.save();
-    ctx.strokeStyle = 'rgba(255, 85, 0, 0.45)';
-    ctx.lineWidth = 2.5;
-    for (let i = 0; i < 24; i++) {
-      const ang = (i / 24) * Math.PI * 2;
-      const r1 = ((t * 380 + i * 37) % (baseUnit * 0.6)) + baseUnit * 0.12;
-      const r2 = r1 + baseUnit * 0.18;
-      ctx.beginPath();
-      ctx.moveTo(w / 2 + Math.cos(ang) * r1, h / 2 + Math.sin(ang) * r1);
-      ctx.lineTo(w / 2 + Math.cos(ang) * r2, h / 2 + Math.sin(ang) * r2);
-      ctx.stroke();
-    }
-    ctx.restore();
+  } else if (lp === 'wobble') {
+    lrot = Math.sin(t * 5) * 0.07;
+    ltx = Math.sin(t * 5) * baseUnit * 0.03;
+  } else if (lp === 'jello') {
+    lskewX = Math.sin(t * 6.5) * 0.16 * Math.exp(-((t % 1.3) * 1.5));
+  } else if (lp === 'swing') {
+    lrot = Math.sin(t * 3.8) * 0.12;
+  } else if (lp === 'heartBeat') {
+    const b = Math.pow(Math.max(0, Math.sin(t * 5.8)), 6);
+    lsx = lsy = 1 + b * 0.2;
+  } else if (lp === 'float') {
+    lty = Math.sin(t * 3.2) * baseUnit * 0.035;
+  } else if (lp === 'shakeX') {
+    ltx = Math.sin(t * 28) * 6;
+  } else if (lp === 'shakeY') {
+    lty = Math.sin(t * 28) * 6;
+  } else if (lp === 'skewPulse') {
+    lskewX = Math.sin(t * 4.5) * 0.14;
+    lsx = lsy = 1 + Math.sin(t * 4.5) * 0.06;
   }
 
-  const eCubic = easeOutCubic(enter);
-  const eExpo = easeOutExpo(enter);
-  const eBack = easeOutBack(enter);
-  const eSpring = springOut(enter);
-  const eElastic = elasticOut(enter);
-
-  // 2. CURSOR | TYPING FAMILY (Image 2 Reference — Exact Vertical Cursor Bar!)
-  if (id.startsWith('cursor-')) {
+  // 3. TYPEWRITER CURSOR | ENGINE
+  if (recipe.kind === 'cursor') {
     ctx.save();
     ctx.font = fontStr;
     ctx.textAlign = 'center';
@@ -585,39 +490,35 @@ export function renderMotionFrame(
     const fullW = Math.min(w * 0.86, ctx.measureText(word).width);
     const typeProg = clamp(t / Math.min(1.15, dur * 0.48), 0, 1);
     const easedType = easeOutCubic(typeProg);
-    const fill =
-      useDarkBg && params.colorMode === 'solid' && params.textColor === '#111827'
-        ? '#FFFFFF'
-        : createTextFill(ctx, w, h, t, params);
-
-    const cursorColor = id === 'cursor-typewriter-white' ? '#FF5500' : useDarkBg ? '#FFFFFF' : '#FF5500';
     const leftEdge = w / 2 - fullW / 2;
     const rightEdge = w / 2 + fullW / 2;
+    const cursorColor = useDarkBg ? '#FFFFFF' : '#FF5500';
 
-    if (id === 'cursor-terminal-decode' && typeProg < 0.92) {
+    ctx.translate(w / 2 + ltx, h / 2 + lty);
+    ctx.rotate(lrot);
+    ctx.scale(lsx, lsy);
+    ctx.translate(-w / 2, -h / 2);
+
+    if (recipe.cursorStyle === 'terminal' && typeProg < 0.92 && !arabic) {
       const glyphs = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789@#%';
-      const chars = word.split('').map((ch, idx) => {
-        if (ch === ' ') return ' ';
-        const charDone = idx / Math.max(1, word.length) < easedType;
-        return charDone ? ch : glyphs[Math.floor(t * 24 + idx * 7) % glyphs.length];
-      });
-      const decoded = arabic ? word : chars.join('');
+      const decoded = word
+        .split('')
+        .map((ch, idx) => (ch === ' ' ? ' ' : idx / Math.max(1, word.length) < easedType ? ch : glyphs[Math.floor(t * 24 + idx * 7) % glyphs.length]))
+        .join('');
       ctx.fillStyle = '#22C55E';
       ctx.fillText(decoded, w / 2, h / 2, w * 0.86);
-      const cx = arabic ? rightEdge - fullW * easedType : leftEdge + fullW * easedType;
-      drawCursorBar(ctx, cx, h / 2, fontSize, t, '#22C55E', true);
+      drawCursorBar(ctx, leftEdge + fullW * easedType, h / 2, fontSize, t, '#22C55E', true);
       ctx.restore();
       return;
     }
 
-    // Highlight / Underline behind cursor typing
-    if (id === 'cursor-highlight-type') {
+    if (recipe.cursorStyle === 'highlight') {
       const hw = (fullW + fontSize * 0.4) * easedType;
       ctx.fillStyle = params.highlightColor;
       ctx.beginPath();
       ctx.roundRect(w / 2 - fullW / 2 - fontSize * 0.2, h / 2 - fontSize * 0.62, hw, fontSize * 1.24, 10);
       ctx.fill();
-    } else if (id === 'cursor-underline-type') {
+    } else if (recipe.cursorStyle === 'underline') {
       ctx.strokeStyle = '#FF5500';
       ctx.lineWidth = Math.max(5, fontSize * 0.065);
       ctx.lineCap = 'round';
@@ -632,7 +533,6 @@ export function renderMotionFrame(
       ctx.stroke();
     }
 
-    // Clip revealed text cleanly (preserves 100% Arabic cursive ligatures!)
     let cursorX: number;
     ctx.save();
     ctx.beginPath();
@@ -648,8 +548,7 @@ export function renderMotionFrame(
     ctx.fillText(word, w / 2, h / 2, w * 0.86);
     ctx.restore();
 
-    if (id === 'cursor-bar-wipe') {
-      // Glowing vertical scanner bar
+    if (recipe.cursorStyle === 'thick') {
       ctx.save();
       ctx.fillStyle = '#FF5500';
       ctx.shadowColor = '#FF5500';
@@ -661,182 +560,152 @@ export function renderMotionFrame(
     }
 
     ctx.restore();
+    if (params.emojiAttachment && params.emojiAttachment.emoji && word.length > 0) {
+      drawEmojiOnLetter(ctx, w, h, t, enter, fontStr, fontSize, word, arabic, params.emojiAttachment);
+    }
     return;
   }
 
-  // 3. MULTI-WORD STAGGERED ARABIC / ENGLISH EFFECTS
-  const words = word.split(/\s+/).filter(Boolean);
-  if (
-    words.length > 1 &&
-    (id === 'word-rise-rtl' || id === 'word-slide-rtl' || id === 'word-highlight-sweep' || id === 'subtitle-highlight')
-  ) {
-    ctx.save();
-    ctx.font = fontStr;
-    ctx.textAlign = 'center';
-    ctx.textBaseline = 'middle';
-    ctx.direction = arabic ? 'rtl' : 'ltr';
-    const lineH = fontSize * 1.35;
-    const totalH = words.length * lineH;
-    const startY = h / 2 - totalH / 2 + lineH / 2;
-    const activeWordIdx = Math.floor((t * 1.8) % words.length);
-
-    words.forEach((wItem, idx) => {
-      const wDelay = idx * 0.14;
-      const wProg = clamp((t - wDelay) / 0.45, 0, 1);
-      const wEase = easeOutExpo(wProg);
-      let wx = w / 2;
-      let wy = startY + idx * lineH;
-      let wScale = 1;
-
-      if (id === 'word-rise-rtl') wy += (1 - wEase) * 45;
-      else if (id === 'word-slide-rtl') wx += (1 - wEase) * (arabic ? 140 : -140);
-      else if (idx === activeWordIdx) wScale = 1.09;
-
-      ctx.save();
-      ctx.globalAlpha = wEase;
-      ctx.translate(wx, wy);
-      ctx.scale(wScale, wScale);
-
-      if ((id === 'word-highlight-sweep' || id === 'subtitle-highlight') && idx === activeWordIdx) {
-        const mw = ctx.measureText(wItem).width + fontSize * 0.45;
-        ctx.fillStyle = params.highlightColor;
-        ctx.beginPath();
-        ctx.roundRect(-mw / 2, -fontSize * 0.62, mw, fontSize * 1.24, 12);
-        ctx.fill();
-      }
-
-      ctx.fillStyle =
-        useDarkBg && params.colorMode === 'solid' && params.textColor === '#111827'
-          ? '#FFFFFF'
-          : createTextFill(ctx, w, h, t, params);
-      ctx.fillText(wItem, 0, 0, w * 0.88);
-      ctx.restore();
-    });
-    ctx.restore();
-    return;
-  }
-
-  // 4. HIGH-IMPACT KINETIC / WRITING / 3D / FX ENGINE
+  // 4. ANIMATE.CSS + GSAP + ROUGH NOTATION + VIRAL 3D ENGINE
   ctx.save();
   ctx.font = fontStr;
   ctx.textAlign = 'center';
   ctx.textBaseline = 'middle';
   ctx.direction = arabic ? 'rtl' : 'ltr';
-
   const textWidth = Math.min(w * 0.86, ctx.measureText(word).width);
-  const fill =
-    useDarkBg && params.colorMode === 'solid' && params.textColor === '#111827'
-      ? '#FFFFFF'
-      : createTextFill(ctx, w, h, t, params);
 
-  let tx = w / 2;
-  let ty = h / 2;
-  let sx = 1;
-  let sy = 1;
-  let rot = 0;
+  const eCubic = easeOutCubic(enter);
+  const eExpo = easeOutExpo(enter);
+  const eBack = easeOutBack(enter);
+  const eBounce = bounceOut(enter);
+
+  let tx = w / 2 + ltx;
+  let ty = h / 2 + lty;
+  let sx = lsx;
+  let sy = lsy;
+  let rot = lrot;
+  let skewX = lskewX;
   let alpha = 1;
   let blurPx = 0;
 
-  if (id === 'spring-pop' || id === 'social-story-pop' || id === 'reel-hook-slam' || id === 'sticker-peel-pop' || id === 'paper-crumple-pop') {
-    sx = sy = id === 'reel-hook-slam' ? 1.65 - 0.65 * eSpring : eSpring;
-    alpha = clamp(enter * 3.5, 0, 1);
-  } else if (id === 'snap-zoom-in' || id === 'perspective-zoom' || id === 'kinetic-zoom-bounce') {
-    sx = sy = id === 'kinetic-zoom-bounce' ? 0.2 + 0.8 * eElastic : 0.15 + 0.85 * eExpo;
-    alpha = eCubic;
-  } else if (id === 'snap-zoom-out' || id === 'poster-headline-drop' || id === 'stamp-bounce-3d') {
-    sx = sy = 2.6 - 1.6 * eExpo;
-    alpha = clamp(enter * 2.5, 0, 1);
-  } else if (id === 'whip-pan-rtl' || id === 'word-slide-rtl' || id === 'news-breaking-bar') {
-    tx = w / 2 + (1 - eExpo) * w * 0.9;
-    blurPx = (1 - eExpo) * 14;
+  const ent = recipe.enter;
+  if (ent === 'bounceIn') {
+    sx *= 0.25 + 0.75 * eBounce;
+    sy *= 0.25 + 0.75 * eBounce;
     alpha = clamp(enter * 3, 0, 1);
-  } else if (id === 'whip-pan-ltr' || id === 'quote-card-slide') {
-    tx = w / 2 - (1 - eExpo) * w * 0.9;
-    blurPx = (1 - eExpo) * 12;
+  } else if (ent === 'bounceInDown') {
+    ty -= (1 - eBounce) * h * 0.45;
     alpha = clamp(enter * 3, 0, 1);
-  } else if (id === 'elastic-bounce') {
-    ty = h / 2 - (1 - eElastic) * h * 0.28;
-  } else if (id === 'gravity-drop') {
-    ty = h / 2 - (1 - eElastic) * h * 0.45;
-  } else if (id === 'rise-and-settle' || id === 'word-rise-rtl' || id === 'masked-baseline-rise' || id === 'elevate-shadow-3d') {
-    ty = h / 2 + (1 - eExpo) * h * 0.25;
+  } else if (ent === 'bounceInUp') {
+    ty += (1 - eBounce) * h * 0.45;
+    alpha = clamp(enter * 3, 0, 1);
+  } else if (ent === 'bounceInLeft') {
+    tx -= (1 - eBounce) * w * 0.65;
+    alpha = clamp(enter * 3, 0, 1);
+  } else if (ent === 'bounceInRight') {
+    tx += (1 - eBounce) * w * 0.65;
+    alpha = clamp(enter * 3, 0, 1);
+  } else if (ent === 'backInDown') {
+    ty -= (1 - eBack) * h * 0.42;
+    sx *= 0.7 + 0.3 * eExpo;
+    sy *= 0.7 + 0.3 * eExpo;
     alpha = eCubic;
-  } else if (id === 'squash-and-stretch' || id === 'rubber-snap-pulse') {
-    const phase = id === 'rubber-snap-pulse' ? Math.sin(t * 5) * 0.18 : Math.sin(enter * Math.PI * 2) * (1 - enter) * 0.38;
-    sx = 1 + phase;
-    sy = 1 / sx;
-  } else if (id === 'flip-3d-x' || id === 'flip-flap-clock') {
-    sy = Math.cos((1 - eExpo) * Math.PI * 0.5);
+  } else if (ent === 'backInUp') {
+    ty += (1 - eBack) * h * 0.42;
+    sx *= 0.7 + 0.3 * eExpo;
+    sy *= 0.7 + 0.3 * eExpo;
+    alpha = eCubic;
+  } else if (ent === 'backInLeft') {
+    tx -= (1 - eBack) * w * 0.55;
+    alpha = eCubic;
+  } else if (ent === 'backInRight') {
+    tx += (1 - eBack) * w * 0.55;
+    alpha = eCubic;
+  } else if (ent === 'zoomIn') {
+    sx *= 0.15 + 0.85 * eExpo;
+    sy *= 0.15 + 0.85 * eExpo;
+    alpha = eCubic;
+  } else if (ent === 'zoomInDown') {
+    ty -= (1 - eExpo) * h * 0.35;
+    sx *= 0.3 + 0.7 * eExpo;
+    sy *= 0.3 + 0.7 * eExpo;
+    alpha = eCubic;
+  } else if (ent === 'zoomInUp') {
+    ty += (1 - eExpo) * h * 0.35;
+    sx *= 0.3 + 0.7 * eExpo;
+    sy *= 0.3 + 0.7 * eExpo;
+    alpha = eCubic;
+  } else if (ent === 'zoomOutIn') {
+    const s = 2.4 - 1.4 * eExpo;
+    sx *= s;
+    sy *= s;
     alpha = clamp(enter * 2.5, 0, 1);
-  } else if (id === 'flip-3d-y' || id === 'dual-language-flip') {
-    sx = Math.cos((1 - eExpo) * Math.PI * 0.5);
+  } else if (ent === 'flipInX') {
+    sy *= Math.cos((1 - eExpo) * Math.PI * 0.5);
     alpha = clamp(enter * 2.5, 0, 1);
-  } else if (id === 'swing-pendulum') {
-    rot = Math.sin(t * 4.5) * Math.exp(-t * 0.85) * 0.38;
-  } else if (id === 'diwani-flow' || id === 'liquid-wave') {
-    ty = h / 2 + Math.sin(t * 3.8) * baseUnit * 0.036;
-    rot = Math.sin(t * 2.6) * 0.045;
-  } else if (id === 'heartbeat-pulse' || id === 'countdown-beat-pop') {
-    const beat = Math.pow(Math.max(0, Math.sin(t * 6.28)), 6);
-    sx = sy = 1 + beat * 0.18;
-  } else if (id === 'impact-slam' || id === 'rgb-glitch-slam') {
-    const shake = enter < 0.45 ? Math.sin(t * 65) * 16 * (1 - enter * 2.2) : 0;
-    tx += shake;
-    ty += shake * 0.6;
-    sx = sy = 1.5 - 0.5 * eExpo;
-  } else if (id === 'focus-pull' || id === 'glass-blur-reveal') {
-    blurPx = (1 - eExpo) * 20;
+  } else if (ent === 'flipInY') {
+    sx *= Math.cos((1 - eExpo) * Math.PI * 0.5);
+    alpha = clamp(enter * 2.5, 0, 1);
+  } else if (ent === 'rotateIn') {
+    rot += (1 - eExpo) * -Math.PI * 0.65;
+    sx *= 0.3 + 0.7 * eExpo;
+    sy *= 0.3 + 0.7 * eExpo;
     alpha = eCubic;
-  } else if (id === 'kinetic-tilt' || id === 'isometric-extrude-pop' || id === 'card-deal' || id === 'tilt-stamp-arabic') {
-    rot = (1 - eBack) * -0.28;
-    sx = sy = 0.82 + 0.18 * eBack;
+  } else if (ent === 'rotateInDownLeft') {
+    rot += (1 - eExpo) * -0.45;
+    ty -= (1 - eExpo) * h * 0.25;
     alpha = eCubic;
-  } else if (id === 'stamp-press') {
-    sx = sy = enter < 0.25 ? 1.9 - enter * 3.6 : 1 + Math.sin(enter * 14) * 0.035 * (1 - enter);
-  } else if (id === 'accordion-expand' || id === 'kufi-geometric-lock') {
-    sx = 0.15 + 0.85 * eSpring;
-  } else if (id === 'magnet-snap') {
-    sx = sy = 0.55 + 0.45 * eSpring;
-    tx = w / 2 + (1 - eSpring) * 90;
-  } else if (id === 'spin-blur-lock') {
-    rot = (1 - eExpo) * Math.PI * 2;
-    sx = sy = 0.4 + 0.6 * eExpo;
+  } else if (ent === 'rotateInDownRight') {
+    rot += (1 - eExpo) * 0.45;
+    ty -= (1 - eExpo) * h * 0.25;
+    alpha = eCubic;
+  } else if (ent === 'lightSpeedInRight') {
+    tx += (1 - eExpo) * w * 0.75;
+    skewX += (1 - eExpo) * -0.45;
     blurPx = (1 - eExpo) * 10;
-  } else if (id === 'neon-sign-ignite' || id === 'hologram-flicker') {
-    alpha = enter < 0.6 ? (seededRand(Math.floor(t * 28)) > 0.25 ? 1 : 0.25) : 1;
-  } else if (id === 'strobe-flash-cut') {
-    const inv = Math.floor(t * 10) % 2 === 1;
-    if (inv) {
-      ctx.fillStyle = '#111827';
-      ctx.fillRect(0, 0, w, h);
-    }
-  }
-
-  // Pulse rings background
-  if (id === 'pulse-ring-arabic') {
-    for (let r = 0; r < 3; r++) {
-      const rp = (t * 0.9 + r * 0.33) % 1;
-      ctx.save();
-      ctx.strokeStyle = '#FF5500';
-      ctx.lineWidth = 4 * (1 - rp);
-      ctx.globalAlpha = (1 - rp) * 0.55;
-      ctx.beginPath();
-      ctx.arc(w / 2, h / 2, baseUnit * (0.15 + rp * 0.38), 0, Math.PI * 2);
-      ctx.stroke();
-      ctx.restore();
-    }
-  } else if (id === 'particle-burst-orange') {
-    for (let p = 0; p < 18; p++) {
-      const ang = (p / 18) * Math.PI * 2;
-      const dist = eExpo * baseUnit * (0.2 + seededRand(p * 7) * 0.25);
-      ctx.save();
-      ctx.fillStyle = p % 2 === 0 ? '#FF5500' : '#FACC15';
-      ctx.globalAlpha = clamp(1 - enter * 0.85, 0, 1);
-      ctx.beginPath();
-      ctx.arc(w / 2 + Math.cos(ang) * dist, h / 2 + Math.sin(ang) * dist, 5, 0, Math.PI * 2);
-      ctx.fill();
-      ctx.restore();
-    }
+    alpha = clamp(enter * 3, 0, 1);
+  } else if (ent === 'lightSpeedInLeft') {
+    tx -= (1 - eExpo) * w * 0.75;
+    skewX += (1 - eExpo) * 0.45;
+    blurPx = (1 - eExpo) * 10;
+    alpha = clamp(enter * 3, 0, 1);
+  } else if (ent === 'jackInTheBox') {
+    const s = springOut(enter);
+    sx *= s;
+    sy *= s;
+    rot += (1 - eExpo) * 0.35;
+    alpha = clamp(enter * 3, 0, 1);
+  } else if (ent === 'rollIn') {
+    tx -= (1 - eExpo) * w * 0.65;
+    rot += (1 - eExpo) * -Math.PI;
+    alpha = eCubic;
+  } else if (ent === 'blurFocusIn') {
+    blurPx = (1 - eExpo) * 18;
+    sx *= 1.15 - 0.15 * eExpo;
+    sy *= 1.15 - 0.15 * eExpo;
+    alpha = eCubic;
+  } else if (ent === 'maskedRise') {
+    ctx.beginPath();
+    ctx.rect(0, h / 2 - fontSize * 0.72, w, fontSize * 1.44);
+    ctx.clip();
+    ty += (1 - eExpo) * fontSize * 1.1;
+  } else if (ent === 'wipeRTL') {
+    ctx.beginPath();
+    ctx.rect(w * (1 - eExpo), 0, w * eExpo, h);
+    ctx.clip();
+  } else if (ent === 'wipeLTR') {
+    ctx.beginPath();
+    ctx.rect(0, 0, w * eExpo, h);
+    ctx.clip();
+  } else if (ent === 'wipeCenter') {
+    const cw = w * eExpo;
+    ctx.beginPath();
+    ctx.rect((w - cw) / 2, 0, cw, h);
+    ctx.clip();
+  } else if (ent === 'irisOpen') {
+    ctx.beginPath();
+    ctx.arc(w / 2, h / 2, Math.max(w, h) * 0.75 * eExpo, 0, Math.PI * 2);
+    ctx.clip();
   }
 
   ctx.globalAlpha = clamp(alpha, 0, 1);
@@ -844,209 +713,90 @@ export function renderMotionFrame(
     ctx.filter = `blur(${blurPx.toFixed(1)}px)`;
   }
 
-  // Masked Baseline Rise
-  if (id === 'masked-baseline-rise') {
-    ctx.beginPath();
-    ctx.rect(0, h / 2 - fontSize * 0.72, w, fontSize * 1.44);
-    ctx.clip();
-  }
-
-  // Writing / Wipe Masks
-  const isWritingWipe =
-    id === 'ink-pen-draw' ||
-    id === 'brush-sweep' ||
-    id === 'calligraphy-qalam' ||
-    id === 'laser-etch' ||
-    id === 'ribbon-unfold' ||
-    id === 'split-curtain-mask' ||
-    id === 'iris-camera-open' ||
-    id === 'ink-drop-bloom' ||
-    id === 'diagonal-blade-wipe' ||
-    id === 'spotlight-word';
-
-  let nibX: number | null = null;
-  if (isWritingWipe) {
-    ctx.beginPath();
-    if (id === 'iris-camera-open' || id === 'ink-drop-bloom') {
-      ctx.arc(w / 2, h / 2, Math.max(w, h) * 0.75 * eExpo, 0, Math.PI * 2);
-    } else if (id === 'spotlight-word') {
-      const sxPos = w / 2 + Math.sin(t * 2.5) * textWidth * 0.35;
-      ctx.arc(sxPos, h / 2, baseUnit * 0.28, 0, Math.PI * 2);
-    } else if (id === 'ribbon-unfold' || id === 'split-curtain-mask') {
-      const cw = w * eExpo;
-      ctx.rect((w - cw) / 2, 0, cw, h);
-    } else {
-      const prog = eCubic;
-      const leftEdge = w / 2 - textWidth * 0.55;
-      const rightEdge = w / 2 + textWidth * 0.55;
-      if (arabic) {
-        const curX = rightEdge - (rightEdge - leftEdge) * prog;
-        ctx.rect(curX, 0, w - curX, h);
-        if (prog < 0.98) nibX = curX;
-      } else {
-        const curX = leftEdge + (rightEdge - leftEdge) * prog;
-        ctx.rect(0, 0, curX, h);
-        if (prog < 0.98) nibX = curX;
-      }
-    }
-    ctx.clip();
-  }
-
   ctx.save();
   ctx.translate(tx, ty);
   ctx.rotate(rot);
+  ctx.transform(1, 0, Math.tan(skewX), 1, 0, 0);
   ctx.scale(sx, sy);
 
-  // Cards / Pills / Markers behind text
-  if (
-    id === 'marker-highlight-swipe' ||
-    id === 'word-highlight-sweep' ||
-    id === 'callout-badge' ||
-    id === 'subtitle-highlight' ||
-    id === 'news-breaking-bar' ||
-    id === 'glass-blur-reveal' ||
-    id === 'quote-card-slide'
-  ) {
-    const padX = fontSize * 0.38;
-    const hw = (textWidth + padX * 2) * (id === 'marker-highlight-swipe' ? eExpo : 1);
-    if (id === 'glass-blur-reveal') {
-      ctx.fillStyle = 'rgba(255, 85, 0, 0.12)';
-      ctx.strokeStyle = 'rgba(255, 85, 0, 0.45)';
-      ctx.lineWidth = 2;
-      ctx.beginPath();
-      ctx.roundRect(-textWidth / 2 - padX, -fontSize * 0.72, hw, fontSize * 1.44, 18);
-      ctx.fill();
-      ctx.stroke();
-    } else if (id === 'quote-card-slide') {
-      ctx.shadowColor = 'rgba(0,0,0,0.12)';
-      ctx.shadowBlur = 24;
-      ctx.fillStyle = '#FFFFFF';
-      ctx.beginPath();
-      ctx.roundRect(-textWidth / 2 - padX, -fontSize * 0.72, hw, fontSize * 1.44, 18);
-      ctx.fill();
-      ctx.shadowBlur = 0;
-    } else {
-      ctx.fillStyle = id === 'news-breaking-bar' ? '#FF5500' : params.highlightColor;
-      ctx.beginPath();
-      ctx.roundRect(-textWidth / 2 - padX, -fontSize * 0.65, hw, fontSize * 1.3, 14);
-      ctx.fill();
-    }
-  } else if (id === 'highlight-marker-double') {
-    const padX = fontSize * 0.32;
-    ctx.fillStyle = '#FF5500';
-    ctx.fillRect(-textWidth / 2 - padX, -fontSize * 0.6, (textWidth + padX * 2) * eExpo, fontSize * 0.6);
-    ctx.fillStyle = '#FACC15';
-    ctx.fillRect(-textWidth / 2 - padX + (1 - eExpo) * textWidth, 0, (textWidth + padX * 2) * eExpo, fontSize * 0.6);
+  const dec = recipe.decorator || 'none';
+  if (dec === 'highlight' || dec === 'pill') {
+    const padX = fontSize * 0.36;
+    const hw = (textWidth + padX * 2) * (dec === 'highlight' ? eExpo : 1);
+    ctx.fillStyle = params.highlightColor;
+    ctx.beginPath();
+    ctx.roundRect(-textWidth / 2 - padX, -fontSize * 0.65, hw, fontSize * 1.3, dec === 'pill' ? 999 : 12);
+    ctx.fill();
   }
 
-  // Zoom Through Ghost giant outline
-  if (id === 'zoom-through-ghost' && enter < 0.85) {
+  if (dec === 'rgbSplit') {
+    const split = (1 - eExpo) * 24 + Math.sin(t * 10) * 4;
     ctx.save();
-    ctx.globalAlpha = (1 - enter) * 0.5;
-    ctx.strokeStyle = '#FF5500';
-    ctx.lineWidth = 4;
-    const gs = 1 + enter * 3.5;
-    ctx.scale(gs, gs);
-    ctx.strokeText(word, 0, 0, w * 0.88);
-    ctx.restore();
-  }
-
-  // Chromatic / Glitch / 3D / Echo layers
-  if (id === 'chromatic-split' || id === 'rgb-glitch-slam') {
-    const split = (1 - eExpo) * 28 + Math.sin(t * 11) * 4;
-    ctx.save();
-    ctx.globalAlpha = 0.7;
+    ctx.globalAlpha = 0.72;
     ctx.fillStyle = '#06B6D4';
     ctx.fillText(word, -split, 0, w * 0.88);
     ctx.fillStyle = '#FF5500';
     ctx.fillText(word, split, 0, w * 0.88);
     ctx.restore();
-  } else if (id === 'extrude-3d-shadow' || id === 'isometric-extrude-pop' || id === 'stamp-bounce-3d') {
+  } else if (dec === 'extrude3d') {
     ctx.save();
-    for (let d = 12; d >= 1; d--) {
+    for (let d = 10; d >= 1; d--) {
       ctx.fillStyle = d % 2 === 0 ? '#EA580C' : '#9A3412';
       ctx.fillText(word, d * 2, d * 2, w * 0.88);
     }
     ctx.restore();
-  } else if (id === 'echo-trail' || id === 'echo-stack' || id === 'ghost-duplicate') {
-    ctx.save();
-    for (let i = 3; i >= 1; i--) {
-      ctx.globalAlpha = 0.18 * (4 - i);
-      const off = (1 - eExpo) * i * 38 + Math.sin(t * 4.5) * i * 5;
-      ctx.fillStyle = params.highlightColor;
-      ctx.fillText(word, id === 'ghost-duplicate' ? (i % 2 === 0 ? off : -off) : 0, off, w * 0.88);
-    }
-    ctx.restore();
-  } else if (id === 'digital-glitch' || id === 'vhs-tracking') {
-    if (seededRand(Math.floor(t * 22)) > 0.45) {
-      const gx = (seededRand(Math.floor(t * 31)) - 0.5) * 32;
-      ctx.save();
-      ctx.fillStyle = '#FF5500';
-      ctx.fillText(word, gx, -5, w * 0.88);
-      ctx.restore();
-    }
   }
 
-  if (id === 'neon-sign-ignite' || id === 'hologram-flicker') {
-    ctx.shadowColor = '#FF5500';
-    ctx.shadowBlur = 28;
-  }
-
-  if (id === 'sticker-peel-pop') {
+  if (dec === 'sticker') {
     ctx.strokeStyle = '#FFFFFF';
     ctx.lineWidth = Math.max(8, fontSize * 0.12);
     ctx.shadowColor = 'rgba(0,0,0,0.22)';
-    ctx.shadowBlur = 18;
+    ctx.shadowBlur = 16;
     ctx.strokeText(word, 0, 0, w * 0.88);
     ctx.shadowBlur = 0;
   }
 
-  // Main Text
-  if (id === 'gold-foil-shine') {
+  if (dec === 'goldShine') {
     const shinePos = ((t * 0.9) % 1.6) - 0.8;
     const g = ctx.createLinearGradient(-textWidth / 2, -fontSize / 2, textWidth / 2, fontSize / 2);
     g.addColorStop(0, '#B45309');
     g.addColorStop(clamp(0.45 + shinePos, 0.05, 0.9), '#FEF08A');
     g.addColorStop(1, '#D97706');
     ctx.fillStyle = g;
-  } else if (id === 'strobe-flash-cut' && Math.floor(t * 10) % 2 === 1) {
-    ctx.fillStyle = '#FFFFFF';
-  } else if (id === 'news-breaking-bar') {
-    ctx.fillStyle = '#FFFFFF';
   } else {
     ctx.fillStyle = fill;
   }
+
   ctx.fillText(word, 0, 0, w * 0.88);
 
-  // Overlays
-  if (id === 'double-underline-draw' || id === 'majlis-editorial' || id === 'crown-title') {
-    const lineW = textWidth * eExpo;
+  // Rough Notation Drawn Annotations
+  if (dec === 'underline' || dec === 'doubleUnderline') {
+    const lw = textWidth * eExpo;
     ctx.strokeStyle = '#FF5500';
     ctx.lineWidth = Math.max(4, fontSize * 0.06);
     ctx.lineCap = 'round';
-    const yOff = id === 'crown-title' ? -fontSize * 0.72 : fontSize * 0.62;
     ctx.beginPath();
-    ctx.moveTo(-lineW / 2, yOff);
-    ctx.lineTo(lineW / 2, yOff);
+    ctx.moveTo(-lw / 2, fontSize * 0.62);
+    ctx.lineTo(lw / 2, fontSize * 0.62);
     ctx.stroke();
-    if (id === 'double-underline-draw') {
+    if (dec === 'doubleUnderline') {
       ctx.beginPath();
-      ctx.moveTo(-lineW * 0.42, yOff + fontSize * 0.13);
-      ctx.lineTo(lineW * 0.42, yOff + fontSize * 0.13);
+      ctx.moveTo(-lw * 0.42, fontSize * 0.76);
+      ctx.lineTo(lw * 0.42, fontSize * 0.76);
       ctx.stroke();
     }
-  } else if (id === 'circle-sketch-loop') {
+  } else if (dec === 'circle') {
     ctx.strokeStyle = '#FF5500';
     ctx.lineWidth = Math.max(4, fontSize * 0.055);
     ctx.beginPath();
     ctx.ellipse(0, 0, textWidth * 0.65, fontSize * 0.84, -0.05, 0, Math.PI * 2 * eExpo);
     ctx.stroke();
-  } else if (id === 'box-frame-draw' || id === 'bracket-reveal' || id === 'hud-target-lock') {
+  } else if (dec === 'box' || dec === 'bracket') {
     ctx.strokeStyle = '#FF5500';
     ctx.lineWidth = Math.max(4, fontSize * 0.05);
-    const bw = textWidth * 0.64 * (id === 'hud-target-lock' ? 1.15 - 0.15 * eExpo : eExpo);
+    const bw = textWidth * 0.64 * eExpo;
     const bh = fontSize * 0.8;
-    if (id === 'box-frame-draw') {
+    if (dec === 'box') {
       ctx.strokeRect(-bw, -bh, bw * 2, bh * 2);
     } else {
       ctx.beginPath();
@@ -1060,61 +810,26 @@ export function renderMotionFrame(
       ctx.lineTo(bw - 18, bh);
       ctx.stroke();
     }
-  } else if (id === 'shockwave-ring') {
-    ctx.strokeStyle = '#FF5500';
-    ctx.lineWidth = 5 * (1 - enter);
-    ctx.globalAlpha = 1 - enter;
-    ctx.beginPath();
-    ctx.arc(0, 0, baseUnit * 0.44 * eExpo, 0, Math.PI * 2);
-    ctx.stroke();
-  } else if (id === 'strike-and-replace') {
+  } else if (dec === 'strike' || dec === 'cross') {
     ctx.strokeStyle = '#FF5500';
     ctx.lineWidth = Math.max(5, fontSize * 0.07);
-    const sw = textWidth * clamp(enter * 1.4, 0, 1);
+    const sw = textWidth * eExpo;
     ctx.beginPath();
-    ctx.moveTo(-sw / 2, 0);
-    ctx.lineTo(sw / 2, 0);
-    ctx.stroke();
-  } else if (id === 'sketch-arrow-callout') {
-    ctx.strokeStyle = '#FF5500';
-    ctx.lineWidth = 5;
-    ctx.lineCap = 'round';
-    const ax = -textWidth * 0.65;
-    const ay = -fontSize * 0.75;
-    ctx.beginPath();
-    ctx.moveTo(ax - 55, ay - 35);
-    ctx.quadraticCurveTo(ax - 15, ay - 30, ax, ay);
-    ctx.lineTo(ax - 14, ay - 4);
-    ctx.moveTo(ax, ay);
-    ctx.lineTo(ax - 2, ay - 16);
+    if (dec === 'strike') {
+      ctx.moveTo(-sw / 2, 0);
+      ctx.lineTo(sw / 2, 0);
+    } else {
+      ctx.moveTo(-sw / 2, -fontSize * 0.5);
+      ctx.lineTo(sw / 2, fontSize * 0.5);
+      ctx.moveTo(sw / 2, -fontSize * 0.5);
+      ctx.lineTo(-sw / 2, fontSize * 0.5);
+    }
     ctx.stroke();
   }
 
   ctx.restore();
-
-  // Cinema Letterbox Bars
-  if (id === 'cinema-letterbox-open') {
-    const barH = h * 0.16 * (1 - eExpo * 0.55);
-    ctx.fillStyle = '#000000';
-    ctx.fillRect(0, 0, w, barH);
-    ctx.fillRect(0, h - barH, w, barH);
-  }
-
-  // Glowing Pen / Laser Nib
-  if (nibX !== null && (id === 'laser-etch' || id === 'ink-pen-draw' || id === 'calligraphy-qalam')) {
-    ctx.save();
-    ctx.fillStyle = '#FF5500';
-    ctx.shadowColor = '#FF5500';
-    ctx.shadowBlur = 18;
-    ctx.beginPath();
-    ctx.arc(nibX, h / 2 + Math.sin(t * 25) * 12, baseUnit * 0.016, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.restore();
-  }
-
   ctx.restore();
 
-  // 5. LETTER-LEVEL EMOJI ANIMATION (54+ styles!)
   if (params.emojiAttachment && params.emojiAttachment.emoji && word.length > 0) {
     drawEmojiOnLetter(ctx, w, h, t, enter, fontStr, fontSize, word, arabic, params.emojiAttachment);
   }
@@ -1144,7 +859,6 @@ function drawEmojiOnLetter(
   const beforeW = ctx.measureText(beforeStr).width;
   const charW = ctx.measureText(charStr).width || fontSize * 0.5;
 
-  // Exact X of the selected letter relative to canvas center
   const charX = arabic
     ? w / 2 + totalW / 2 - beforeW - charW / 2
     : w / 2 - totalW / 2 + beforeW + charW / 2;
@@ -1164,7 +878,6 @@ function drawEmojiOnLetter(
   let eAlpha = 1;
   const emojiSize = Math.round(fontSize * (isAbove ? 0.68 : isAround ? 0.58 : 0.92));
 
-  // Compute animation math across all 54 styles
   if (mId.includes('pop') || mId.includes('sparkle')) {
     esx = esy = eSpring;
     eAlpha = clamp(enter * 3, 0, 1);
@@ -1223,7 +936,6 @@ function drawEmojiOnLetter(
     ey = baseY + Math.cos(t * 10) * fontSize * 0.35;
   }
 
-  // If replacing letter, mask out the underlying letter cleanly
   if (mId.startsWith('replace-')) {
     ctx.fillStyle = '#FFFFFF';
     ctx.globalAlpha = 0.95;
@@ -1242,10 +954,6 @@ function drawEmojiOnLetter(
     ctx.font = `${emojiSize}px "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji", sans-serif`;
     ctx.textAlign = 'center';
     ctx.textBaseline = 'middle';
-    if (mId.includes('glow') || mId.includes('halo')) {
-      ctx.shadowColor = '#FF5500';
-      ctx.shadowBlur = 20;
-    }
     ctx.fillText(att.emoji, 0, 0);
     ctx.restore();
   };

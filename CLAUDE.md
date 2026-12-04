@@ -1,4 +1,4 @@
-# CLAUDE.md — خَطّ AI (Khatt AI)
+# CLAUDE.md — ديزاينيشن AI (Designition AI)
 
 When working in this project or using the `khatt-ai` skill:
 - Always consult `SKILL.md`, `public/api/fonts.json`, and `public/api/effects.json`.

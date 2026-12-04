@@ -1,6 +1,6 @@
-# AGENTS.md — خَطّ AI (Khatt AI)
+# AGENTS.md — ديزاينيشن AI (Designition AI)
 
-This repository is **خَطّ AI (Khatt AI)** — an open-source Arabic & English Font Library (190+ fonts) and Writing Motion / Match-Cut Video Studio (115+ effects + 54+ letter-emoji animations).
+This repository is **ديزاينيشن AI (Designition AI)** — an open-source Arabic & English Font Library (190+ fonts) and Writing Motion / Match-Cut Video Studio (115+ effects + 54+ letter-emoji animations).
 
 ## Autonomous AI Agent Rules
 - Read `SKILL.md` and `llms.txt` for full capabilities.

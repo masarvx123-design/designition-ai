@@ -27,7 +27,7 @@ export function PreviewControls({
     }
   };
 
-  const QUICK_SAMPLES = ['مسار', 'خَطّ AI', 'AURA', 'Match Cut', 'جمال الخط العربي'];
+  const QUICK_SAMPLES = ['مسار', 'ديزاينيشن AI', 'AURA', 'Match Cut', 'جمال الخط العربي'];
 
   return (
     <div className="space-y-2">

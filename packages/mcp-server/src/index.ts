@@ -20,7 +20,7 @@ const server = new McpServer({
 
 server.tool(
   'search_fonts',
-  'Search the خَطّ AI (Khatt AI) catalog of 125+ Arabic & English fonts by keyword, category, style, or Arabic support.',
+  'Search the ديزاينيشن AI (Designition AI) catalog of 125+ Arabic & English fonts by keyword, category, style, or Arabic support.',
   {
     query: z.string().optional().describe('Search keyword in Arabic or English (e.g. "kufi", "infographic", "شعر", "cairo")'),
     category: z
@@ -97,7 +97,7 @@ server.tool(
     const font = getFontByIdOrName(fontIdOrName);
     if (!font) {
       return {
-        content: [{ type: 'text', text: `Font "${fontIdOrName}" not found in Khatt AI catalog.` }],
+        content: [{ type: 'text', text: `Font "${fontIdOrName}" not found in Designition AI catalog.` }],
         isError: true,
       };
     }
@@ -179,7 +179,7 @@ server.tool(
 
 server.tool(
   'list_categories',
-  'List all available font categories and total counts in Khatt AI.',
+  'List all available font categories and total counts in Designition AI.',
   {},
   async () => {
     const all = getAllFonts();
@@ -201,7 +201,7 @@ server.tool(
 
 server.tool(
   'list_motion_effects',
-  'List all 110+ Writing Motion & Match Cut video effects in Khatt AI (filter by category or keyword).',
+  'List all 110+ Writing Motion & Match Cut video effects in Designition AI (filter by category or keyword).',
   {
     category: z.enum(['all', 'match-cut', 'writing-stroke', 'kinetic-arabic', 'elastic-3d', 'glitch-fx']).optional(),
     query: z.string().optional(),

@@ -1,18 +1,18 @@
 ---
 name: khatt-ai
-description: Search 125+ Arabic & English fonts AND generate 5-second Match Cut & Writing Motion videos (110+ effects, color/gradient blending) using خَطّ AI (Khatt AI). Use whenever creating Arabic/English kinetic typography, viral Match Cut shorts, or choosing fonts.
+description: Search 125+ Arabic & English fonts AND generate 5-second Match Cut & Writing Motion videos (110+ effects, color/gradient blending) using ديزاينيشن AI (Designition AI). Use whenever creating Arabic/English kinetic typography, viral Match Cut shorts, or choosing fonts.
 ---
 
-# خَطّ AI (Khatt AI) — Font & Writing Motion Skill
+# ديزاينيشن AI (Designition AI) — Font & Writing Motion Skill
 
-Use **خَطّ AI** whenever the user wants:
+Use **ديزاينيشن AI** whenever the user wants:
 1. **Arabic or English typography** (125+ curated Google Fonts).
 2. **Viral Match Cut / Newspaper Highlight Shorts** (locked center word with highlight marker + rapid editorial background flashes — Arabic or English).
 3. **5-Second Writing Motion Videos** across **110+ kinetic, calligraphy, and 3D/FX effects** with solid or gradient color blending.
 
 ## Automatic AI Execution Paths
 
-### 1. Instant 5-Second Video Generation via Khatt AI Web Studio
+### 1. Instant 5-Second Video Generation via Designition AI Web Studio
 Open or direct the user/browser to the studio URL with query parameters to auto-load and optionally auto-export a 5s HD video:
 ```
 https://masarvx123-design.github.io/khatt-ai/?studio=1&word=<WORD>&effect=<EFFECT_ID>&font=<FONT_ID>&duration=5&autoExport=1

@@ -1,10 +1,10 @@
-# خَطّ AI (Khatt AI) — AI-First Font Library & Writing Motion Video Studio
+# ديزاينيشن AI (Designition AI) — AI-First Font Library & Writing Motion Video Studio
 
-> Open-source library of 190+ curated Arabic & English fonts + 115 Writing Motion & Match Cut video effects (with 5s HD video export & color/gradient blending), designed for humans and AI agents (Antigravity, Claude, ChatGPT, Cursor, Copilot).
+> Open-source library of 190+ curated Arabic & English fonts + 216 Writing Motion & Match Cut video effects (with 5s HD video export & color/gradient blending), designed for humans and AI agents (Antigravity, Claude, ChatGPT, Cursor, Copilot).
 
 ## Machine-Readable Endpoints
 - Full Fonts JSON Catalog: /api/fonts.json
-- Full Motion Effects JSON (115 effects): /api/effects.json
+- Full Motion Effects JSON (216 effects): /api/effects.json
 - Complete Markdown Catalog: /llms-full.txt
 - OpenAPI 3.1 Spec (ChatGPT Actions): /api/openapi.yaml
 - AI Plugin Manifest: /.well-known/ai-plugin.json

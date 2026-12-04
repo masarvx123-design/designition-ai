@@ -1,121 +1,222 @@
-# خَطّ AI (Khatt AI) — Complete Font & Motion Catalog (190 Fonts, 115 Effects)
+# ديزاينيشن AI (Designition AI) — Complete Font & Motion Catalog (190 Fonts, 216 Effects)
 
 ## Motion Effects (110+)
-- `match-cut-classic` (match-cut): **ماتش كت كلاسيك** / Match Cut Classic — ورق مجعد ومقالات متسارعة مع الكلمة المظللة داخل الجملة
-- `match-cut-radial-blur` (match-cut): **ماتش كت ضبابي** / Match Cut Radial Blur — ضبابية حركية على السطور المحيطة مع وضوح حاد للكلمة داخل النص
-- `match-cut-dark-grid` (match-cut): **ماتش كت شبكة داكنة** / Match Cut Dark Grid — شبكة داكنة احترافية مع تظليل متوهج وتبدل سريع للقطات
-- `match-cut-arabic-press` (match-cut): **ماتش كت الصحافة العربية** / Match Cut Arabic Press — مقالات عربية متسارعة مع تثبيت الكلمة المظللة في قلب السطر
-- `match-cut-orange-pulse` (match-cut): **ماتش كت خط البرتقالي** / Match Cut Orange Pulse — خلفية بيضاء نقية مع ومضات برتقالية سريعة وتظليل حاد
-- `match-cut-magazine` (match-cut): **ماتش كت مجلات** / Match Cut Magazine — تبديل سريع بين تخطيطات المجلات والعناوين الصحفية
-- `match-cut-typewriter-flash` (match-cut): **ماتش كت آلة كاتبة** / Match Cut Typewriter Flash — إطارات سريعة بنمط الآلة الكاتبة وتثبيت الكلمة
-- `match-cut-split-zoom` (match-cut): **ماتش كت زووم منقسم** / Match Cut Split Zoom — تقسيم بصري متزامن مع تقريب تدريجي على الكلمة
-- `match-cut-high-contrast` (match-cut): **ماتش كت تباين عالٍ** / Match Cut High Contrast — أبيض وأسود حاد مع علامة تحديد فاقعة
-- `match-cut-news-ticker` (match-cut): **ماتش كت شريط أخبار** / Match Cut News Ticker — شريط أخبار متحرك خلف الكلمة مع تقطيع إيقاعي
-- `match-cut-paper-tear` (match-cut): **ماتش كت قصاصات ورق** / Match Cut Paper Tear — حواف ورق ممزقة متبدلة خلف النص المظلل
-- `match-cut-cinematic-strobe` (match-cut): **ماتش كت وميض سينمائي** / Match Cut Cinematic Strobe — تناوب سريع بين الإضاءة والظلام مع قفل بصري للكلمة
-- `cursor-typewriter-dark` (writing-stroke): **كتابة بمؤشر | داكن** / Cursor Type Dark | — عامود النص النابض | يكتب الكلمة بسلاسة على خلفية داكنة
-- `cursor-typewriter-white` (writing-stroke): **كتابة بمؤشر | أبيض** / Cursor Type White | — عامود النص البرتقالي | يكتب الكلمة بنقاء استوديو أبيض
-- `cursor-terminal-decode` (writing-stroke): **فك تشفير الطرفية |** / Terminal Decode | — كتابة تقنية بمؤشر | مع فك تشفير الرموز قبل ثبات الكلمة
-- `cursor-bar-wipe` (writing-stroke): **مسح عامود النص السميك** / Cursor Bar Sweep — عمود ضوئي يمسح الشاشة ويكشف الكلمة خلفه
-- `cursor-highlight-type` (writing-stroke): **كتابة + تظليل فوري |** / Cursor + Highlight — عامود الكتابة | يكتب الكلمة ثم يسحب خلفها تظليلاً لونياً
-- `cursor-underline-type` (writing-stroke): **كتابة + تسطير متزامن |** / Cursor + Underline — كتابة الكلمة بمؤشر | مع رسم خط برتقالي أسفلها
-- `ink-pen-draw` (writing-stroke): **رسم قلم الحبر السائل** / Ink Pen Draw — كشف انسيابي مع رأس قلم مضيء يتتبع حافة الكتابة
-- `brush-sweep` (writing-stroke): **ضربة فرشاة عريضة** / Brush Sweep — مسحة فرشاة سريعة تكشف الكلمة بزخم بصري
-- `marker-highlight-swipe` (writing-stroke): **سحب ماركر التظليل** / Marker Highlight Swipe — رسم مستطيل الماركر الفسفوري خلف الكلمة بحركة يدوية
-- `double-underline-draw` (writing-stroke): **تسطير مزدوج حركي** / Double Underline Draw — رسم خطين متوازيين أسفل الكلمة بانبثاق
-- `circle-sketch-loop` (writing-stroke): **دائرة رسم يدوي** / Circle Sketch Loop — رسم دائرة حرة باليد تحيط بالكلمة وتبرزها
-- `box-frame-draw` (writing-stroke): **إطار هندسي متكامل** / Box Frame Draw — رسم صندوق إطار رباعي يلتف حول النص
-- `calligraphy-qalam` (writing-stroke): **قصب الخط العربي** / Calligraphy Qalam — ظهور بزاوية قصبة الخط العربي مع نقطة الحبر
-- `laser-etch` (writing-stroke): **نقش بشعاع الليزر** / Laser Etch — شعاع ليزر برتقالي ينقش الكلمة على خلفية داكنة
-- `ink-drop-bloom` (writing-stroke): **انفجار قطرة الحبر** / Ink Drop Bloom — توسع دائري سريع كسقوط قطرة حبر مركزة
-- `ribbon-unfold` (writing-stroke): **فتح الشريط السينمائي** / Ribbon Unfold — انفتاح شريط أفقي من المنتصف يكشف الكلمة
-- `stamp-press` (writing-stroke): **ضغطة الختم القوية** / Stamp Press — ختم قوي من الأعلى مع ارتداد واهتزاز لحظي
-- `bracket-reveal` (writing-stroke): **أقواس التوثيق المتحركة** / Bracket Reveal — تمدد قوسين احترافيين من المنتصف لاحتواء الكلمة
-- `strike-and-replace` (writing-stroke): **خط الشطب المتوهج** / Strike Glow Reveal — مرور خط حاد عبر الكلمة مع وميض انبثاق
-- `sketch-arrow-callout` (writing-stroke): **سهم التوجيه اليدوي** / Sketch Arrow Callout — رسم سهم متحرك يشير للكلمة مع نبضة تكبير
-- `gold-foil-shine` (writing-stroke): **لمعان الذهب المعدني** / Gold Foil Shine — شعاع إضاءة مائل يمر فوق الحروف بلمعان فاخر
-- `neon-sign-ignite` (writing-stroke): **إشعال لوحة النيون** / Neon Sign Ignite — اشتعال متدرج لإطار النيون والنص مع هالة ضوئية
-- `masked-baseline-rise` (writing-stroke): **ظهور من خط الأساس** / Masked Baseline Rise — صعود حاد للكلمة من خلف قناع مخفي على السطر
-- `split-curtain-mask` (writing-stroke): **انقسام الستارة الحاد** / Split Curtain Mask — انفتاح مصراعي الستارة من خط المنتصف
-- `diagonal-blade-wipe` (writing-stroke): **قطع الشفرة القطري** / Diagonal Blade Wipe — كشف قطري سريع بزاوية 45 درجة مع خط ضوئي
-- `iris-camera-open` (writing-stroke): **فتحة عدسة الكاميرا** / Iris Camera Open — توسع دائري متسارع يكشف الكلمة في المركز
-- `word-rise-rtl` (kinetic-arabic): **صعود الكلمات RTL** / Word Rise RTL — صعود متدرج كلمة بكلمة باحترام كامل لاتجاه العربية
-- `word-slide-rtl` (kinetic-arabic): **انزلاق عربي متتابع** / Word Slide RTL — دخول سريع من اليمين لليسار لكل كلمة بالتتابع
-- `word-highlight-sweep` (kinetic-arabic): **تظليل الكلمات المتنقل** / Word Highlight Sweep — تلوين وإبراز كل كلمة بدورها داخل الجملة
-- `subtitle-highlight` (kinetic-arabic): **كابشن الشورتات الفيروسي** / Viral Subtitle Pop — تضخيم الكلمة النشطة داخل كبسولة لونية مثل الريلز
-- `reel-hook-slam` (kinetic-arabic): **هوك الريلز الصادم** / Reel Hook Slam — ضربة دخول عملاقة لأول ثانية مع ارتداد واهتزاز
-- `majlis-editorial` (kinetic-arabic): **مانشيت تحريري فخم** / Majlis Editorial — ظهور رسمي مع خط ذهبي/برتقالي يمتد أسفل العنوان
-- `diwani-flow` (kinetic-arabic): **موجة ديوانية مرنة** / Diwani Wave Flow — تموج رأسي وإمالة سلسة تحافظ على اتصال الحروف
-- `kufi-geometric-lock` (kinetic-arabic): **قفل كوفي هندسي** / Kufi Geometric Lock — انقباض هندسي حاد يستقر على شبكة خطوط
-- `poster-headline-drop` (kinetic-arabic): **سقوط عنوان البوستر** / Poster Headline Drop — هبوط ثقيل من حجم مضاعف مع موجة صدمة
-- `social-story-pop` (kinetic-arabic): **انبثاق الستوري المرن** / Social Story Pop — دخول زنبركي سريع مع نبضة إيقاعية مستمرة
-- `dual-language-flip` (kinetic-arabic): **قلب 3D عربي/إنجليزي** / Dual Language Flip — دوران ثلاثي الأبعاد حول المحور العمودي
-- `callout-badge` (kinetic-arabic): **كبسولة التنبيه الذكية** / Callout Badge Pill — انبثاق كبسولة برتقالية/صفراء تحتضن الكلمة
-- `spotlight-word` (kinetic-arabic): **كشاف المسرح المتحرك** / Spotlight Scan — بقعة ضوء دائرية تتحرك وتكشف الكلمة على خلفية داكنة
-- `echo-stack` (kinetic-arabic): **تراكم الصدى الثلاثي** / Echo Stack — 3 نسخ صدى ملونة تتجمع بسرعة في المركز
-- `crown-title` (kinetic-arabic): **تاج العنوان المتناظر** / Crown Title — شريط علوي يمتد فوق الكلمة مع ظهور متدرج
-- `kinetic-marquee-bg` (kinetic-arabic): **شريط خلفية متحرك** / Kinetic Marquee BG — سطور متكررة تتحرك بالخلفية مع تثبيت الكلمة بالمركز
-- `sticker-peel-pop` (kinetic-arabic): **ملصق ثلاثي الأبعاد** / Sticker Peel Pop — تأثير ملصق بحدود بيضاء وظل عميق يقفز للشاشة
-- `news-breaking-bar` (kinetic-arabic): **شريط عاجل إخباري** / Breaking News Bar — دخول شريط عاجل برتقالي متسارع يحمل الكلمة
-- `quote-card-slide` (kinetic-arabic): **بطاقة اقتباس عائمة** / Quote Card Slide — انزلاق بطاقة بيضاء بظل ناعم وعلامة تنصيص
-- `pulse-ring-arabic` (kinetic-arabic): **حلقات النبض المتوسعة** / Pulse Rings — دوائر طاقة برتقالية تنطلق من خلف الكلمة باستمرار
-- `slam-split-arabic` (kinetic-arabic): **انفلاق متناظر** / Symmetrical Split — انبثاق من خط المركز مع خطين متباعدين للأعلى والأسفل
-- `tilt-stamp-arabic` (kinetic-arabic): **ختم مائل سريع** / Tilted Stamp Slam — دخول مائل بزاوية حادة يستقر بضربة قوية
-- `highlight-marker-double` (kinetic-arabic): **تظليل مزدوج الألوان** / Dual Marker Swipe — طبقتا تظليل متعاكستان تنسحبان خلف النص
-- `kinetic-zoom-bounce` (kinetic-arabic): **تقريب وارتداد حاد** / Zoom Bounce Snap — اقتراب فائق السرعة مع ارتداد مطاطي محكوم
-- `countdown-beat-pop` (kinetic-arabic): **نبضة الإيقاع السريع** / Beat Sync Pop — تزامن نبضات التكبير مع إيقاع 120 BPM
-- `spring-pop` (elastic-3d): **انبثاق زنبركي فيزيائي** / Spring Physics Pop — تمدد فيزيائي ناعم بالزنبرك مع استقرار دقيق
-- `snap-zoom-in` (elastic-3d): **تقريب خاطف (Snap Zoom)** / Snap Zoom In — زووم سريع إلى الأمام بتسارع أسي وتخامد سلس
-- `snap-zoom-out` (elastic-3d): **تبعيد خاطف من العمق** / Snap Zoom Out — انطلاق من حجم ضخم ليستقر في قلب الشاشة
-- `whip-pan-rtl` (elastic-3d): **سحب كاميرا خاطف لليسار** / Whip Pan Left — حركة كاميرا سريعة جداً مع تمويه حركي (Motion Blur)
-- `whip-pan-ltr` (elastic-3d): **سحب كاميرا خاطف لليمين** / Whip Pan Right — اندفاع جانبي خاطف من اليسار مع تمويه حركي
-- `elastic-bounce` (elastic-3d): **ارتداد مطاطي حي** / Elastic Bounce — هبوط مع ارتدادات مطاطية متناقصة
-- `gravity-drop` (elastic-3d): **سقوط الجاذبية الثقيل** / Gravity Drop — سقوط من أعلى الكادر بتسارع الجاذبية وارتطام
-- `rise-and-settle` (elastic-3d): **صعود واستقرار سينمائي** / Rise & Settle — ارتفاع سلس من الأسفل مع تخفيف أسي
-- `squash-and-stretch` (elastic-3d): **ضغط وتمدد مطاطي** / Squash & Stretch — تشوه مرن في الارتفاع والعرض عند الظهور
-- `flip-3d-x` (elastic-3d): **قلب 3D أفقي** / Flip 3D X-Axis — دوران ثلاثي الأبعاد حول المحور الأفقي
-- `flip-3d-y` (elastic-3d): **قلب 3D عمودي** / Flip 3D Y-Axis — دوران ثلاثي الأبعاد حول المحور العمودي
-- `swing-pendulum` (elastic-3d): **تأرجح البندول المعلق** / Swing Pendulum — تأرجح فيزيائي متناقص حتى الثبات التام
-- `heartbeat-pulse` (elastic-3d): **نبضة القلب القوية** / Heartbeat Pulse — نبضتان متتاليتان تحاكيان خفقان القلب
-- `impact-slam` (elastic-3d): **ارتطام مع اهتزاز كاميرا** / Impact Camera Shake — ضربة ثقيلة مع اهتزاز لحظي قوي في الكادر
-- `focus-pull` (elastic-3d): **سحب التركيز البؤري** / Cinema Focus Pull — انتقال من ضبابية عدسة قوية إلى حدة تامة
-- `kinetic-tilt` (elastic-3d): **ميلان حركي ديناميكي** / Kinetic Tilt — دخول بزاوية مائلة مع تكبير متزامن
-- `stamp-bounce-3d` (elastic-3d): **ختم 3D مرتد** / 3D Stamp Bounce — نزول عمودي مع ظل 3D يتمدد عند الارتطام
-- `accordion-expand` (elastic-3d): **تمدد الأكورديون** / Accordion Expand — انفراد أفقي زنبركي من المنتصف
-- `card-deal` (elastic-3d): **رمي البطاقة السريع** / Card Deal Snap — دخول مائل سريع يشبه رمي بطاقة على طاولة
-- `magnet-snap` (elastic-3d): **جذب مغناطيسي متسارع** / Magnet Snap — انجذاب سريع نحو المركز مع توقف مغناطيسي
-- `shockwave-ring` (elastic-3d): **موجة صدمة برتقالية** / Shockwave Ring — حلقة طاقة متسعة تنطلق لحظة ظهور الكلمة
-- `kinetic-doors-open` (elastic-3d): **انفتاح الأبواب الحركي** / Kinetic Doors Open — شريطا قفل ينفصلان ليكشفا الكلمة بتكبير مفاجئ
-- `zoom-through-ghost` (elastic-3d): **اختراق الشبح العملاق** / Zoom Through Ghost — نسخة عملاقة مفرغة تقترب وتختفي لتكشف الكلمة
-- `spin-blur-lock` (elastic-3d): **دوران سريع وقفل** / Spin Blur Lock — دوران كامل سريع مع قفل حاد في المنتصف
-- `rubber-snap-pulse` (elastic-3d): **شد المطاط المتكرر** / Rubber Snap — شد عرضي متناوب يعطي حيوية مستمرة
-- `elevate-shadow-3d` (elastic-3d): **ارتفاع بظل سينمائي** / Elevate 3D Shadow — صعود البطاقة مع تمدد الظل الناعم أسفلها
-- `flip-flap-clock` (elastic-3d): **لوحة المطار الميكانيكية** / Split-Flap Flip — انقلاب ميكانيكي متسارع يشبه لوحات المطارات
-- `isometric-extrude-pop` (elastic-3d): **انبثاق أيزومتريك مجسم** / Isometric 3D Pop — إمالة هندسية مع عمق 3D متعدد الطبقات
-- `chromatic-split` (glitch-fx): **انقسام لوني RGB** / Chromatic RGB Split — فصل القنوات اللونية السيان والبرتقالي مع اندماج
-- `digital-glitch` (glitch-fx): **تشويش رقمي حاد** / Digital Glitch — تقطيع رقمي أفقي واهتزاز شرائح بتردد عالٍ
-- `scanline-sweep` (glitch-fx): **مسح خطوط التلفاز** / Scanline Sweep — ظهور عبر خطوط مسح ضوئية متحركة
-- `pixel-dissolve` (glitch-fx): **تجمع البكسلات الرقمية** / Pixel Assemble — تلاشي مربعات رقمية متطايرة لتشكيل الكلمة
-- `matrix-rain` (glitch-fx): **مطر الشيفرة الخضراء** / Matrix Code Rain — أعمدة أرقام وحروف تتساقط خلف النص المتوهج
-- `hologram-flicker` (glitch-fx): **إسقاط الهولوجرام** / Hologram Projection — وميض ضوئي مستقبلي مع خطوط أفقية متقطعة
-- `extrude-3d-shadow` (glitch-fx): **تجسيم 3D متعدد الطبقات** / 3D Block Extrude — عمق ثلاثي الأبعاد صلب بـ 12 طبقة متدرجة
-- `perspective-zoom` (glitch-fx): **اقتراب منظوري عميق** / Perspective Zoom — زووم من عمق الفضاء بزاوية درامية
-- `glass-blur-reveal` (glitch-fx): **كشف اللوح الزجاجي** / Glassmorphism Card — بطاقة زجاجية ضبابية تنزلق مع لمعة ضوئية
-- `liquid-wave` (glitch-fx): **تموج السائل المرن** / Liquid Wave — تشوه موجي سائل ينساب حتى الاستقرار
-- `echo-trail` (glitch-fx): **ذيل الصدى المتدرج** / Echo Trail — أثر حركي بأربع طبقات متدرجة الشفافية
-- `ghost-duplicate` (glitch-fx): **انقسام الشبح المزدوج** / Ghost Duplicate — نسختان متعاكستان تتصادمان وتتحدان في المركز
-- `vhs-tracking` (glitch-fx): **تشويش شريط VHS** / VHS Retro Tracking — خطوط شريط الفيديو القديم مع ألوان متداخلة
-- `cyber-grid` (glitch-fx): **شبكة السايبر المتحركة** / Cyber Grid — شبكة منظورية برتقالية تنساب أسفل النص
-- `hud-target-lock` (glitch-fx): **قفل هدف HUD المستقبلي** / HUD Target Lock — زوايا تصويب ذكية تدور وتنغلق حول الكلمة
-- `laser-grid-scan` (glitch-fx): **مسح شبكة الليزر** / Laser Grid Scan — خط ليزر يمسح الكلمة ذهاباً وإياباً مع توهج
-- `rgb-glitch-slam` (glitch-fx): **ضربة غليتش + RGB** / RGB Glitch Slam — ارتطام مع انقسام لوني وتقطيع إطارات سريع
-- `particle-burst-orange` (glitch-fx): **انفجار شرارات برتقالية** / Orange Spark Burst — تطاير جزيئات برتقالية متوهجة لحظة ظهور الكلمة
-- `aurora-glow-shift` (glitch-fx): **توهج الشفق المتحرك** / Aurora Glow Shift — هالات ضوئية ملونة تسبح خلف النص
-- `radar-sweep-reveal` (glitch-fx): **مسح الرادار الدائري** / Radar Sweep — شعاع رادار دوّار يكشف النص مع دوائر قياس
-- `strobe-flash-cut` (glitch-fx): **وميض الفلاش الإيقاعي** / Strobe Flash Cut — ومضات فلاش حادة متناوبة أبيض وأسود
-- `kinetic-halftone-pop` (glitch-fx): **نقاط الكوميكس المنبثقة** / Halftone Comic Pop — خلفية نقاط كوميكس مع ظل صلب حاد وانبثاق
-- `warp-speed-streaks` (glitch-fx): **خطوط السرعة الفائقة** / Warp Speed Streaks — خطوط انطلاق سريعة من العمق تحيط بالكلمة
-- `cinema-letterbox-open` (glitch-fx): **انفتاح كادر السينما** / Cinema Letterbox — أشرطة سينمائية سوداء تنفتح لتكشف العنوان
+- `match-cut-classic` (match-cut): **ماتش كت كلاسيك** / Match Cut Classic — مقالات ورقية متسارعة مع تثبيت الكلمة المظللة داخل الجملة
+- `match-cut-radial-blur` (match-cut): **ماتش كت ضبابي** / Match Cut Radial Blur — تمويه حركي للسطور المحيطة مع وضوح حاد للكلمة المركزية
+- `match-cut-dark-grid` (match-cut): **ماتش كت شبكة داكنة** / Match Cut Dark Grid — شبكة داكنة احترافية مع توهج برتقالي وتكبير إيقاعي
+- `match-cut-arabic-press` (match-cut): **ماتش كت الصحافة العربية** / Match Cut Arabic Press — عناوين صحفية عربية متبدلة مع إبراز الكلمة بالماركر
+- `match-cut-orange-pulse` (match-cut): **ماتش كت أبيض وبرتقالي** / Match Cut Orange Pulse — تدرجات ورقية برتقالية ونقية متناوبة بسرعة
+- `match-cut-news-ticker` (match-cut): **ماتش كت شريط عاجل** / Match Cut News Ticker — ماتش كت مع شريط أخبار سفلي متزامن
+- `typed-bar-dark-clean` (writing-stroke): **عامود كتابة | داكن** / Typed Cursor Dark | — تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية
+- `typed-bar-dark-pulse` (writing-stroke): **عامود كتابة | داكن + نبضة** / Typed Cursor Dark | Pulse — تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية
+- `typed-bar-dark-float` (writing-stroke): **عامود كتابة | داكن + طفو** / Typed Cursor Dark | Float — تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية
+- `typed-bar-white-clean` (writing-stroke): **عامود كتابة | أبيض** / Typed Cursor White | — تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية
+- `typed-bar-white-pulse` (writing-stroke): **عامود كتابة | أبيض + نبضة** / Typed Cursor White | Pulse — تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية
+- `typed-bar-white-float` (writing-stroke): **عامود كتابة | أبيض + طفو** / Typed Cursor White | Float — تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية
+- `typed-bar-orange-clean` (writing-stroke): **عامود كتابة | برتقالي** / Typed Cursor Orange | — تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية
+- `typed-bar-orange-pulse` (writing-stroke): **عامود كتابة | برتقالي + نبضة** / Typed Cursor Orange | Pulse — تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية
+- `typed-bar-orange-float` (writing-stroke): **عامود كتابة | برتقالي + طفو** / Typed Cursor Orange | Float — تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية
+- `typed-thick-dark-clean` (writing-stroke): **ماسح ضوئي | داكن** / Thick Bar Sweep Dark — تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية
+- `typed-thick-dark-pulse` (writing-stroke): **ماسح ضوئي | داكن + نبضة** / Thick Bar Sweep Dark Pulse — تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية
+- `typed-thick-dark-float` (writing-stroke): **ماسح ضوئي | داكن + طفو** / Thick Bar Sweep Dark Float — تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية
+- `typed-thick-white-clean` (writing-stroke): **ماسح ضوئي | أبيض** / Thick Bar Sweep White — تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية
+- `typed-thick-white-pulse` (writing-stroke): **ماسح ضوئي | أبيض + نبضة** / Thick Bar Sweep White Pulse — تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية
+- `typed-thick-white-float` (writing-stroke): **ماسح ضوئي | أبيض + طفو** / Thick Bar Sweep White Float — تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية
+- `typed-term-dark-clean` (writing-stroke): **فك تشفير الطرفية |** / Terminal Decode | — تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية
+- `typed-term-dark-pulse` (writing-stroke): **فك تشفير الطرفية | + نبضة** / Terminal Decode | Pulse — تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية
+- `typed-term-dark-float` (writing-stroke): **فك تشفير الطرفية | + طفو** / Terminal Decode | Float — تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية
+- `typed-under-white-clean` (writing-stroke): **كتابة | + تسطير أبيض** / Cursor + Underline White — تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية
+- `typed-under-white-pulse` (writing-stroke): **كتابة | + تسطير أبيض + نبضة** / Cursor + Underline White Pulse — تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية
+- `typed-under-white-float` (writing-stroke): **كتابة | + تسطير أبيض + طفو** / Cursor + Underline White Float — تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية
+- `typed-under-dark-clean` (writing-stroke): **كتابة | + تسطير داكن** / Cursor + Underline Dark — تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية
+- `typed-under-dark-pulse` (writing-stroke): **كتابة | + تسطير داكن + نبضة** / Cursor + Underline Dark Pulse — تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية
+- `typed-under-dark-float` (writing-stroke): **كتابة | + تسطير داكن + طفو** / Cursor + Underline Dark Float — تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية
+- `typed-high-white-clean` (writing-stroke): **كتابة | + ماركر أبيض** / Cursor + Marker White — تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية
+- `typed-high-white-pulse` (writing-stroke): **كتابة | + ماركر أبيض + نبضة** / Cursor + Marker White Pulse — تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية
+- `typed-high-white-float` (writing-stroke): **كتابة | + ماركر أبيض + طفو** / Cursor + Marker White Float — تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية
+- `typed-high-dark-clean` (writing-stroke): **كتابة | + ماركر داكن** / Cursor + Marker Dark — تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية
+- `typed-high-dark-pulse` (writing-stroke): **كتابة | + ماركر داكن + نبضة** / Cursor + Marker Dark Pulse — تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية
+- `typed-high-dark-float` (writing-stroke): **كتابة | + ماركر داكن + طفو** / Cursor + Marker Dark Float — تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية
+- `anim-bounceIn-none` (animate-gsap): **ارتداد للداخل** / BounceIn — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-bounceIn-rubberBand` (animate-gsap): **ارتداد للداخل + شد مطاطي** / BounceIn + RubberBand — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-bounceIn-tada` (animate-gsap): **ارتداد للداخل + ضربة Tada** / BounceIn + Tada — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-bounceInDown-none` (animate-gsap): **سقوط وارتداد علوي** / BounceInDown — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-bounceInDown-rubberBand` (animate-gsap): **سقوط وارتداد علوي + شد مطاطي** / BounceInDown + RubberBand — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-bounceInDown-tada` (animate-gsap): **سقوط وارتداد علوي + ضربة Tada** / BounceInDown + Tada — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-bounceInUp-none` (animate-gsap): **صعود وارتداد سفلي** / BounceInUp — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-bounceInUp-rubberBand` (animate-gsap): **صعود وارتداد سفلي + شد مطاطي** / BounceInUp + RubberBand — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-bounceInUp-tada` (animate-gsap): **صعود وارتداد سفلي + ضربة Tada** / BounceInUp + Tada — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-bounceInLeft-none` (animate-gsap): **دخول ارتدادي يسار** / BounceInLeft — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-bounceInLeft-rubberBand` (animate-gsap): **دخول ارتدادي يسار + شد مطاطي** / BounceInLeft + RubberBand — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-bounceInLeft-tada` (animate-gsap): **دخول ارتدادي يسار + ضربة Tada** / BounceInLeft + Tada — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-bounceInRight-none` (animate-gsap): **دخول ارتدادي يمين** / BounceInRight — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-bounceInRight-rubberBand` (animate-gsap): **دخول ارتدادي يمين + شد مطاطي** / BounceInRight + RubberBand — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-bounceInRight-tada` (animate-gsap): **دخول ارتدادي يمين + ضربة Tada** / BounceInRight + Tada — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-backInDown-none` (animate-gsap): **اندفاع خلفي من الأعلى** / BackInDown — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-backInDown-rubberBand` (animate-gsap): **اندفاع خلفي من الأعلى + شد مطاطي** / BackInDown + RubberBand — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-backInDown-tada` (animate-gsap): **اندفاع خلفي من الأعلى + ضربة Tada** / BackInDown + Tada — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-backInUp-none` (animate-gsap): **اندفاع خلفي من الأسفل** / BackInUp — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-backInUp-rubberBand` (animate-gsap): **اندفاع خلفي من الأسفل + شد مطاطي** / BackInUp + RubberBand — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-backInUp-tada` (animate-gsap): **اندفاع خلفي من الأسفل + ضربة Tada** / BackInUp + Tada — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-backInLeft-none` (animate-gsap): **اندفاع خلفي يسار** / BackInLeft — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-backInLeft-rubberBand` (animate-gsap): **اندفاع خلفي يسار + شد مطاطي** / BackInLeft + RubberBand — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-backInLeft-tada` (animate-gsap): **اندفاع خلفي يسار + ضربة Tada** / BackInLeft + Tada — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-backInRight-none` (animate-gsap): **اندفاع خلفي يمين** / BackInRight — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-backInRight-rubberBand` (animate-gsap): **اندفاع خلفي يمين + شد مطاطي** / BackInRight + RubberBand — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-backInRight-tada` (animate-gsap): **اندفاع خلفي يمين + ضربة Tada** / BackInRight + Tada — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-zoomIn-none` (animate-gsap): **تقريب GSAP سريع** / ZoomIn — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-zoomIn-rubberBand` (animate-gsap): **تقريب GSAP سريع + شد مطاطي** / ZoomIn + RubberBand — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-zoomIn-tada` (animate-gsap): **تقريب GSAP سريع + ضربة Tada** / ZoomIn + Tada — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-zoomInDown-none` (animate-gsap): **تقريب وسقوط علوي** / ZoomInDown — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-zoomInDown-rubberBand` (animate-gsap): **تقريب وسقوط علوي + شد مطاطي** / ZoomInDown + RubberBand — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-zoomInDown-tada` (animate-gsap): **تقريب وسقوط علوي + ضربة Tada** / ZoomInDown + Tada — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-zoomInUp-none` (animate-gsap): **تقريب وصعود سفلي** / ZoomInUp — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-zoomInUp-rubberBand` (animate-gsap): **تقريب وصعود سفلي + شد مطاطي** / ZoomInUp + RubberBand — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-zoomInUp-tada` (animate-gsap): **تقريب وصعود سفلي + ضربة Tada** / ZoomInUp + Tada — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-zoomOutIn-none` (animate-gsap): **هبوط من حجم ضخم** / ZoomOutIn — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-zoomOutIn-rubberBand` (animate-gsap): **هبوط من حجم ضخم + شد مطاطي** / ZoomOutIn + RubberBand — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-zoomOutIn-tada` (animate-gsap): **هبوط من حجم ضخم + ضربة Tada** / ZoomOutIn + Tada — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-flipInX-none` (animate-gsap): **قلب 3D أفقي** / FlipInX — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-flipInX-rubberBand` (animate-gsap): **قلب 3D أفقي + شد مطاطي** / FlipInX + RubberBand — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-flipInX-tada` (animate-gsap): **قلب 3D أفقي + ضربة Tada** / FlipInX + Tada — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-flipInY-none` (animate-gsap): **قلب 3D عمودي** / FlipInY — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-flipInY-rubberBand` (animate-gsap): **قلب 3D عمودي + شد مطاطي** / FlipInY + RubberBand — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-flipInY-tada` (animate-gsap): **قلب 3D عمودي + ضربة Tada** / FlipInY + Tada — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-rotateIn-none` (animate-gsap): **دوران وقفل حاد** / RotateIn — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-rotateIn-rubberBand` (animate-gsap): **دوران وقفل حاد + شد مطاطي** / RotateIn + RubberBand — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-rotateIn-tada` (animate-gsap): **دوران وقفل حاد + ضربة Tada** / RotateIn + Tada — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-rotateInDownLeft-none` (animate-gsap): **دوران مائل يسار** / RotateInDownLeft — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-rotateInDownLeft-rubberBand` (animate-gsap): **دوران مائل يسار + شد مطاطي** / RotateInDownLeft + RubberBand — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-rotateInDownLeft-tada` (animate-gsap): **دوران مائل يسار + ضربة Tada** / RotateInDownLeft + Tada — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-rotateInDownRight-none` (animate-gsap): **دوران مائل يمين** / RotateInDownRight — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-rotateInDownRight-rubberBand` (animate-gsap): **دوران مائل يمين + شد مطاطي** / RotateInDownRight + RubberBand — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-rotateInDownRight-tada` (animate-gsap): **دوران مائل يمين + ضربة Tada** / RotateInDownRight + Tada — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-lightSpeedInRight-none` (animate-gsap): **سرعة الضوء يمين** / LightSpeedInRight — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-lightSpeedInRight-rubberBand` (animate-gsap): **سرعة الضوء يمين + شد مطاطي** / LightSpeedInRight + RubberBand — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-lightSpeedInRight-tada` (animate-gsap): **سرعة الضوء يمين + ضربة Tada** / LightSpeedInRight + Tada — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-lightSpeedInLeft-none` (animate-gsap): **سرعة الضوء يسار** / LightSpeedInLeft — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-lightSpeedInLeft-rubberBand` (animate-gsap): **سرعة الضوء يسار + شد مطاطي** / LightSpeedInLeft + RubberBand — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-lightSpeedInLeft-tada` (animate-gsap): **سرعة الضوء يسار + ضربة Tada** / LightSpeedInLeft + Tada — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-jackInTheBox-none` (animate-gsap): **قفزة الصندوق المرن** / JackInTheBox — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-jackInTheBox-rubberBand` (animate-gsap): **قفزة الصندوق المرن + شد مطاطي** / JackInTheBox + RubberBand — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-jackInTheBox-tada` (animate-gsap): **قفزة الصندوق المرن + ضربة Tada** / JackInTheBox + Tada — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-rollIn-none` (animate-gsap): **تدحرج ديناميكي** / RollIn — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-rollIn-rubberBand` (animate-gsap): **تدحرج ديناميكي + شد مطاطي** / RollIn + RubberBand — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-rollIn-tada` (animate-gsap): **تدحرج ديناميكي + ضربة Tada** / RollIn + Tada — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-blurFocusIn-none` (animate-gsap): **سحب تركيز العدسة** / FocusPullIn — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-blurFocusIn-rubberBand` (animate-gsap): **سحب تركيز العدسة + شد مطاطي** / FocusPullIn + RubberBand — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-blurFocusIn-tada` (animate-gsap): **سحب تركيز العدسة + ضربة Tada** / FocusPullIn + Tada — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-maskedRise-none` (animate-gsap): **كشف من قناع السطر** / MaskedLineRise — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-maskedRise-rubberBand` (animate-gsap): **كشف من قناع السطر + شد مطاطي** / MaskedLineRise + RubberBand — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `anim-maskedRise-tada` (animate-gsap): **كشف من قناع السطر + ضربة Tada** / MaskedLineRise + Tada — حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص
+- `rough-highlight-0` (rough-notation): **تظليل ماركر (أبيض)** / Rough Highlight White — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-highlight-1` (rough-notation): **تظليل ماركر (داكن)** / Rough Highlight Dark — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-highlight-2` (rough-notation): **تظليل ماركر + صعود ونبض** / Rough Highlight + BackUp Pulse — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-highlight-3` (rough-notation): **تظليل ماركر + ارتداد واهتزاز** / Rough Highlight + Bounce Wobble — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-highlight-4` (rough-notation): **تظليل ماركر + مسح RTL** / Rough Highlight + Wipe RTL — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-highlight-5` (rough-notation): **تظليل ماركر + قلب 3D داكن** / Rough Highlight + Flip3D Dark — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-underline-0` (rough-notation): **تسطير يدوي (أبيض)** / Rough Underline White — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-underline-1` (rough-notation): **تسطير يدوي (داكن)** / Rough Underline Dark — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-underline-2` (rough-notation): **تسطير يدوي + صعود ونبض** / Rough Underline + BackUp Pulse — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-underline-3` (rough-notation): **تسطير يدوي + ارتداد واهتزاز** / Rough Underline + Bounce Wobble — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-underline-4` (rough-notation): **تسطير يدوي + مسح RTL** / Rough Underline + Wipe RTL — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-underline-5` (rough-notation): **تسطير يدوي + قلب 3D داكن** / Rough Underline + Flip3D Dark — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-doubleUnderline-0` (rough-notation): **تسطير مزدوج (أبيض)** / Rough DoubleLine White — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-doubleUnderline-1` (rough-notation): **تسطير مزدوج (داكن)** / Rough DoubleLine Dark — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-doubleUnderline-2` (rough-notation): **تسطير مزدوج + صعود ونبض** / Rough DoubleLine + BackUp Pulse — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-doubleUnderline-3` (rough-notation): **تسطير مزدوج + ارتداد واهتزاز** / Rough DoubleLine + Bounce Wobble — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-doubleUnderline-4` (rough-notation): **تسطير مزدوج + مسح RTL** / Rough DoubleLine + Wipe RTL — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-doubleUnderline-5` (rough-notation): **تسطير مزدوج + قلب 3D داكن** / Rough DoubleLine + Flip3D Dark — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-circle-0` (rough-notation): **دائرة يدوية (أبيض)** / Rough Circle White — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-circle-1` (rough-notation): **دائرة يدوية (داكن)** / Rough Circle Dark — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-circle-2` (rough-notation): **دائرة يدوية + صعود ونبض** / Rough Circle + BackUp Pulse — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-circle-3` (rough-notation): **دائرة يدوية + ارتداد واهتزاز** / Rough Circle + Bounce Wobble — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-circle-4` (rough-notation): **دائرة يدوية + مسح RTL** / Rough Circle + Wipe RTL — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-circle-5` (rough-notation): **دائرة يدوية + قلب 3D داكن** / Rough Circle + Flip3D Dark — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-box-0` (rough-notation): **صندوق مرسوم (أبيض)** / Rough Box White — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-box-1` (rough-notation): **صندوق مرسوم (داكن)** / Rough Box Dark — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-box-2` (rough-notation): **صندوق مرسوم + صعود ونبض** / Rough Box + BackUp Pulse — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-box-3` (rough-notation): **صندوق مرسوم + ارتداد واهتزاز** / Rough Box + Bounce Wobble — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-box-4` (rough-notation): **صندوق مرسوم + مسح RTL** / Rough Box + Wipe RTL — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-box-5` (rough-notation): **صندوق مرسوم + قلب 3D داكن** / Rough Box + Flip3D Dark — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-bracket-0` (rough-notation): **أقواس التوثيق (أبيض)** / Rough Brackets White — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-bracket-1` (rough-notation): **أقواس التوثيق (داكن)** / Rough Brackets Dark — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-bracket-2` (rough-notation): **أقواس التوثيق + صعود ونبض** / Rough Brackets + BackUp Pulse — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-bracket-3` (rough-notation): **أقواس التوثيق + ارتداد واهتزاز** / Rough Brackets + Bounce Wobble — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-bracket-4` (rough-notation): **أقواس التوثيق + مسح RTL** / Rough Brackets + Wipe RTL — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-bracket-5` (rough-notation): **أقواس التوثيق + قلب 3D داكن** / Rough Brackets + Flip3D Dark — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-strike-0` (rough-notation): **خط شطب (أبيض)** / Rough Strike White — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-strike-1` (rough-notation): **خط شطب (داكن)** / Rough Strike Dark — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-strike-2` (rough-notation): **خط شطب + صعود ونبض** / Rough Strike + BackUp Pulse — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-strike-3` (rough-notation): **خط شطب + ارتداد واهتزاز** / Rough Strike + Bounce Wobble — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-strike-4` (rough-notation): **خط شطب + مسح RTL** / Rough Strike + Wipe RTL — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-strike-5` (rough-notation): **خط شطب + قلب 3D داكن** / Rough Strike + Flip3D Dark — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-cross-0` (rough-notation): **علامة X يدوية (أبيض)** / Rough Cross White — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-cross-1` (rough-notation): **علامة X يدوية (داكن)** / Rough Cross Dark — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-cross-2` (rough-notation): **علامة X يدوية + صعود ونبض** / Rough Cross + BackUp Pulse — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-cross-3` (rough-notation): **علامة X يدوية + ارتداد واهتزاز** / Rough Cross + Bounce Wobble — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-cross-4` (rough-notation): **علامة X يدوية + مسح RTL** / Rough Cross + Wipe RTL — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-cross-5` (rough-notation): **علامة X يدوية + قلب 3D داكن** / Rough Cross + Flip3D Dark — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-pill-0` (rough-notation): **كبسولة لونية (أبيض)** / Caption Pill White — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-pill-1` (rough-notation): **كبسولة لونية (داكن)** / Caption Pill Dark — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-pill-2` (rough-notation): **كبسولة لونية + صعود ونبض** / Caption Pill + BackUp Pulse — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-pill-3` (rough-notation): **كبسولة لونية + ارتداد واهتزاز** / Caption Pill + Bounce Wobble — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-pill-4` (rough-notation): **كبسولة لونية + مسح RTL** / Caption Pill + Wipe RTL — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `rough-pill-5` (rough-notation): **كبسولة لونية + قلب 3D داكن** / Caption Pill + Flip3D Dark — رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص
+- `viral-extrude3d-0` (viral-captions): **تجسيم 3D • ضربة هوك داكنة** / 3D Extrude • Slam Hook Dark — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-extrude3d-1` (viral-captions): **تجسيم 3D • ضربة هوك بيضاء** / 3D Extrude • Slam Hook White — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-extrude3d-2` (viral-captions): **تجسيم 3D • اندفاع خاطف** / 3D Extrude • Whip Speed — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-extrude3d-3` (viral-captions): **تجسيم 3D • انفجار تفاعلي** / 3D Extrude • Jack Tada — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-extrude3d-4` (viral-captions): **تجسيم 3D • قلب 3D وطفو** / 3D Extrude • Flip3D Float — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-extrude3d-5` (viral-captions): **تجسيم 3D • سقوط جيلي مرن** / 3D Extrude • Drop Jello — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-extrude3d-6` (viral-captions): **تجسيم 3D • تعليق وبندول** / 3D Extrude • Hang Swing — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-extrude3d-7` (viral-captions): **تجسيم 3D • عدسة متوسعة** / 3D Extrude • Iris Pulse — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-extrude3d-8` (viral-captions): **تجسيم 3D • ستارة ومطاط** / 3D Extrude • Curtain Rubber — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-rgbSplit-0` (viral-captions): **انقسام RGB • ضربة هوك داكنة** / RGB Split • Slam Hook Dark — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-rgbSplit-1` (viral-captions): **انقسام RGB • ضربة هوك بيضاء** / RGB Split • Slam Hook White — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-rgbSplit-2` (viral-captions): **انقسام RGB • اندفاع خاطف** / RGB Split • Whip Speed — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-rgbSplit-3` (viral-captions): **انقسام RGB • انفجار تفاعلي** / RGB Split • Jack Tada — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-rgbSplit-4` (viral-captions): **انقسام RGB • قلب 3D وطفو** / RGB Split • Flip3D Float — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-rgbSplit-5` (viral-captions): **انقسام RGB • سقوط جيلي مرن** / RGB Split • Drop Jello — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-rgbSplit-6` (viral-captions): **انقسام RGB • تعليق وبندول** / RGB Split • Hang Swing — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-rgbSplit-7` (viral-captions): **انقسام RGB • عدسة متوسعة** / RGB Split • Iris Pulse — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-rgbSplit-8` (viral-captions): **انقسام RGB • ستارة ومطاط** / RGB Split • Curtain Rubber — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-goldShine-0` (viral-captions): **لمعان ذهبي • ضربة هوك داكنة** / Gold Shine • Slam Hook Dark — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-goldShine-1` (viral-captions): **لمعان ذهبي • ضربة هوك بيضاء** / Gold Shine • Slam Hook White — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-goldShine-2` (viral-captions): **لمعان ذهبي • اندفاع خاطف** / Gold Shine • Whip Speed — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-goldShine-3` (viral-captions): **لمعان ذهبي • انفجار تفاعلي** / Gold Shine • Jack Tada — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-goldShine-4` (viral-captions): **لمعان ذهبي • قلب 3D وطفو** / Gold Shine • Flip3D Float — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-goldShine-5` (viral-captions): **لمعان ذهبي • سقوط جيلي مرن** / Gold Shine • Drop Jello — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-goldShine-6` (viral-captions): **لمعان ذهبي • تعليق وبندول** / Gold Shine • Hang Swing — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-goldShine-7` (viral-captions): **لمعان ذهبي • عدسة متوسعة** / Gold Shine • Iris Pulse — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-goldShine-8` (viral-captions): **لمعان ذهبي • ستارة ومطاط** / Gold Shine • Curtain Rubber — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-sticker-0` (viral-captions): **ملصق 3D • ضربة هوك داكنة** / 3D Sticker • Slam Hook Dark — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-sticker-1` (viral-captions): **ملصق 3D • ضربة هوك بيضاء** / 3D Sticker • Slam Hook White — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-sticker-2` (viral-captions): **ملصق 3D • اندفاع خاطف** / 3D Sticker • Whip Speed — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-sticker-3` (viral-captions): **ملصق 3D • انفجار تفاعلي** / 3D Sticker • Jack Tada — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-sticker-4` (viral-captions): **ملصق 3D • قلب 3D وطفو** / 3D Sticker • Flip3D Float — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-sticker-5` (viral-captions): **ملصق 3D • سقوط جيلي مرن** / 3D Sticker • Drop Jello — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-sticker-6` (viral-captions): **ملصق 3D • تعليق وبندول** / 3D Sticker • Hang Swing — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-sticker-7` (viral-captions): **ملصق 3D • عدسة متوسعة** / 3D Sticker • Iris Pulse — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-sticker-8` (viral-captions): **ملصق 3D • ستارة ومطاط** / 3D Sticker • Curtain Rubber — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-pill-0` (viral-captions): **كبسولة ريلز • ضربة هوك داكنة** / Reels Pill • Slam Hook Dark — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-pill-1` (viral-captions): **كبسولة ريلز • ضربة هوك بيضاء** / Reels Pill • Slam Hook White — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-pill-2` (viral-captions): **كبسولة ريلز • اندفاع خاطف** / Reels Pill • Whip Speed — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-pill-3` (viral-captions): **كبسولة ريلز • انفجار تفاعلي** / Reels Pill • Jack Tada — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-pill-4` (viral-captions): **كبسولة ريلز • قلب 3D وطفو** / Reels Pill • Flip3D Float — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-pill-5` (viral-captions): **كبسولة ريلز • سقوط جيلي مرن** / Reels Pill • Drop Jello — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-pill-6` (viral-captions): **كبسولة ريلز • تعليق وبندول** / Reels Pill • Hang Swing — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-pill-7` (viral-captions): **كبسولة ريلز • عدسة متوسعة** / Reels Pill • Iris Pulse — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-pill-8` (viral-captions): **كبسولة ريلز • ستارة ومطاط** / Reels Pill • Curtain Rubber — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-none-0` (viral-captions): **تايبوجرافي صافي • ضربة هوك داكنة** / Pure Kinetic • Slam Hook Dark — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-none-1` (viral-captions): **تايبوجرافي صافي • ضربة هوك بيضاء** / Pure Kinetic • Slam Hook White — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-none-2` (viral-captions): **تايبوجرافي صافي • اندفاع خاطف** / Pure Kinetic • Whip Speed — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-none-3` (viral-captions): **تايبوجرافي صافي • انفجار تفاعلي** / Pure Kinetic • Jack Tada — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-none-4` (viral-captions): **تايبوجرافي صافي • قلب 3D وطفو** / Pure Kinetic • Flip3D Float — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-none-5` (viral-captions): **تايبوجرافي صافي • سقوط جيلي مرن** / Pure Kinetic • Drop Jello — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-none-6` (viral-captions): **تايبوجرافي صافي • تعليق وبندول** / Pure Kinetic • Hang Swing — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-none-7` (viral-captions): **تايبوجرافي صافي • عدسة متوسعة** / Pure Kinetic • Iris Pulse — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
+- `viral-none-8` (viral-captions): **تايبوجرافي صافي • ستارة ومطاط** / Pure Kinetic • Curtain Rubber — تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة
 
 ## Fonts
 ## Rakkas (رقاص) — `rakkas`

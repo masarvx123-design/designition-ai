@@ -88,8 +88,8 @@ export function FontDetailModal({ font, previewText, onClose, onConvertToMotion,
   const sample =
     customModalText.trim() ||
     (font.isArabic
-      ? font.sampleTextAr || 'خَطّ AI — مكتبة الخطوط العربية والعالمية'
-      : font.sampleTextEn || 'Khatt AI — Modern Typography System');
+      ? font.sampleTextAr || 'ديزاينيشن AI — مكتبة الخطوط العربية والعالمية'
+      : font.sampleTextEn || 'Designition AI — Modern Typography System');
 
   const handleCopySample = async () => {
     const ok = await copyAsRichStyledText(sample, font.family, font.isArabic);
