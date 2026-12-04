@@ -1,0 +1,812 @@
+[
+  {
+    "id": "match-cut-classic",
+    "nameAr": "ماتش كت كلاسيك",
+    "nameEn": "Match Cut Classic",
+    "category": "match-cut",
+    "descriptionAr": "ورق مجعد ومقالات متسارعة مع الكلمة المظللة داخل الجملة",
+    "badge": "الأكثر طلباً"
+  },
+  {
+    "id": "match-cut-radial-blur",
+    "nameAr": "ماتش كت ضبابي",
+    "nameEn": "Match Cut Radial Blur",
+    "category": "match-cut",
+    "descriptionAr": "ضبابية حركية على السطور المحيطة مع وضوح حاد للكلمة داخل النص",
+    "badge": "مرجع #1"
+  },
+  {
+    "id": "match-cut-dark-grid",
+    "nameAr": "ماتش كت شبكة داكنة",
+    "nameEn": "Match Cut Dark Grid",
+    "category": "match-cut",
+    "descriptionAr": "شبكة داكنة احترافية مع تظليل متوهج وتبدل سريع للقطات",
+    "badge": "مرجع #2"
+  },
+  {
+    "id": "match-cut-arabic-press",
+    "nameAr": "ماتش كت الصحافة العربية",
+    "nameEn": "Match Cut Arabic Press",
+    "category": "match-cut",
+    "descriptionAr": "مقالات عربية متسارعة مع تثبيت الكلمة المظللة في قلب السطر"
+  },
+  {
+    "id": "match-cut-orange-pulse",
+    "nameAr": "ماتش كت خط البرتقالي",
+    "nameEn": "Match Cut Orange Pulse",
+    "category": "match-cut",
+    "descriptionAr": "خلفية بيضاء نقية مع ومضات برتقالية سريعة وتظليل حاد"
+  },
+  {
+    "id": "match-cut-magazine",
+    "nameAr": "ماتش كت مجلات",
+    "nameEn": "Match Cut Magazine",
+    "category": "match-cut",
+    "descriptionAr": "تبديل سريع بين تخطيطات المجلات والعناوين الصحفية"
+  },
+  {
+    "id": "match-cut-typewriter-flash",
+    "nameAr": "ماتش كت آلة كاتبة",
+    "nameEn": "Match Cut Typewriter Flash",
+    "category": "match-cut",
+    "descriptionAr": "إطارات سريعة بنمط الآلة الكاتبة وتثبيت الكلمة"
+  },
+  {
+    "id": "match-cut-split-zoom",
+    "nameAr": "ماتش كت زووم منقسم",
+    "nameEn": "Match Cut Split Zoom",
+    "category": "match-cut",
+    "descriptionAr": "تقسيم بصري متزامن مع تقريب تدريجي على الكلمة"
+  },
+  {
+    "id": "match-cut-high-contrast",
+    "nameAr": "ماتش كت تباين عالٍ",
+    "nameEn": "Match Cut High Contrast",
+    "category": "match-cut",
+    "descriptionAr": "أبيض وأسود حاد مع علامة تحديد فاقعة"
+  },
+  {
+    "id": "match-cut-news-ticker",
+    "nameAr": "ماتش كت شريط أخبار",
+    "nameEn": "Match Cut News Ticker",
+    "category": "match-cut",
+    "descriptionAr": "شريط أخبار متحرك خلف الكلمة مع تقطيع إيقاعي"
+  },
+  {
+    "id": "match-cut-paper-tear",
+    "nameAr": "ماتش كت قصاصات ورق",
+    "nameEn": "Match Cut Paper Tear",
+    "category": "match-cut",
+    "descriptionAr": "حواف ورق ممزقة متبدلة خلف النص المظلل"
+  },
+  {
+    "id": "match-cut-cinematic-strobe",
+    "nameAr": "ماتش كت وميض سينمائي",
+    "nameEn": "Match Cut Cinematic Strobe",
+    "category": "match-cut",
+    "descriptionAr": "تناوب سريع بين الإضاءة والظلام مع قفل بصري للكلمة"
+  },
+  {
+    "id": "cursor-typewriter-dark",
+    "nameAr": "كتابة بمؤشر | داكن",
+    "nameEn": "Cursor Type Dark |",
+    "category": "writing-stroke",
+    "descriptionAr": "عامود النص النابض | يكتب الكلمة بسلاسة على خلفية داكنة",
+    "badge": "جديد"
+  },
+  {
+    "id": "cursor-typewriter-white",
+    "nameAr": "كتابة بمؤشر | أبيض",
+    "nameEn": "Cursor Type White |",
+    "category": "writing-stroke",
+    "descriptionAr": "عامود النص البرتقالي | يكتب الكلمة بنقاء استوديو أبيض",
+    "badge": "جديد"
+  },
+  {
+    "id": "cursor-terminal-decode",
+    "nameAr": "فك تشفير الطرفية |",
+    "nameEn": "Terminal Decode |",
+    "category": "writing-stroke",
+    "descriptionAr": "كتابة تقنية بمؤشر | مع فك تشفير الرموز قبل ثبات الكلمة"
+  },
+  {
+    "id": "cursor-bar-wipe",
+    "nameAr": "مسح عامود النص السميك",
+    "nameEn": "Cursor Bar Sweep",
+    "category": "writing-stroke",
+    "descriptionAr": "عمود ضوئي يمسح الشاشة ويكشف الكلمة خلفه"
+  },
+  {
+    "id": "cursor-highlight-type",
+    "nameAr": "كتابة + تظليل فوري |",
+    "nameEn": "Cursor + Highlight",
+    "category": "writing-stroke",
+    "descriptionAr": "عامود الكتابة | يكتب الكلمة ثم يسحب خلفها تظليلاً لونياً"
+  },
+  {
+    "id": "cursor-underline-type",
+    "nameAr": "كتابة + تسطير متزامن |",
+    "nameEn": "Cursor + Underline",
+    "category": "writing-stroke",
+    "descriptionAr": "كتابة الكلمة بمؤشر | مع رسم خط برتقالي أسفلها"
+  },
+  {
+    "id": "ink-pen-draw",
+    "nameAr": "رسم قلم الحبر السائل",
+    "nameEn": "Ink Pen Draw",
+    "category": "writing-stroke",
+    "descriptionAr": "كشف انسيابي مع رأس قلم مضيء يتتبع حافة الكتابة"
+  },
+  {
+    "id": "brush-sweep",
+    "nameAr": "ضربة فرشاة عريضة",
+    "nameEn": "Brush Sweep",
+    "category": "writing-stroke",
+    "descriptionAr": "مسحة فرشاة سريعة تكشف الكلمة بزخم بصري"
+  },
+  {
+    "id": "marker-highlight-swipe",
+    "nameAr": "سحب ماركر التظليل",
+    "nameEn": "Marker Highlight Swipe",
+    "category": "writing-stroke",
+    "descriptionAr": "رسم مستطيل الماركر الفسفوري خلف الكلمة بحركة يدوية"
+  },
+  {
+    "id": "double-underline-draw",
+    "nameAr": "تسطير مزدوج حركي",
+    "nameEn": "Double Underline Draw",
+    "category": "writing-stroke",
+    "descriptionAr": "رسم خطين متوازيين أسفل الكلمة بانبثاق"
+  },
+  {
+    "id": "circle-sketch-loop",
+    "nameAr": "دائرة رسم يدوي",
+    "nameEn": "Circle Sketch Loop",
+    "category": "writing-stroke",
+    "descriptionAr": "رسم دائرة حرة باليد تحيط بالكلمة وتبرزها"
+  },
+  {
+    "id": "box-frame-draw",
+    "nameAr": "إطار هندسي متكامل",
+    "nameEn": "Box Frame Draw",
+    "category": "writing-stroke",
+    "descriptionAr": "رسم صندوق إطار رباعي يلتف حول النص"
+  },
+  {
+    "id": "calligraphy-qalam",
+    "nameAr": "قصب الخط العربي",
+    "nameEn": "Calligraphy Qalam",
+    "category": "writing-stroke",
+    "descriptionAr": "ظهور بزاوية قصبة الخط العربي مع نقطة الحبر"
+  },
+  {
+    "id": "laser-etch",
+    "nameAr": "نقش بشعاع الليزر",
+    "nameEn": "Laser Etch",
+    "category": "writing-stroke",
+    "descriptionAr": "شعاع ليزر برتقالي ينقش الكلمة على خلفية داكنة"
+  },
+  {
+    "id": "ink-drop-bloom",
+    "nameAr": "انفجار قطرة الحبر",
+    "nameEn": "Ink Drop Bloom",
+    "category": "writing-stroke",
+    "descriptionAr": "توسع دائري سريع كسقوط قطرة حبر مركزة"
+  },
+  {
+    "id": "ribbon-unfold",
+    "nameAr": "فتح الشريط السينمائي",
+    "nameEn": "Ribbon Unfold",
+    "category": "writing-stroke",
+    "descriptionAr": "انفتاح شريط أفقي من المنتصف يكشف الكلمة"
+  },
+  {
+    "id": "stamp-press",
+    "nameAr": "ضغطة الختم القوية",
+    "nameEn": "Stamp Press",
+    "category": "writing-stroke",
+    "descriptionAr": "ختم قوي من الأعلى مع ارتداد واهتزاز لحظي"
+  },
+  {
+    "id": "bracket-reveal",
+    "nameAr": "أقواس التوثيق المتحركة",
+    "nameEn": "Bracket Reveal",
+    "category": "writing-stroke",
+    "descriptionAr": "تمدد قوسين احترافيين من المنتصف لاحتواء الكلمة"
+  },
+  {
+    "id": "strike-and-replace",
+    "nameAr": "خط الشطب المتوهج",
+    "nameEn": "Strike Glow Reveal",
+    "category": "writing-stroke",
+    "descriptionAr": "مرور خط حاد عبر الكلمة مع وميض انبثاق"
+  },
+  {
+    "id": "sketch-arrow-callout",
+    "nameAr": "سهم التوجيه اليدوي",
+    "nameEn": "Sketch Arrow Callout",
+    "category": "writing-stroke",
+    "descriptionAr": "رسم سهم متحرك يشير للكلمة مع نبضة تكبير"
+  },
+  {
+    "id": "gold-foil-shine",
+    "nameAr": "لمعان الذهب المعدني",
+    "nameEn": "Gold Foil Shine",
+    "category": "writing-stroke",
+    "descriptionAr": "شعاع إضاءة مائل يمر فوق الحروف بلمعان فاخر"
+  },
+  {
+    "id": "neon-sign-ignite",
+    "nameAr": "إشعال لوحة النيون",
+    "nameEn": "Neon Sign Ignite",
+    "category": "writing-stroke",
+    "descriptionAr": "اشتعال متدرج لإطار النيون والنص مع هالة ضوئية"
+  },
+  {
+    "id": "masked-baseline-rise",
+    "nameAr": "ظهور من خط الأساس",
+    "nameEn": "Masked Baseline Rise",
+    "category": "writing-stroke",
+    "descriptionAr": "صعود حاد للكلمة من خلف قناع مخفي على السطر"
+  },
+  {
+    "id": "split-curtain-mask",
+    "nameAr": "انقسام الستارة الحاد",
+    "nameEn": "Split Curtain Mask",
+    "category": "writing-stroke",
+    "descriptionAr": "انفتاح مصراعي الستارة من خط المنتصف"
+  },
+  {
+    "id": "diagonal-blade-wipe",
+    "nameAr": "قطع الشفرة القطري",
+    "nameEn": "Diagonal Blade Wipe",
+    "category": "writing-stroke",
+    "descriptionAr": "كشف قطري سريع بزاوية 45 درجة مع خط ضوئي"
+  },
+  {
+    "id": "iris-camera-open",
+    "nameAr": "فتحة عدسة الكاميرا",
+    "nameEn": "Iris Camera Open",
+    "category": "writing-stroke",
+    "descriptionAr": "توسع دائري متسارع يكشف الكلمة في المركز"
+  },
+  {
+    "id": "word-rise-rtl",
+    "nameAr": "صعود الكلمات RTL",
+    "nameEn": "Word Rise RTL",
+    "category": "kinetic-arabic",
+    "descriptionAr": "صعود متدرج كلمة بكلمة باحترام كامل لاتجاه العربية"
+  },
+  {
+    "id": "word-slide-rtl",
+    "nameAr": "انزلاق عربي متتابع",
+    "nameEn": "Word Slide RTL",
+    "category": "kinetic-arabic",
+    "descriptionAr": "دخول سريع من اليمين لليسار لكل كلمة بالتتابع"
+  },
+  {
+    "id": "word-highlight-sweep",
+    "nameAr": "تظليل الكلمات المتنقل",
+    "nameEn": "Word Highlight Sweep",
+    "category": "kinetic-arabic",
+    "descriptionAr": "تلوين وإبراز كل كلمة بدورها داخل الجملة"
+  },
+  {
+    "id": "subtitle-highlight",
+    "nameAr": "كابشن الشورتات الفيروسي",
+    "nameEn": "Viral Subtitle Pop",
+    "category": "kinetic-arabic",
+    "descriptionAr": "تضخيم الكلمة النشطة داخل كبسولة لونية مثل الريلز"
+  },
+  {
+    "id": "reel-hook-slam",
+    "nameAr": "هوك الريلز الصادم",
+    "nameEn": "Reel Hook Slam",
+    "category": "kinetic-arabic",
+    "descriptionAr": "ضربة دخول عملاقة لأول ثانية مع ارتداد واهتزاز"
+  },
+  {
+    "id": "majlis-editorial",
+    "nameAr": "مانشيت تحريري فخم",
+    "nameEn": "Majlis Editorial",
+    "category": "kinetic-arabic",
+    "descriptionAr": "ظهور رسمي مع خط ذهبي/برتقالي يمتد أسفل العنوان"
+  },
+  {
+    "id": "diwani-flow",
+    "nameAr": "موجة ديوانية مرنة",
+    "nameEn": "Diwani Wave Flow",
+    "category": "kinetic-arabic",
+    "descriptionAr": "تموج رأسي وإمالة سلسة تحافظ على اتصال الحروف"
+  },
+  {
+    "id": "kufi-geometric-lock",
+    "nameAr": "قفل كوفي هندسي",
+    "nameEn": "Kufi Geometric Lock",
+    "category": "kinetic-arabic",
+    "descriptionAr": "انقباض هندسي حاد يستقر على شبكة خطوط"
+  },
+  {
+    "id": "poster-headline-drop",
+    "nameAr": "سقوط عنوان البوستر",
+    "nameEn": "Poster Headline Drop",
+    "category": "kinetic-arabic",
+    "descriptionAr": "هبوط ثقيل من حجم مضاعف مع موجة صدمة"
+  },
+  {
+    "id": "social-story-pop",
+    "nameAr": "انبثاق الستوري المرن",
+    "nameEn": "Social Story Pop",
+    "category": "kinetic-arabic",
+    "descriptionAr": "دخول زنبركي سريع مع نبضة إيقاعية مستمرة"
+  },
+  {
+    "id": "dual-language-flip",
+    "nameAr": "قلب 3D عربي/إنجليزي",
+    "nameEn": "Dual Language Flip",
+    "category": "kinetic-arabic",
+    "descriptionAr": "دوران ثلاثي الأبعاد حول المحور العمودي"
+  },
+  {
+    "id": "callout-badge",
+    "nameAr": "كبسولة التنبيه الذكية",
+    "nameEn": "Callout Badge Pill",
+    "category": "kinetic-arabic",
+    "descriptionAr": "انبثاق كبسولة برتقالية/صفراء تحتضن الكلمة"
+  },
+  {
+    "id": "spotlight-word",
+    "nameAr": "كشاف المسرح المتحرك",
+    "nameEn": "Spotlight Scan",
+    "category": "kinetic-arabic",
+    "descriptionAr": "بقعة ضوء دائرية تتحرك وتكشف الكلمة على خلفية داكنة"
+  },
+  {
+    "id": "echo-stack",
+    "nameAr": "تراكم الصدى الثلاثي",
+    "nameEn": "Echo Stack",
+    "category": "kinetic-arabic",
+    "descriptionAr": "3 نسخ صدى ملونة تتجمع بسرعة في المركز"
+  },
+  {
+    "id": "crown-title",
+    "nameAr": "تاج العنوان المتناظر",
+    "nameEn": "Crown Title",
+    "category": "kinetic-arabic",
+    "descriptionAr": "شريط علوي يمتد فوق الكلمة مع ظهور متدرج"
+  },
+  {
+    "id": "kinetic-marquee-bg",
+    "nameAr": "شريط خلفية متحرك",
+    "nameEn": "Kinetic Marquee BG",
+    "category": "kinetic-arabic",
+    "descriptionAr": "سطور متكررة تتحرك بالخلفية مع تثبيت الكلمة بالمركز"
+  },
+  {
+    "id": "sticker-peel-pop",
+    "nameAr": "ملصق ثلاثي الأبعاد",
+    "nameEn": "Sticker Peel Pop",
+    "category": "kinetic-arabic",
+    "descriptionAr": "تأثير ملصق بحدود بيضاء وظل عميق يقفز للشاشة"
+  },
+  {
+    "id": "news-breaking-bar",
+    "nameAr": "شريط عاجل إخباري",
+    "nameEn": "Breaking News Bar",
+    "category": "kinetic-arabic",
+    "descriptionAr": "دخول شريط عاجل برتقالي متسارع يحمل الكلمة"
+  },
+  {
+    "id": "quote-card-slide",
+    "nameAr": "بطاقة اقتباس عائمة",
+    "nameEn": "Quote Card Slide",
+    "category": "kinetic-arabic",
+    "descriptionAr": "انزلاق بطاقة بيضاء بظل ناعم وعلامة تنصيص"
+  },
+  {
+    "id": "pulse-ring-arabic",
+    "nameAr": "حلقات النبض المتوسعة",
+    "nameEn": "Pulse Rings",
+    "category": "kinetic-arabic",
+    "descriptionAr": "دوائر طاقة برتقالية تنطلق من خلف الكلمة باستمرار"
+  },
+  {
+    "id": "slam-split-arabic",
+    "nameAr": "انفلاق متناظر",
+    "nameEn": "Symmetrical Split",
+    "category": "kinetic-arabic",
+    "descriptionAr": "انبثاق من خط المركز مع خطين متباعدين للأعلى والأسفل"
+  },
+  {
+    "id": "tilt-stamp-arabic",
+    "nameAr": "ختم مائل سريع",
+    "nameEn": "Tilted Stamp Slam",
+    "category": "kinetic-arabic",
+    "descriptionAr": "دخول مائل بزاوية حادة يستقر بضربة قوية"
+  },
+  {
+    "id": "highlight-marker-double",
+    "nameAr": "تظليل مزدوج الألوان",
+    "nameEn": "Dual Marker Swipe",
+    "category": "kinetic-arabic",
+    "descriptionAr": "طبقتا تظليل متعاكستان تنسحبان خلف النص"
+  },
+  {
+    "id": "kinetic-zoom-bounce",
+    "nameAr": "تقريب وارتداد حاد",
+    "nameEn": "Zoom Bounce Snap",
+    "category": "kinetic-arabic",
+    "descriptionAr": "اقتراب فائق السرعة مع ارتداد مطاطي محكوم"
+  },
+  {
+    "id": "countdown-beat-pop",
+    "nameAr": "نبضة الإيقاع السريع",
+    "nameEn": "Beat Sync Pop",
+    "category": "kinetic-arabic",
+    "descriptionAr": "تزامن نبضات التكبير مع إيقاع 120 BPM"
+  },
+  {
+    "id": "spring-pop",
+    "nameAr": "انبثاق زنبركي فيزيائي",
+    "nameEn": "Spring Physics Pop",
+    "category": "elastic-3d",
+    "descriptionAr": "تمدد فيزيائي ناعم بالزنبرك مع استقرار دقيق"
+  },
+  {
+    "id": "snap-zoom-in",
+    "nameAr": "تقريب خاطف (Snap Zoom)",
+    "nameEn": "Snap Zoom In",
+    "category": "elastic-3d",
+    "descriptionAr": "زووم سريع إلى الأمام بتسارع أسي وتخامد سلس"
+  },
+  {
+    "id": "snap-zoom-out",
+    "nameAr": "تبعيد خاطف من العمق",
+    "nameEn": "Snap Zoom Out",
+    "category": "elastic-3d",
+    "descriptionAr": "انطلاق من حجم ضخم ليستقر في قلب الشاشة"
+  },
+  {
+    "id": "whip-pan-rtl",
+    "nameAr": "سحب كاميرا خاطف لليسار",
+    "nameEn": "Whip Pan Left",
+    "category": "elastic-3d",
+    "descriptionAr": "حركة كاميرا سريعة جداً مع تمويه حركي (Motion Blur)"
+  },
+  {
+    "id": "whip-pan-ltr",
+    "nameAr": "سحب كاميرا خاطف لليمين",
+    "nameEn": "Whip Pan Right",
+    "category": "elastic-3d",
+    "descriptionAr": "اندفاع جانبي خاطف من اليسار مع تمويه حركي"
+  },
+  {
+    "id": "elastic-bounce",
+    "nameAr": "ارتداد مطاطي حي",
+    "nameEn": "Elastic Bounce",
+    "category": "elastic-3d",
+    "descriptionAr": "هبوط مع ارتدادات مطاطية متناقصة"
+  },
+  {
+    "id": "gravity-drop",
+    "nameAr": "سقوط الجاذبية الثقيل",
+    "nameEn": "Gravity Drop",
+    "category": "elastic-3d",
+    "descriptionAr": "سقوط من أعلى الكادر بتسارع الجاذبية وارتطام"
+  },
+  {
+    "id": "rise-and-settle",
+    "nameAr": "صعود واستقرار سينمائي",
+    "nameEn": "Rise & Settle",
+    "category": "elastic-3d",
+    "descriptionAr": "ارتفاع سلس من الأسفل مع تخفيف أسي"
+  },
+  {
+    "id": "squash-and-stretch",
+    "nameAr": "ضغط وتمدد مطاطي",
+    "nameEn": "Squash & Stretch",
+    "category": "elastic-3d",
+    "descriptionAr": "تشوه مرن في الارتفاع والعرض عند الظهور"
+  },
+  {
+    "id": "flip-3d-x",
+    "nameAr": "قلب 3D أفقي",
+    "nameEn": "Flip 3D X-Axis",
+    "category": "elastic-3d",
+    "descriptionAr": "دوران ثلاثي الأبعاد حول المحور الأفقي"
+  },
+  {
+    "id": "flip-3d-y",
+    "nameAr": "قلب 3D عمودي",
+    "nameEn": "Flip 3D Y-Axis",
+    "category": "elastic-3d",
+    "descriptionAr": "دوران ثلاثي الأبعاد حول المحور العمودي"
+  },
+  {
+    "id": "swing-pendulum",
+    "nameAr": "تأرجح البندول المعلق",
+    "nameEn": "Swing Pendulum",
+    "category": "elastic-3d",
+    "descriptionAr": "تأرجح فيزيائي متناقص حتى الثبات التام"
+  },
+  {
+    "id": "heartbeat-pulse",
+    "nameAr": "نبضة القلب القوية",
+    "nameEn": "Heartbeat Pulse",
+    "category": "elastic-3d",
+    "descriptionAr": "نبضتان متتاليتان تحاكيان خفقان القلب"
+  },
+  {
+    "id": "impact-slam",
+    "nameAr": "ارتطام مع اهتزاز كاميرا",
+    "nameEn": "Impact Camera Shake",
+    "category": "elastic-3d",
+    "descriptionAr": "ضربة ثقيلة مع اهتزاز لحظي قوي في الكادر"
+  },
+  {
+    "id": "focus-pull",
+    "nameAr": "سحب التركيز البؤري",
+    "nameEn": "Cinema Focus Pull",
+    "category": "elastic-3d",
+    "descriptionAr": "انتقال من ضبابية عدسة قوية إلى حدة تامة"
+  },
+  {
+    "id": "kinetic-tilt",
+    "nameAr": "ميلان حركي ديناميكي",
+    "nameEn": "Kinetic Tilt",
+    "category": "elastic-3d",
+    "descriptionAr": "دخول بزاوية مائلة مع تكبير متزامن"
+  },
+  {
+    "id": "stamp-bounce-3d",
+    "nameAr": "ختم 3D مرتد",
+    "nameEn": "3D Stamp Bounce",
+    "category": "elastic-3d",
+    "descriptionAr": "نزول عمودي مع ظل 3D يتمدد عند الارتطام"
+  },
+  {
+    "id": "accordion-expand",
+    "nameAr": "تمدد الأكورديون",
+    "nameEn": "Accordion Expand",
+    "category": "elastic-3d",
+    "descriptionAr": "انفراد أفقي زنبركي من المنتصف"
+  },
+  {
+    "id": "card-deal",
+    "nameAr": "رمي البطاقة السريع",
+    "nameEn": "Card Deal Snap",
+    "category": "elastic-3d",
+    "descriptionAr": "دخول مائل سريع يشبه رمي بطاقة على طاولة"
+  },
+  {
+    "id": "magnet-snap",
+    "nameAr": "جذب مغناطيسي متسارع",
+    "nameEn": "Magnet Snap",
+    "category": "elastic-3d",
+    "descriptionAr": "انجذاب سريع نحو المركز مع توقف مغناطيسي"
+  },
+  {
+    "id": "shockwave-ring",
+    "nameAr": "موجة صدمة برتقالية",
+    "nameEn": "Shockwave Ring",
+    "category": "elastic-3d",
+    "descriptionAr": "حلقة طاقة متسعة تنطلق لحظة ظهور الكلمة"
+  },
+  {
+    "id": "kinetic-doors-open",
+    "nameAr": "انفتاح الأبواب الحركي",
+    "nameEn": "Kinetic Doors Open",
+    "category": "elastic-3d",
+    "descriptionAr": "شريطا قفل ينفصلان ليكشفا الكلمة بتكبير مفاجئ"
+  },
+  {
+    "id": "zoom-through-ghost",
+    "nameAr": "اختراق الشبح العملاق",
+    "nameEn": "Zoom Through Ghost",
+    "category": "elastic-3d",
+    "descriptionAr": "نسخة عملاقة مفرغة تقترب وتختفي لتكشف الكلمة"
+  },
+  {
+    "id": "spin-blur-lock",
+    "nameAr": "دوران سريع وقفل",
+    "nameEn": "Spin Blur Lock",
+    "category": "elastic-3d",
+    "descriptionAr": "دوران كامل سريع مع قفل حاد في المنتصف"
+  },
+  {
+    "id": "rubber-snap-pulse",
+    "nameAr": "شد المطاط المتكرر",
+    "nameEn": "Rubber Snap",
+    "category": "elastic-3d",
+    "descriptionAr": "شد عرضي متناوب يعطي حيوية مستمرة"
+  },
+  {
+    "id": "elevate-shadow-3d",
+    "nameAr": "ارتفاع بظل سينمائي",
+    "nameEn": "Elevate 3D Shadow",
+    "category": "elastic-3d",
+    "descriptionAr": "صعود البطاقة مع تمدد الظل الناعم أسفلها"
+  },
+  {
+    "id": "flip-flap-clock",
+    "nameAr": "لوحة المطار الميكانيكية",
+    "nameEn": "Split-Flap Flip",
+    "category": "elastic-3d",
+    "descriptionAr": "انقلاب ميكانيكي متسارع يشبه لوحات المطارات"
+  },
+  {
+    "id": "isometric-extrude-pop",
+    "nameAr": "انبثاق أيزومتريك مجسم",
+    "nameEn": "Isometric 3D Pop",
+    "category": "elastic-3d",
+    "descriptionAr": "إمالة هندسية مع عمق 3D متعدد الطبقات"
+  },
+  {
+    "id": "chromatic-split",
+    "nameAr": "انقسام لوني RGB",
+    "nameEn": "Chromatic RGB Split",
+    "category": "glitch-fx",
+    "descriptionAr": "فصل القنوات اللونية السيان والبرتقالي مع اندماج"
+  },
+  {
+    "id": "digital-glitch",
+    "nameAr": "تشويش رقمي حاد",
+    "nameEn": "Digital Glitch",
+    "category": "glitch-fx",
+    "descriptionAr": "تقطيع رقمي أفقي واهتزاز شرائح بتردد عالٍ"
+  },
+  {
+    "id": "scanline-sweep",
+    "nameAr": "مسح خطوط التلفاز",
+    "nameEn": "Scanline Sweep",
+    "category": "glitch-fx",
+    "descriptionAr": "ظهور عبر خطوط مسح ضوئية متحركة"
+  },
+  {
+    "id": "pixel-dissolve",
+    "nameAr": "تجمع البكسلات الرقمية",
+    "nameEn": "Pixel Assemble",
+    "category": "glitch-fx",
+    "descriptionAr": "تلاشي مربعات رقمية متطايرة لتشكيل الكلمة"
+  },
+  {
+    "id": "matrix-rain",
+    "nameAr": "مطر الشيفرة الخضراء",
+    "nameEn": "Matrix Code Rain",
+    "category": "glitch-fx",
+    "descriptionAr": "أعمدة أرقام وحروف تتساقط خلف النص المتوهج"
+  },
+  {
+    "id": "hologram-flicker",
+    "nameAr": "إسقاط الهولوجرام",
+    "nameEn": "Hologram Projection",
+    "category": "glitch-fx",
+    "descriptionAr": "وميض ضوئي مستقبلي مع خطوط أفقية متقطعة"
+  },
+  {
+    "id": "extrude-3d-shadow",
+    "nameAr": "تجسيم 3D متعدد الطبقات",
+    "nameEn": "3D Block Extrude",
+    "category": "glitch-fx",
+    "descriptionAr": "عمق ثلاثي الأبعاد صلب بـ 12 طبقة متدرجة"
+  },
+  {
+    "id": "perspective-zoom",
+    "nameAr": "اقتراب منظوري عميق",
+    "nameEn": "Perspective Zoom",
+    "category": "glitch-fx",
+    "descriptionAr": "زووم من عمق الفضاء بزاوية درامية"
+  },
+  {
+    "id": "glass-blur-reveal",
+    "nameAr": "كشف اللوح الزجاجي",
+    "nameEn": "Glassmorphism Card",
+    "category": "glitch-fx",
+    "descriptionAr": "بطاقة زجاجية ضبابية تنزلق مع لمعة ضوئية"
+  },
+  {
+    "id": "liquid-wave",
+    "nameAr": "تموج السائل المرن",
+    "nameEn": "Liquid Wave",
+    "category": "glitch-fx",
+    "descriptionAr": "تشوه موجي سائل ينساب حتى الاستقرار"
+  },
+  {
+    "id": "echo-trail",
+    "nameAr": "ذيل الصدى المتدرج",
+    "nameEn": "Echo Trail",
+    "category": "glitch-fx",
+    "descriptionAr": "أثر حركي بأربع طبقات متدرجة الشفافية"
+  },
+  {
+    "id": "ghost-duplicate",
+    "nameAr": "انقسام الشبح المزدوج",
+    "nameEn": "Ghost Duplicate",
+    "category": "glitch-fx",
+    "descriptionAr": "نسختان متعاكستان تتصادمان وتتحدان في المركز"
+  },
+  {
+    "id": "vhs-tracking",
+    "nameAr": "تشويش شريط VHS",
+    "nameEn": "VHS Retro Tracking",
+    "category": "glitch-fx",
+    "descriptionAr": "خطوط شريط الفيديو القديم مع ألوان متداخلة"
+  },
+  {
+    "id": "cyber-grid",
+    "nameAr": "شبكة السايبر المتحركة",
+    "nameEn": "Cyber Grid",
+    "category": "glitch-fx",
+    "descriptionAr": "شبكة منظورية برتقالية تنساب أسفل النص"
+  },
+  {
+    "id": "hud-target-lock",
+    "nameAr": "قفل هدف HUD المستقبلي",
+    "nameEn": "HUD Target Lock",
+    "category": "glitch-fx",
+    "descriptionAr": "زوايا تصويب ذكية تدور وتنغلق حول الكلمة"
+  },
+  {
+    "id": "laser-grid-scan",
+    "nameAr": "مسح شبكة الليزر",
+    "nameEn": "Laser Grid Scan",
+    "category": "glitch-fx",
+    "descriptionAr": "خط ليزر يمسح الكلمة ذهاباً وإياباً مع توهج"
+  },
+  {
+    "id": "rgb-glitch-slam",
+    "nameAr": "ضربة غليتش + RGB",
+    "nameEn": "RGB Glitch Slam",
+    "category": "glitch-fx",
+    "descriptionAr": "ارتطام مع انقسام لوني وتقطيع إطارات سريع"
+  },
+  {
+    "id": "particle-burst-orange",
+    "nameAr": "انفجار شرارات برتقالية",
+    "nameEn": "Orange Spark Burst",
+    "category": "glitch-fx",
+    "descriptionAr": "تطاير جزيئات برتقالية متوهجة لحظة ظهور الكلمة"
+  },
+  {
+    "id": "aurora-glow-shift",
+    "nameAr": "توهج الشفق المتحرك",
+    "nameEn": "Aurora Glow Shift",
+    "category": "glitch-fx",
+    "descriptionAr": "هالات ضوئية ملونة تسبح خلف النص"
+  },
+  {
+    "id": "radar-sweep-reveal",
+    "nameAr": "مسح الرادار الدائري",
+    "nameEn": "Radar Sweep",
+    "category": "glitch-fx",
+    "descriptionAr": "شعاع رادار دوّار يكشف النص مع دوائر قياس"
+  },
+  {
+    "id": "strobe-flash-cut",
+    "nameAr": "وميض الفلاش الإيقاعي",
+    "nameEn": "Strobe Flash Cut",
+    "category": "glitch-fx",
+    "descriptionAr": "ومضات فلاش حادة متناوبة أبيض وأسود"
+  },
+  {
+    "id": "kinetic-halftone-pop",
+    "nameAr": "نقاط الكوميكس المنبثقة",
+    "nameEn": "Halftone Comic Pop",
+    "category": "glitch-fx",
+    "descriptionAr": "خلفية نقاط كوميكس مع ظل صلب حاد وانبثاق"
+  },
+  {
+    "id": "warp-speed-streaks",
+    "nameAr": "خطوط السرعة الفائقة",
+    "nameEn": "Warp Speed Streaks",
+    "category": "glitch-fx",
+    "descriptionAr": "خطوط انطلاق سريعة من العمق تحيط بالكلمة"
+  },
+  {
+    "id": "cinema-letterbox-open",
+    "nameAr": "انفتاح كادر السينما",
+    "nameEn": "Cinema Letterbox",
+    "category": "glitch-fx",
+    "descriptionAr": "أشرطة سينمائية سوداء تنفتح لتكشف العنوان"
+  }
+]

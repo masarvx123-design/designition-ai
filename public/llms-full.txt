@@ -1,0 +1,1260 @@
+# خَطّ AI (Khatt AI) — Complete Font & Motion Catalog (190 Fonts, 115 Effects)
+
+## Motion Effects (110+)
+- `match-cut-classic` (match-cut): **ماتش كت كلاسيك** / Match Cut Classic — ورق مجعد ومقالات متسارعة مع الكلمة المظللة داخل الجملة
+- `match-cut-radial-blur` (match-cut): **ماتش كت ضبابي** / Match Cut Radial Blur — ضبابية حركية على السطور المحيطة مع وضوح حاد للكلمة داخل النص
+- `match-cut-dark-grid` (match-cut): **ماتش كت شبكة داكنة** / Match Cut Dark Grid — شبكة داكنة احترافية مع تظليل متوهج وتبدل سريع للقطات
+- `match-cut-arabic-press` (match-cut): **ماتش كت الصحافة العربية** / Match Cut Arabic Press — مقالات عربية متسارعة مع تثبيت الكلمة المظللة في قلب السطر
+- `match-cut-orange-pulse` (match-cut): **ماتش كت خط البرتقالي** / Match Cut Orange Pulse — خلفية بيضاء نقية مع ومضات برتقالية سريعة وتظليل حاد
+- `match-cut-magazine` (match-cut): **ماتش كت مجلات** / Match Cut Magazine — تبديل سريع بين تخطيطات المجلات والعناوين الصحفية
+- `match-cut-typewriter-flash` (match-cut): **ماتش كت آلة كاتبة** / Match Cut Typewriter Flash — إطارات سريعة بنمط الآلة الكاتبة وتثبيت الكلمة
+- `match-cut-split-zoom` (match-cut): **ماتش كت زووم منقسم** / Match Cut Split Zoom — تقسيم بصري متزامن مع تقريب تدريجي على الكلمة
+- `match-cut-high-contrast` (match-cut): **ماتش كت تباين عالٍ** / Match Cut High Contrast — أبيض وأسود حاد مع علامة تحديد فاقعة
+- `match-cut-news-ticker` (match-cut): **ماتش كت شريط أخبار** / Match Cut News Ticker — شريط أخبار متحرك خلف الكلمة مع تقطيع إيقاعي
+- `match-cut-paper-tear` (match-cut): **ماتش كت قصاصات ورق** / Match Cut Paper Tear — حواف ورق ممزقة متبدلة خلف النص المظلل
+- `match-cut-cinematic-strobe` (match-cut): **ماتش كت وميض سينمائي** / Match Cut Cinematic Strobe — تناوب سريع بين الإضاءة والظلام مع قفل بصري للكلمة
+- `cursor-typewriter-dark` (writing-stroke): **كتابة بمؤشر | داكن** / Cursor Type Dark | — عامود النص النابض | يكتب الكلمة بسلاسة على خلفية داكنة
+- `cursor-typewriter-white` (writing-stroke): **كتابة بمؤشر | أبيض** / Cursor Type White | — عامود النص البرتقالي | يكتب الكلمة بنقاء استوديو أبيض
+- `cursor-terminal-decode` (writing-stroke): **فك تشفير الطرفية |** / Terminal Decode | — كتابة تقنية بمؤشر | مع فك تشفير الرموز قبل ثبات الكلمة
+- `cursor-bar-wipe` (writing-stroke): **مسح عامود النص السميك** / Cursor Bar Sweep — عمود ضوئي يمسح الشاشة ويكشف الكلمة خلفه
+- `cursor-highlight-type` (writing-stroke): **كتابة + تظليل فوري |** / Cursor + Highlight — عامود الكتابة | يكتب الكلمة ثم يسحب خلفها تظليلاً لونياً
+- `cursor-underline-type` (writing-stroke): **كتابة + تسطير متزامن |** / Cursor + Underline — كتابة الكلمة بمؤشر | مع رسم خط برتقالي أسفلها
+- `ink-pen-draw` (writing-stroke): **رسم قلم الحبر السائل** / Ink Pen Draw — كشف انسيابي مع رأس قلم مضيء يتتبع حافة الكتابة
+- `brush-sweep` (writing-stroke): **ضربة فرشاة عريضة** / Brush Sweep — مسحة فرشاة سريعة تكشف الكلمة بزخم بصري
+- `marker-highlight-swipe` (writing-stroke): **سحب ماركر التظليل** / Marker Highlight Swipe — رسم مستطيل الماركر الفسفوري خلف الكلمة بحركة يدوية
+- `double-underline-draw` (writing-stroke): **تسطير مزدوج حركي** / Double Underline Draw — رسم خطين متوازيين أسفل الكلمة بانبثاق
+- `circle-sketch-loop` (writing-stroke): **دائرة رسم يدوي** / Circle Sketch Loop — رسم دائرة حرة باليد تحيط بالكلمة وتبرزها
+- `box-frame-draw` (writing-stroke): **إطار هندسي متكامل** / Box Frame Draw — رسم صندوق إطار رباعي يلتف حول النص
+- `calligraphy-qalam` (writing-stroke): **قصب الخط العربي** / Calligraphy Qalam — ظهور بزاوية قصبة الخط العربي مع نقطة الحبر
+- `laser-etch` (writing-stroke): **نقش بشعاع الليزر** / Laser Etch — شعاع ليزر برتقالي ينقش الكلمة على خلفية داكنة
+- `ink-drop-bloom` (writing-stroke): **انفجار قطرة الحبر** / Ink Drop Bloom — توسع دائري سريع كسقوط قطرة حبر مركزة
+- `ribbon-unfold` (writing-stroke): **فتح الشريط السينمائي** / Ribbon Unfold — انفتاح شريط أفقي من المنتصف يكشف الكلمة
+- `stamp-press` (writing-stroke): **ضغطة الختم القوية** / Stamp Press — ختم قوي من الأعلى مع ارتداد واهتزاز لحظي
+- `bracket-reveal` (writing-stroke): **أقواس التوثيق المتحركة** / Bracket Reveal — تمدد قوسين احترافيين من المنتصف لاحتواء الكلمة
+- `strike-and-replace` (writing-stroke): **خط الشطب المتوهج** / Strike Glow Reveal — مرور خط حاد عبر الكلمة مع وميض انبثاق
+- `sketch-arrow-callout` (writing-stroke): **سهم التوجيه اليدوي** / Sketch Arrow Callout — رسم سهم متحرك يشير للكلمة مع نبضة تكبير
+- `gold-foil-shine` (writing-stroke): **لمعان الذهب المعدني** / Gold Foil Shine — شعاع إضاءة مائل يمر فوق الحروف بلمعان فاخر
+- `neon-sign-ignite` (writing-stroke): **إشعال لوحة النيون** / Neon Sign Ignite — اشتعال متدرج لإطار النيون والنص مع هالة ضوئية
+- `masked-baseline-rise` (writing-stroke): **ظهور من خط الأساس** / Masked Baseline Rise — صعود حاد للكلمة من خلف قناع مخفي على السطر
+- `split-curtain-mask` (writing-stroke): **انقسام الستارة الحاد** / Split Curtain Mask — انفتاح مصراعي الستارة من خط المنتصف
+- `diagonal-blade-wipe` (writing-stroke): **قطع الشفرة القطري** / Diagonal Blade Wipe — كشف قطري سريع بزاوية 45 درجة مع خط ضوئي
+- `iris-camera-open` (writing-stroke): **فتحة عدسة الكاميرا** / Iris Camera Open — توسع دائري متسارع يكشف الكلمة في المركز
+- `word-rise-rtl` (kinetic-arabic): **صعود الكلمات RTL** / Word Rise RTL — صعود متدرج كلمة بكلمة باحترام كامل لاتجاه العربية
+- `word-slide-rtl` (kinetic-arabic): **انزلاق عربي متتابع** / Word Slide RTL — دخول سريع من اليمين لليسار لكل كلمة بالتتابع
+- `word-highlight-sweep` (kinetic-arabic): **تظليل الكلمات المتنقل** / Word Highlight Sweep — تلوين وإبراز كل كلمة بدورها داخل الجملة
+- `subtitle-highlight` (kinetic-arabic): **كابشن الشورتات الفيروسي** / Viral Subtitle Pop — تضخيم الكلمة النشطة داخل كبسولة لونية مثل الريلز
+- `reel-hook-slam` (kinetic-arabic): **هوك الريلز الصادم** / Reel Hook Slam — ضربة دخول عملاقة لأول ثانية مع ارتداد واهتزاز
+- `majlis-editorial` (kinetic-arabic): **مانشيت تحريري فخم** / Majlis Editorial — ظهور رسمي مع خط ذهبي/برتقالي يمتد أسفل العنوان
+- `diwani-flow` (kinetic-arabic): **موجة ديوانية مرنة** / Diwani Wave Flow — تموج رأسي وإمالة سلسة تحافظ على اتصال الحروف
+- `kufi-geometric-lock` (kinetic-arabic): **قفل كوفي هندسي** / Kufi Geometric Lock — انقباض هندسي حاد يستقر على شبكة خطوط
+- `poster-headline-drop` (kinetic-arabic): **سقوط عنوان البوستر** / Poster Headline Drop — هبوط ثقيل من حجم مضاعف مع موجة صدمة
+- `social-story-pop` (kinetic-arabic): **انبثاق الستوري المرن** / Social Story Pop — دخول زنبركي سريع مع نبضة إيقاعية مستمرة
+- `dual-language-flip` (kinetic-arabic): **قلب 3D عربي/إنجليزي** / Dual Language Flip — دوران ثلاثي الأبعاد حول المحور العمودي
+- `callout-badge` (kinetic-arabic): **كبسولة التنبيه الذكية** / Callout Badge Pill — انبثاق كبسولة برتقالية/صفراء تحتضن الكلمة
+- `spotlight-word` (kinetic-arabic): **كشاف المسرح المتحرك** / Spotlight Scan — بقعة ضوء دائرية تتحرك وتكشف الكلمة على خلفية داكنة
+- `echo-stack` (kinetic-arabic): **تراكم الصدى الثلاثي** / Echo Stack — 3 نسخ صدى ملونة تتجمع بسرعة في المركز
+- `crown-title` (kinetic-arabic): **تاج العنوان المتناظر** / Crown Title — شريط علوي يمتد فوق الكلمة مع ظهور متدرج
+- `kinetic-marquee-bg` (kinetic-arabic): **شريط خلفية متحرك** / Kinetic Marquee BG — سطور متكررة تتحرك بالخلفية مع تثبيت الكلمة بالمركز
+- `sticker-peel-pop` (kinetic-arabic): **ملصق ثلاثي الأبعاد** / Sticker Peel Pop — تأثير ملصق بحدود بيضاء وظل عميق يقفز للشاشة
+- `news-breaking-bar` (kinetic-arabic): **شريط عاجل إخباري** / Breaking News Bar — دخول شريط عاجل برتقالي متسارع يحمل الكلمة
+- `quote-card-slide` (kinetic-arabic): **بطاقة اقتباس عائمة** / Quote Card Slide — انزلاق بطاقة بيضاء بظل ناعم وعلامة تنصيص
+- `pulse-ring-arabic` (kinetic-arabic): **حلقات النبض المتوسعة** / Pulse Rings — دوائر طاقة برتقالية تنطلق من خلف الكلمة باستمرار
+- `slam-split-arabic` (kinetic-arabic): **انفلاق متناظر** / Symmetrical Split — انبثاق من خط المركز مع خطين متباعدين للأعلى والأسفل
+- `tilt-stamp-arabic` (kinetic-arabic): **ختم مائل سريع** / Tilted Stamp Slam — دخول مائل بزاوية حادة يستقر بضربة قوية
+- `highlight-marker-double` (kinetic-arabic): **تظليل مزدوج الألوان** / Dual Marker Swipe — طبقتا تظليل متعاكستان تنسحبان خلف النص
+- `kinetic-zoom-bounce` (kinetic-arabic): **تقريب وارتداد حاد** / Zoom Bounce Snap — اقتراب فائق السرعة مع ارتداد مطاطي محكوم
+- `countdown-beat-pop` (kinetic-arabic): **نبضة الإيقاع السريع** / Beat Sync Pop — تزامن نبضات التكبير مع إيقاع 120 BPM
+- `spring-pop` (elastic-3d): **انبثاق زنبركي فيزيائي** / Spring Physics Pop — تمدد فيزيائي ناعم بالزنبرك مع استقرار دقيق
+- `snap-zoom-in` (elastic-3d): **تقريب خاطف (Snap Zoom)** / Snap Zoom In — زووم سريع إلى الأمام بتسارع أسي وتخامد سلس
+- `snap-zoom-out` (elastic-3d): **تبعيد خاطف من العمق** / Snap Zoom Out — انطلاق من حجم ضخم ليستقر في قلب الشاشة
+- `whip-pan-rtl` (elastic-3d): **سحب كاميرا خاطف لليسار** / Whip Pan Left — حركة كاميرا سريعة جداً مع تمويه حركي (Motion Blur)
+- `whip-pan-ltr` (elastic-3d): **سحب كاميرا خاطف لليمين** / Whip Pan Right — اندفاع جانبي خاطف من اليسار مع تمويه حركي
+- `elastic-bounce` (elastic-3d): **ارتداد مطاطي حي** / Elastic Bounce — هبوط مع ارتدادات مطاطية متناقصة
+- `gravity-drop` (elastic-3d): **سقوط الجاذبية الثقيل** / Gravity Drop — سقوط من أعلى الكادر بتسارع الجاذبية وارتطام
+- `rise-and-settle` (elastic-3d): **صعود واستقرار سينمائي** / Rise & Settle — ارتفاع سلس من الأسفل مع تخفيف أسي
+- `squash-and-stretch` (elastic-3d): **ضغط وتمدد مطاطي** / Squash & Stretch — تشوه مرن في الارتفاع والعرض عند الظهور
+- `flip-3d-x` (elastic-3d): **قلب 3D أفقي** / Flip 3D X-Axis — دوران ثلاثي الأبعاد حول المحور الأفقي
+- `flip-3d-y` (elastic-3d): **قلب 3D عمودي** / Flip 3D Y-Axis — دوران ثلاثي الأبعاد حول المحور العمودي
+- `swing-pendulum` (elastic-3d): **تأرجح البندول المعلق** / Swing Pendulum — تأرجح فيزيائي متناقص حتى الثبات التام
+- `heartbeat-pulse` (elastic-3d): **نبضة القلب القوية** / Heartbeat Pulse — نبضتان متتاليتان تحاكيان خفقان القلب
+- `impact-slam` (elastic-3d): **ارتطام مع اهتزاز كاميرا** / Impact Camera Shake — ضربة ثقيلة مع اهتزاز لحظي قوي في الكادر
+- `focus-pull` (elastic-3d): **سحب التركيز البؤري** / Cinema Focus Pull — انتقال من ضبابية عدسة قوية إلى حدة تامة
+- `kinetic-tilt` (elastic-3d): **ميلان حركي ديناميكي** / Kinetic Tilt — دخول بزاوية مائلة مع تكبير متزامن
+- `stamp-bounce-3d` (elastic-3d): **ختم 3D مرتد** / 3D Stamp Bounce — نزول عمودي مع ظل 3D يتمدد عند الارتطام
+- `accordion-expand` (elastic-3d): **تمدد الأكورديون** / Accordion Expand — انفراد أفقي زنبركي من المنتصف
+- `card-deal` (elastic-3d): **رمي البطاقة السريع** / Card Deal Snap — دخول مائل سريع يشبه رمي بطاقة على طاولة
+- `magnet-snap` (elastic-3d): **جذب مغناطيسي متسارع** / Magnet Snap — انجذاب سريع نحو المركز مع توقف مغناطيسي
+- `shockwave-ring` (elastic-3d): **موجة صدمة برتقالية** / Shockwave Ring — حلقة طاقة متسعة تنطلق لحظة ظهور الكلمة
+- `kinetic-doors-open` (elastic-3d): **انفتاح الأبواب الحركي** / Kinetic Doors Open — شريطا قفل ينفصلان ليكشفا الكلمة بتكبير مفاجئ
+- `zoom-through-ghost` (elastic-3d): **اختراق الشبح العملاق** / Zoom Through Ghost — نسخة عملاقة مفرغة تقترب وتختفي لتكشف الكلمة
+- `spin-blur-lock` (elastic-3d): **دوران سريع وقفل** / Spin Blur Lock — دوران كامل سريع مع قفل حاد في المنتصف
+- `rubber-snap-pulse` (elastic-3d): **شد المطاط المتكرر** / Rubber Snap — شد عرضي متناوب يعطي حيوية مستمرة
+- `elevate-shadow-3d` (elastic-3d): **ارتفاع بظل سينمائي** / Elevate 3D Shadow — صعود البطاقة مع تمدد الظل الناعم أسفلها
+- `flip-flap-clock` (elastic-3d): **لوحة المطار الميكانيكية** / Split-Flap Flip — انقلاب ميكانيكي متسارع يشبه لوحات المطارات
+- `isometric-extrude-pop` (elastic-3d): **انبثاق أيزومتريك مجسم** / Isometric 3D Pop — إمالة هندسية مع عمق 3D متعدد الطبقات
+- `chromatic-split` (glitch-fx): **انقسام لوني RGB** / Chromatic RGB Split — فصل القنوات اللونية السيان والبرتقالي مع اندماج
+- `digital-glitch` (glitch-fx): **تشويش رقمي حاد** / Digital Glitch — تقطيع رقمي أفقي واهتزاز شرائح بتردد عالٍ
+- `scanline-sweep` (glitch-fx): **مسح خطوط التلفاز** / Scanline Sweep — ظهور عبر خطوط مسح ضوئية متحركة
+- `pixel-dissolve` (glitch-fx): **تجمع البكسلات الرقمية** / Pixel Assemble — تلاشي مربعات رقمية متطايرة لتشكيل الكلمة
+- `matrix-rain` (glitch-fx): **مطر الشيفرة الخضراء** / Matrix Code Rain — أعمدة أرقام وحروف تتساقط خلف النص المتوهج
+- `hologram-flicker` (glitch-fx): **إسقاط الهولوجرام** / Hologram Projection — وميض ضوئي مستقبلي مع خطوط أفقية متقطعة
+- `extrude-3d-shadow` (glitch-fx): **تجسيم 3D متعدد الطبقات** / 3D Block Extrude — عمق ثلاثي الأبعاد صلب بـ 12 طبقة متدرجة
+- `perspective-zoom` (glitch-fx): **اقتراب منظوري عميق** / Perspective Zoom — زووم من عمق الفضاء بزاوية درامية
+- `glass-blur-reveal` (glitch-fx): **كشف اللوح الزجاجي** / Glassmorphism Card — بطاقة زجاجية ضبابية تنزلق مع لمعة ضوئية
+- `liquid-wave` (glitch-fx): **تموج السائل المرن** / Liquid Wave — تشوه موجي سائل ينساب حتى الاستقرار
+- `echo-trail` (glitch-fx): **ذيل الصدى المتدرج** / Echo Trail — أثر حركي بأربع طبقات متدرجة الشفافية
+- `ghost-duplicate` (glitch-fx): **انقسام الشبح المزدوج** / Ghost Duplicate — نسختان متعاكستان تتصادمان وتتحدان في المركز
+- `vhs-tracking` (glitch-fx): **تشويش شريط VHS** / VHS Retro Tracking — خطوط شريط الفيديو القديم مع ألوان متداخلة
+- `cyber-grid` (glitch-fx): **شبكة السايبر المتحركة** / Cyber Grid — شبكة منظورية برتقالية تنساب أسفل النص
+- `hud-target-lock` (glitch-fx): **قفل هدف HUD المستقبلي** / HUD Target Lock — زوايا تصويب ذكية تدور وتنغلق حول الكلمة
+- `laser-grid-scan` (glitch-fx): **مسح شبكة الليزر** / Laser Grid Scan — خط ليزر يمسح الكلمة ذهاباً وإياباً مع توهج
+- `rgb-glitch-slam` (glitch-fx): **ضربة غليتش + RGB** / RGB Glitch Slam — ارتطام مع انقسام لوني وتقطيع إطارات سريع
+- `particle-burst-orange` (glitch-fx): **انفجار شرارات برتقالية** / Orange Spark Burst — تطاير جزيئات برتقالية متوهجة لحظة ظهور الكلمة
+- `aurora-glow-shift` (glitch-fx): **توهج الشفق المتحرك** / Aurora Glow Shift — هالات ضوئية ملونة تسبح خلف النص
+- `radar-sweep-reveal` (glitch-fx): **مسح الرادار الدائري** / Radar Sweep — شعاع رادار دوّار يكشف النص مع دوائر قياس
+- `strobe-flash-cut` (glitch-fx): **وميض الفلاش الإيقاعي** / Strobe Flash Cut — ومضات فلاش حادة متناوبة أبيض وأسود
+- `kinetic-halftone-pop` (glitch-fx): **نقاط الكوميكس المنبثقة** / Halftone Comic Pop — خلفية نقاط كوميكس مع ظل صلب حاد وانبثاق
+- `warp-speed-streaks` (glitch-fx): **خطوط السرعة الفائقة** / Warp Speed Streaks — خطوط انطلاق سريعة من العمق تحيط بالكلمة
+- `cinema-letterbox-open` (glitch-fx): **انفتاح كادر السينما** / Cinema Letterbox — أشرطة سينمائية سوداء تنفتح لتكشف العنوان
+
+## Fonts
+## Rakkas (رقاص) — `rakkas`
+- **Family:** `Rakkas` | **Arabic:** Yes | **Style:** display | **License:** OFL
+- **Weights:** 400
+- **Categories:** arabic, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Rakkas&display=swap');`
+- **CSS Rule:** `font-family: 'Rakkas', sans-serif;`
+## El Messiri (المسيري) — `el-messiri`
+- **Family:** `El Messiri` | **Arabic:** Yes | **Style:** serif | **License:** OFL
+- **Weights:** 400, 500, 600, 700
+- **Categories:** arabic, poetry, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'El Messiri', serif;`
+## Alexandria (الإسكندرية) — `alexandria`
+- **Family:** `Alexandria` | **Arabic:** Yes | **Style:** sans | **License:** OFL
+- **Weights:** 100, 200, 300, 400, 500, 600, 700, 800, 900
+- **Categories:** arabic, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Alexandria:wght@100;200;300;400;500;600;700;800;900&display=swap');`
+- **CSS Rule:** `font-family: 'Alexandria', sans-serif;`
+## Noto Naskh Arabic (نوتو نسخ عربي) — `noto-naskh-arabic`
+- **Family:** `Noto Naskh Arabic` | **Arabic:** Yes | **Style:** naskh | **License:** OFL
+- **Weights:** 400, 500, 600, 700
+- **Categories:** arabic, poetry
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Noto Naskh Arabic', serif;`
+## IBM Plex Sans Arabic (آي بي إم بلكس عربي) — `ibm-plex-sans-arabic`
+- **Family:** `IBM Plex Sans Arabic` | **Arabic:** Yes | **Style:** sans | **License:** OFL
+- **Weights:** 100, 200, 300, 400, 500, 600, 700
+- **Categories:** arabic, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@100;200;300;400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'IBM Plex Sans Arabic', sans-serif;`
+## Lalezar (لاله زار) — `lalezar`
+- **Family:** `Lalezar` | **Arabic:** Yes | **Style:** display | **License:** OFL
+- **Weights:** 400
+- **Categories:** arabic, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Lalezar&display=swap');`
+- **CSS Rule:** `font-family: 'Lalezar', sans-serif;`
+## Cairo (القاهرة) — `cairo`
+- **Family:** `Cairo` | **Arabic:** Yes | **Style:** sans | **License:** OFL
+- **Weights:** 200, 300, 400, 500, 600, 700, 800, 900
+- **Categories:** arabic, infographic, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200;300;400;500;600;700;800;900&display=swap');`
+- **CSS Rule:** `font-family: 'Cairo', sans-serif;`
+## Tajawal (تجوال) — `tajawal`
+- **Family:** `Tajawal` | **Arabic:** Yes | **Style:** sans | **License:** OFL
+- **Weights:** 200, 300, 400, 500, 700, 800, 900
+- **Categories:** arabic, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@200;300;400;500;700;800;900&display=swap');`
+- **CSS Rule:** `font-family: 'Tajawal', sans-serif;`
+## Almarai (المرعي) — `almarai`
+- **Family:** `Almarai` | **Arabic:** Yes | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 700, 800
+- **Categories:** arabic, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&display=swap');`
+- **CSS Rule:** `font-family: 'Almarai', sans-serif;`
+## Readex Pro (ريدكس برو) — `readex-pro`
+- **Family:** `Readex Pro` | **Arabic:** Yes | **Style:** sans | **License:** OFL
+- **Weights:** 200, 300, 400, 500, 600, 700
+- **Categories:** arabic, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Readex+Pro:wght@200;300;400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Readex Pro', sans-serif;`
+## Amiri (أميري) — `amiri`
+- **Family:** `Amiri` | **Arabic:** Yes | **Style:** naskh | **License:** OFL
+- **Weights:** 400, 700
+- **Categories:** arabic, poetry
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap');`
+- **CSS Rule:** `font-family: 'Amiri', serif;`
+## Amiri Quran (أميري قرآن) — `amiri-quran`
+- **Family:** `Amiri Quran` | **Arabic:** Yes | **Style:** naskh | **License:** OFL
+- **Weights:** 400
+- **Categories:** arabic, poetry
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Amiri+Quran&display=swap');`
+- **CSS Rule:** `font-family: 'Amiri Quran', serif;`
+## Noto Sans Arabic (نوتو سانس عربي) — `noto-sans-arabic`
+- **Family:** `Noto Sans Arabic` | **Arabic:** Yes | **Style:** sans | **License:** OFL
+- **Weights:** 100, 200, 300, 400, 500, 600, 700, 800, 900
+- **Categories:** arabic, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@100;200;300;400;500;600;700;800;900&display=swap');`
+- **CSS Rule:** `font-family: 'Noto Sans Arabic', sans-serif;`
+## Noto Kufi Arabic (نوتو كوفي عربي) — `noto-kufi-arabic`
+- **Family:** `Noto Kufi Arabic` | **Arabic:** Yes | **Style:** kufi | **License:** OFL
+- **Weights:** 100, 200, 300, 400, 500, 600, 700, 800, 900
+- **Categories:** arabic, infographic, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@100;200;300;400;500;600;700;800;900&display=swap');`
+- **CSS Rule:** `font-family: 'Noto Kufi Arabic', sans-serif;`
+## Rubik (روبيك) — `rubik`
+- **Family:** `Rubik` | **Arabic:** Yes | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800, 900
+- **Categories:** arabic, english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700;800;900&display=swap');`
+- **CSS Rule:** `font-family: 'Rubik', sans-serif;`
+## Changa (تشانجا) — `changa`
+- **Family:** `Changa` | **Arabic:** Yes | **Style:** kufi | **License:** OFL
+- **Weights:** 200, 300, 400, 500, 600, 700, 800
+- **Categories:** arabic, posters, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Changa:wght@200;300;400;500;600;700;800&display=swap');`
+- **CSS Rule:** `font-family: 'Changa', sans-serif;`
+## Mada (مدى) — `mada`
+- **Family:** `Mada` | **Arabic:** Yes | **Style:** sans | **License:** OFL
+- **Weights:** 200, 300, 400, 500, 600, 700, 800, 900
+- **Categories:** arabic, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Mada:wght@200;300;400;500;600;700;800;900&display=swap');`
+- **CSS Rule:** `font-family: 'Mada', sans-serif;`
+## Vazirmatn (وزير متن) — `vazirmatn`
+- **Family:** `Vazirmatn` | **Arabic:** Yes | **Style:** sans | **License:** OFL
+- **Weights:** 100, 200, 300, 400, 500, 600, 700, 800, 900
+- **Categories:** arabic, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100;200;300;400;500;600;700;800;900&display=swap');`
+- **CSS Rule:** `font-family: 'Vazirmatn', sans-serif;`
+## Baloo Bhaijaan 2 (بالو بيجان ٢) — `baloo-bhaijaan-2`
+- **Family:** `Baloo Bhaijaan 2` | **Arabic:** Yes | **Style:** display | **License:** OFL
+- **Weights:** 400, 500, 600, 700, 800
+- **Categories:** arabic, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;500;600;700;800&display=swap');`
+- **CSS Rule:** `font-family: 'Baloo Bhaijaan 2', sans-serif;`
+## Zain (زين) — `zain`
+- **Family:** `Zain` | **Arabic:** Yes | **Style:** sans | **License:** OFL
+- **Weights:** 200, 300, 400, 700, 800, 900
+- **Categories:** arabic, infographic, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Zain:wght@200;300;400;700;800;900&display=swap');`
+- **CSS Rule:** `font-family: 'Zain', sans-serif;`
+## Beiruti (بيروتي) — `beiruti`
+- **Family:** `Beiruti` | **Arabic:** Yes | **Style:** sans | **License:** OFL
+- **Weights:** 200, 300, 400, 500, 600, 700, 800, 900
+- **Categories:** arabic, posters, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Beiruti:wght@200;300;400;500;600;700;800;900&display=swap');`
+- **CSS Rule:** `font-family: 'Beiruti', sans-serif;`
+## Fustat (فسطاط) — `fustat`
+- **Family:** `Fustat` | **Arabic:** Yes | **Style:** kufi | **License:** OFL
+- **Weights:** 200, 300, 400, 500, 600, 700, 800
+- **Categories:** arabic, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Fustat:wght@200;300;400;500;600;700;800&display=swap');`
+- **CSS Rule:** `font-family: 'Fustat', sans-serif;`
+## Aref Ruqaa (عارف رقعة) — `aref-ruqaa`
+- **Family:** `Aref Ruqaa` | **Arabic:** Yes | **Style:** ruqaa | **License:** OFL
+- **Weights:** 400, 700
+- **Categories:** arabic, poetry, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&display=swap');`
+- **CSS Rule:** `font-family: 'Aref Ruqaa', sans-serif;`
+## Aref Ruqaa Ink (عارف رقعة حبر) — `aref-ruqaa-ink`
+- **Family:** `Aref Ruqaa Ink` | **Arabic:** Yes | **Style:** ruqaa | **License:** OFL
+- **Weights:** 400, 700
+- **Categories:** arabic, poetry, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Aref+Ruqaa+Ink:wght@400;700&display=swap');`
+- **CSS Rule:** `font-family: 'Aref Ruqaa Ink', sans-serif;`
+## Reem Kufi (ريم كوفي) — `reem-kufi`
+- **Family:** `Reem Kufi` | **Arabic:** Yes | **Style:** kufi | **License:** OFL
+- **Weights:** 400, 500, 600, 700
+- **Categories:** arabic, posters, poetry
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Reem Kufi', sans-serif;`
+## Reem Kufi Fun (ريم كوفي فن) — `reem-kufi-fun`
+- **Family:** `Reem Kufi Fun` | **Arabic:** Yes | **Style:** kufi | **License:** OFL
+- **Weights:** 400, 500, 600, 700
+- **Categories:** arabic, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Reem+Kufi+Fun:wght@400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Reem Kufi Fun', sans-serif;`
+## Reem Kufi Ink (ريم كوفي حبر) — `reem-kufi-ink`
+- **Family:** `Reem Kufi Ink` | **Arabic:** Yes | **Style:** kufi | **License:** OFL
+- **Weights:** 400, 500, 600, 700
+- **Categories:** arabic, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Reem+Kufi+Ink:wght@400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Reem Kufi Ink', sans-serif;`
+## Scheherazade New (شهرزاد نيو) — `scheherazade-new`
+- **Family:** `Scheherazade New` | **Arabic:** Yes | **Style:** naskh | **License:** OFL
+- **Weights:** 400, 500, 600, 700
+- **Categories:** arabic, poetry
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Scheherazade+New:wght@400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Scheherazade New', serif;`
+## Lateef (لطيف) — `lateef`
+- **Family:** `Lateef` | **Arabic:** Yes | **Style:** naskh | **License:** OFL
+- **Weights:** 200, 300, 400, 500, 600, 700, 800
+- **Categories:** arabic, poetry
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Lateef:wght@200;300;400;500;600;700;800&display=swap');`
+- **CSS Rule:** `font-family: 'Lateef', serif;`
+## Harmattan (هرمتان) — `harmattan`
+- **Family:** `Harmattan` | **Arabic:** Yes | **Style:** naskh | **License:** OFL
+- **Weights:** 400, 500, 600, 700
+- **Categories:** arabic, poetry
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Harmattan:wght@400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Harmattan', serif;`
+## Markazi Text (مركزي تكست) — `markazi-text`
+- **Family:** `Markazi Text` | **Arabic:** Yes | **Style:** naskh | **License:** OFL
+- **Weights:** 400, 500, 600, 700
+- **Categories:** arabic, poetry
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Markazi+Text:wght@400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Markazi Text', serif;`
+## Mirza (ميرزا) — `mirza`
+- **Family:** `Mirza` | **Arabic:** Yes | **Style:** naskh | **License:** OFL
+- **Weights:** 400, 500, 600, 700
+- **Categories:** arabic, poetry, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Mirza:wght@400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Mirza', serif;`
+## Katibeh (كتيبة) — `katibeh`
+- **Family:** `Katibeh` | **Arabic:** Yes | **Style:** display | **License:** OFL
+- **Weights:** 400
+- **Categories:** arabic, poetry, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Katibeh&display=swap');`
+- **CSS Rule:** `font-family: 'Katibeh', sans-serif;`
+## Lemonada (ليمونادا) — `lemonada`
+- **Family:** `Lemonada` | **Arabic:** Yes | **Style:** display | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700
+- **Categories:** arabic, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Lemonada:wght@300;400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Lemonada', sans-serif;`
+## Qahiri (قاهري) — `qahiri`
+- **Family:** `Qahiri` | **Arabic:** Yes | **Style:** kufi | **License:** OFL
+- **Weights:** 400
+- **Categories:** arabic, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Qahiri&display=swap');`
+- **CSS Rule:** `font-family: 'Qahiri', sans-serif;`
+## Jomhuria (جمهورية) — `jomhuria`
+- **Family:** `Jomhuria` | **Arabic:** Yes | **Style:** display | **License:** OFL
+- **Weights:** 400
+- **Categories:** arabic, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Jomhuria&display=swap');`
+- **CSS Rule:** `font-family: 'Jomhuria', sans-serif;`
+## Vibes (فايبز) — `vibes`
+- **Family:** `Vibes` | **Arabic:** Yes | **Style:** display | **License:** OFL
+- **Weights:** 400
+- **Categories:** arabic, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Vibes&display=swap');`
+- **CSS Rule:** `font-family: 'Vibes', sans-serif;`
+## Gulzar (جلزار) — `gulzar`
+- **Family:** `Gulzar` | **Arabic:** Yes | **Style:** naskh | **License:** OFL
+- **Weights:** 400
+- **Categories:** arabic, poetry
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Gulzar&display=swap');`
+- **CSS Rule:** `font-family: 'Gulzar', serif;`
+## Blaka (بلاكا) — `blaka`
+- **Family:** `Blaka` | **Arabic:** Yes | **Style:** display | **License:** OFL
+- **Weights:** 400
+- **Categories:** arabic, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Blaka&display=swap');`
+- **CSS Rule:** `font-family: 'Blaka', sans-serif;`
+## Blaka Hollow (بلاكا مفرغ) — `blaka-hollow`
+- **Family:** `Blaka Hollow` | **Arabic:** Yes | **Style:** display | **License:** OFL
+- **Weights:** 400
+- **Categories:** arabic, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Blaka+Hollow&display=swap');`
+- **CSS Rule:** `font-family: 'Blaka Hollow', sans-serif;`
+## Blaka Ink (بلاكا حبر) — `blaka-ink`
+- **Family:** `Blaka Ink` | **Arabic:** Yes | **Style:** display | **License:** OFL
+- **Weights:** 400
+- **Categories:** arabic, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Blaka+Ink&display=swap');`
+- **CSS Rule:** `font-family: 'Blaka Ink', sans-serif;`
+## Marhey (مرحي) — `marhey`
+- **Family:** `Marhey` | **Arabic:** Yes | **Style:** handwriting | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700
+- **Categories:** arabic, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Marhey:wght@300;400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Marhey', sans-serif;`
+## Alkalami (القلمي) — `alkalami`
+- **Family:** `Alkalami` | **Arabic:** Yes | **Style:** naskh | **License:** OFL
+- **Weights:** 400
+- **Categories:** arabic, poetry
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Alkalami&display=swap');`
+- **CSS Rule:** `font-family: 'Alkalami', serif;`
+## Kufam (كوفام) — `kufam`
+- **Family:** `Kufam` | **Arabic:** Yes | **Style:** kufi | **License:** OFL
+- **Weights:** 400, 500, 600, 700, 800, 900
+- **Categories:** arabic, infographic, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Kufam:wght@400;500;600;700;800;900&display=swap');`
+- **CSS Rule:** `font-family: 'Kufam', sans-serif;`
+## Handjet (هاند جت) — `handjet`
+- **Family:** `Handjet` | **Arabic:** Yes | **Style:** display | **License:** OFL
+- **Weights:** 200, 300, 400, 500, 600, 700, 800, 900
+- **Categories:** arabic, english, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Handjet:wght@200;300;400;500;600;700;800;900&display=swap');`
+- **CSS Rule:** `font-family: 'Handjet', sans-serif;`
+## Playpen Sans Arabic (بلاي بن عربي) — `playpen-sans-arabic`
+- **Family:** `Playpen Sans Arabic` | **Arabic:** Yes | **Style:** handwriting | **License:** OFL
+- **Weights:** 100, 200, 300, 400, 500, 600, 700, 800
+- **Categories:** arabic, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Playpen+Sans+Arabic:wght@100;200;300;400;500;600;700;800&display=swap');`
+- **CSS Rule:** `font-family: 'Playpen Sans Arabic', sans-serif;`
+## Oi (أوي) — `oi`
+- **Family:** `Oi` | **Arabic:** Yes | **Style:** display | **License:** OFL
+- **Weights:** 400
+- **Categories:** arabic, english, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Oi&display=swap');`
+- **CSS Rule:** `font-family: 'Oi', sans-serif;`
+## Ruwudu (روودو) — `ruwudu`
+- **Family:** `Ruwudu` | **Arabic:** Yes | **Style:** naskh | **License:** OFL
+- **Weights:** 400, 500, 600, 700
+- **Categories:** arabic, poetry
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Ruwudu:wght@400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Ruwudu', serif;`
+## Noto Nastaliq Urdu (نوتو نستعليق) — `noto-nastaliq-urdu`
+- **Family:** `Noto Nastaliq Urdu` | **Arabic:** Yes | **Style:** naskh | **License:** OFL
+- **Weights:** 400, 500, 600, 700
+- **Categories:** arabic, poetry
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Noto Nastaliq Urdu', serif;`
+## Cairo Play (القاهرة بلاي) — `cairo-play`
+- **Family:** `Cairo Play` | **Arabic:** Yes | **Style:** display | **License:** OFL
+- **Weights:** 200, 300, 400, 500, 600, 700, 800, 900
+- **Categories:** arabic, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Cairo+Play:wght@200;300;400;500;600;700;800;900&display=swap');`
+- **CSS Rule:** `font-family: 'Cairo Play', sans-serif;`
+## Inter (إنتر) — `inter`
+- **Family:** `Inter` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800, 900
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');`
+- **CSS Rule:** `font-family: 'Inter', sans-serif;`
+## Plus Jakarta Sans (بلس جاكارتا سانس) — `plus-jakarta-sans`
+- **Family:** `Plus Jakarta Sans` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');`
+- **CSS Rule:** `font-family: 'Plus Jakarta Sans', sans-serif;`
+## Space Grotesk (سبيس جروتيسك) — `space-grotesk`
+- **Family:** `Space Grotesk` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700
+- **Categories:** english, infographic, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Space Grotesk', sans-serif;`
+## Outfit (أوتفيت) — `outfit`
+- **Family:** `Outfit` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 200, 300, 400, 500, 600, 700, 800, 900
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600;700;800;900&display=swap');`
+- **CSS Rule:** `font-family: 'Outfit', sans-serif;`
+## DM Sans (دي إم سانس) — `dm-sans`
+- **Family:** `DM Sans` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700;800&display=swap');`
+- **CSS Rule:** `font-family: 'DM Sans', sans-serif;`
+## Poppins (بوبينز) — `poppins`
+- **Family:** `Poppins` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800, 900
+- **Categories:** english, infographic, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');`
+- **CSS Rule:** `font-family: 'Poppins', sans-serif;`
+## Montserrat (مونتسيرات) — `montserrat`
+- **Family:** `Montserrat` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800, 900
+- **Categories:** english, posters, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap');`
+- **CSS Rule:** `font-family: 'Montserrat', sans-serif;`
+## Sora (سورا) — `sora`
+- **Family:** `Sora` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 200, 300, 400, 500, 600, 700, 800
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Sora:wght@200;300;400;500;600;700;800&display=swap');`
+- **CSS Rule:** `font-family: 'Sora', sans-serif;`
+## Syne (ساين) — `syne`
+- **Family:** `Syne` | **Arabic:** No | **Style:** display | **License:** OFL
+- **Weights:** 400, 500, 600, 700, 800
+- **Categories:** english, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&display=swap');`
+- **CSS Rule:** `font-family: 'Syne', sans-serif;`
+## Bricolage Grotesque (بريكولاج جروتيسك) — `bricolage-grotesque`
+- **Family:** `Bricolage Grotesque` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800
+- **Categories:** english, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@300;400;500;600;700;800&display=swap');`
+- **CSS Rule:** `font-family: 'Bricolage Grotesque', sans-serif;`
+## Playfair Display (بلايفير ديسبلاي) — `playfair-display`
+- **Family:** `Playfair Display` | **Arabic:** No | **Style:** serif | **License:** OFL
+- **Weights:** 400, 500, 600, 700, 800, 900
+- **Categories:** english, poetry, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap');`
+- **CSS Rule:** `font-family: 'Playfair Display', serif;`
+## Instrument Serif (إنسترومنت سيريف) — `instrument-serif`
+- **Family:** `Instrument Serif` | **Arabic:** No | **Style:** serif | **License:** OFL
+- **Weights:** 400
+- **Categories:** english, poetry, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif&display=swap');`
+- **CSS Rule:** `font-family: 'Instrument Serif', serif;`
+## Fraunces (فرانسيس) — `fraunces`
+- **Family:** `Fraunces` | **Arabic:** No | **Style:** serif | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800, 900
+- **Categories:** english, poetry, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@300;400;500;600;700;800;900&display=swap');`
+- **CSS Rule:** `font-family: 'Fraunces', serif;`
+## Cormorant Garamond (كورمورانت غاراموند) — `cormorant-garamond`
+- **Family:** `Cormorant Garamond` | **Arabic:** No | **Style:** serif | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700
+- **Categories:** english, poetry
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Cormorant Garamond', serif;`
+## Lora (لورا) — `lora`
+- **Family:** `Lora` | **Arabic:** No | **Style:** serif | **License:** OFL
+- **Weights:** 400, 500, 600, 700
+- **Categories:** english, poetry
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Lora', serif;`
+## Merriweather (ميريويذر) — `merriweather`
+- **Family:** `Merriweather` | **Arabic:** No | **Style:** serif | **License:** OFL
+- **Weights:** 300, 400, 700, 900
+- **Categories:** english, poetry
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700;900&display=swap');`
+- **CSS Rule:** `font-family: 'Merriweather', serif;`
+## Cinzel (سينزل) — `cinzel`
+- **Family:** `Cinzel` | **Arabic:** No | **Style:** serif | **License:** OFL
+- **Weights:** 400, 500, 600, 700, 800, 900
+- **Categories:** english, poetry, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&display=swap');`
+- **CSS Rule:** `font-family: 'Cinzel', serif;`
+## JetBrains Mono (جيت برينز مونو) — `jetbrains-mono`
+- **Family:** `JetBrains Mono` | **Arabic:** No | **Style:** mono | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700;800&display=swap');`
+- **CSS Rule:** `font-family: 'JetBrains Mono', monospace;`
+## Fira Code (فيرا كود) — `fira-code`
+- **Family:** `Fira Code` | **Arabic:** No | **Style:** mono | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Fira Code', monospace;`
+## Space Mono (سبيس مونو) — `space-mono`
+- **Family:** `Space Mono` | **Arabic:** No | **Style:** mono | **License:** OFL
+- **Weights:** 400, 700
+- **Categories:** english, infographic, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap');`
+- **CSS Rule:** `font-family: 'Space Mono', monospace;`
+## IBM Plex Mono (آي بي إم بلكس مونو) — `ibm-plex-mono`
+- **Family:** `IBM Plex Mono` | **Arabic:** No | **Style:** mono | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'IBM Plex Mono', monospace;`
+## Bebas Neue (بيباس نوي) — `bebas-neue`
+- **Family:** `Bebas Neue` | **Arabic:** No | **Style:** display | **License:** OFL
+- **Weights:** 400
+- **Categories:** english, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');`
+- **CSS Rule:** `font-family: 'Bebas Neue', sans-serif;`
+## Anton (أنطون) — `anton`
+- **Family:** `Anton` | **Arabic:** No | **Style:** display | **License:** OFL
+- **Weights:** 400
+- **Categories:** english, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');`
+- **CSS Rule:** `font-family: 'Anton', sans-serif;`
+## Archivo Black (أرشيفو بلاك) — `archivo-black`
+- **Family:** `Archivo Black` | **Arabic:** No | **Style:** display | **License:** OFL
+- **Weights:** 400
+- **Categories:** english, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');`
+- **CSS Rule:** `font-family: 'Archivo Black', sans-serif;`
+## Oswald (أوزوالد) — `oswald`
+- **Family:** `Oswald` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700
+- **Categories:** english, posters, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Oswald', sans-serif;`
+## Unbounded (أنباوندد) — `unbounded`
+- **Family:** `Unbounded` | **Arabic:** No | **Style:** display | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800, 900
+- **Categories:** english, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;500;600;700;800;900&display=swap');`
+- **CSS Rule:** `font-family: 'Unbounded', sans-serif;`
+## Dela Gothic One (ديلا جوثيك ون) — `dela-gothic-one`
+- **Family:** `Dela Gothic One` | **Arabic:** No | **Style:** display | **License:** OFL
+- **Weights:** 400
+- **Categories:** english, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Dela+Gothic+One&display=swap');`
+- **CSS Rule:** `font-family: 'Dela Gothic One', sans-serif;`
+## Righteous (رايتشوس) — `righteous`
+- **Family:** `Righteous` | **Arabic:** No | **Style:** display | **License:** OFL
+- **Weights:** 400
+- **Categories:** english, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Righteous&display=swap');`
+- **CSS Rule:** `font-family: 'Righteous', sans-serif;`
+## Orbitron (أوربيترون) — `orbitron`
+- **Family:** `Orbitron` | **Arabic:** No | **Style:** display | **License:** OFL
+- **Weights:** 400, 500, 600, 700, 800, 900
+- **Categories:** english, posters, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&display=swap');`
+- **CSS Rule:** `font-family: 'Orbitron', sans-serif;`
+## Chakra Petch (شاكرا بيتش) — `chakra-petch`
+- **Family:** `Chakra Petch` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700
+- **Categories:** english, infographic, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@300;400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Chakra Petch', sans-serif;`
+## Rajdhani (راجدهاني) — `rajdhani`
+- **Family:** `Rajdhani` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Rajdhani', sans-serif;`
+## Exo 2 (إكسو ٢) — `exo-2`
+- **Family:** `Exo 2` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 200, 300, 400, 500, 600, 700, 800
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Exo+2:wght@200;300;400;500;600;700;800&display=swap');`
+- **CSS Rule:** `font-family: 'Exo 2', sans-serif;`
+## Audiowide (أوديوايد) — `audiowide`
+- **Family:** `Audiowide` | **Arabic:** No | **Style:** display | **License:** OFL
+- **Weights:** 400
+- **Categories:** english, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Audiowide&display=swap');`
+- **CSS Rule:** `font-family: 'Audiowide', sans-serif;`
+## Manrope (مانروب) — `manrope`
+- **Family:** `Manrope` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap');`
+- **CSS Rule:** `font-family: 'Manrope', sans-serif;`
+## Work Sans (ورك سانس) — `work-sans`
+- **Family:** `Work Sans` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700;800&display=swap');`
+- **CSS Rule:** `font-family: 'Work Sans', sans-serif;`
+## Raleway (راليواي) — `raleway`
+- **Family:** `Raleway` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 200, 300, 400, 500, 600, 700, 800, 900
+- **Categories:** english, posters, poetry
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@200;300;400;500;600;700;800;900&display=swap');`
+- **CSS Rule:** `font-family: 'Raleway', sans-serif;`
+## Lato (لاتو) — `lato`
+- **Family:** `Lato` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 700, 900
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap');`
+- **CSS Rule:** `font-family: 'Lato', sans-serif;`
+## Open Sans (أوبن سانس) — `open-sans`
+- **Family:** `Open Sans` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700;800&display=swap');`
+- **CSS Rule:** `font-family: 'Open Sans', sans-serif;`
+## Roboto (روبوتو) — `roboto`
+- **Family:** `Roboto` | **Arabic:** No | **Style:** sans | **License:** Apache-2.0
+- **Weights:** 300, 400, 500, 700, 900
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap');`
+- **CSS Rule:** `font-family: 'Roboto', sans-serif;`
+## Roboto Condensed (روبوتو كوندنسد) — `roboto-condensed`
+- **Family:** `Roboto Condensed` | **Arabic:** No | **Style:** sans | **License:** Apache-2.0
+- **Weights:** 300, 400, 500, 600, 700
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Roboto Condensed', sans-serif;`
+## Roboto Mono (روبوتو مونو) — `roboto-mono`
+- **Family:** `Roboto Mono` | **Arabic:** No | **Style:** mono | **License:** Apache-2.0
+- **Weights:** 300, 400, 500, 600, 700
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@300;400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Roboto Mono', monospace;`
+## Source Sans 3 (سورس سانس ٣) — `source-sans-3`
+- **Family:** `Source Sans 3` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;500;600;700;800&display=swap');`
+- **CSS Rule:** `font-family: 'Source Sans 3', sans-serif;`
+## Source Serif 4 (سورس سيريف ٤) — `source-serif-4`
+- **Family:** `Source Serif 4` | **Arabic:** No | **Style:** serif | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700
+- **Categories:** english, poetry
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@300;400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Source Serif 4', serif;`
+## Source Code Pro (سورس كود برو) — `source-code-pro`
+- **Family:** `Source Code Pro` | **Arabic:** No | **Style:** mono | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@300;400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Source Code Pro', monospace;`
+## Ubuntu (أوبونتو) — `ubuntu`
+- **Family:** `Ubuntu` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 700
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;500;700&display=swap');`
+- **CSS Rule:** `font-family: 'Ubuntu', sans-serif;`
+## Nunito (نونيتو) — `nunito`
+- **Family:** `Nunito` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;600;700;800&display=swap');`
+- **CSS Rule:** `font-family: 'Nunito', sans-serif;`
+## Quicksand (كويك ساند) — `quicksand`
+- **Family:** `Quicksand` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Quicksand', sans-serif;`
+## Josefin Sans (جوزيفين سانس) — `josefin-sans`
+- **Family:** `Josefin Sans` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700
+- **Categories:** english, posters, poetry
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Josefin Sans', sans-serif;`
+## Comfortaa (كومفورتا) — `comfortaa`
+- **Family:** `Comfortaa` | **Arabic:** No | **Style:** display | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700
+- **Categories:** english, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Comfortaa', sans-serif;`
+## Fredoka (فريدوكا) — `fredoka`
+- **Family:** `Fredoka` | **Arabic:** No | **Style:** display | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700
+- **Categories:** english, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Fredoka', sans-serif;`
+## Caveat (كافيت) — `caveat`
+- **Family:** `Caveat` | **Arabic:** No | **Style:** handwriting | **License:** OFL
+- **Weights:** 400, 500, 600, 700
+- **Categories:** english, poetry, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Caveat', sans-serif;`
+## Pacifico (باسيفيكو) — `pacifico`
+- **Family:** `Pacifico` | **Arabic:** No | **Style:** handwriting | **License:** OFL
+- **Weights:** 400
+- **Categories:** english, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');`
+- **CSS Rule:** `font-family: 'Pacifico', sans-serif;`
+## Permanent Marker (بيرماننت ماركر) — `permanent-marker`
+- **Family:** `Permanent Marker` | **Arabic:** No | **Style:** handwriting | **License:** Apache-2.0
+- **Weights:** 400
+- **Categories:** english, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap');`
+- **CSS Rule:** `font-family: 'Permanent Marker', sans-serif;`
+## Press Start 2P (بريس ستارت ٢ بي) — `press-start-2p`
+- **Family:** `Press Start 2P` | **Arabic:** No | **Style:** display | **License:** OFL
+- **Weights:** 400
+- **Categories:** english, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');`
+- **CSS Rule:** `font-family: 'Press Start 2P', sans-serif;`
+## Silkscreen (سيلك سكرين) — `silkscreen`
+- **Family:** `Silkscreen` | **Arabic:** No | **Style:** display | **License:** OFL
+- **Weights:** 400, 700
+- **Categories:** english, infographic, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap');`
+- **CSS Rule:** `font-family: 'Silkscreen', sans-serif;`
+## Abril Fatface (أبريل فات فيس) — `abril-fatface`
+- **Family:** `Abril Fatface` | **Arabic:** No | **Style:** serif | **License:** OFL
+- **Weights:** 400
+- **Categories:** english, posters, poetry
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&display=swap');`
+- **CSS Rule:** `font-family: 'Abril Fatface', serif;`
+## Yeseva One (يسيفا ون) — `yeseva-one`
+- **Family:** `Yeseva One` | **Arabic:** No | **Style:** serif | **License:** OFL
+- **Weights:** 400
+- **Categories:** english, poetry, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Yeseva+One&display=swap');`
+- **CSS Rule:** `font-family: 'Yeseva One', serif;`
+## Libre Baskerville (ليبري باسكرفيل) — `libre-baskerville`
+- **Family:** `Libre Baskerville` | **Arabic:** No | **Style:** serif | **License:** OFL
+- **Weights:** 400, 700
+- **Categories:** english, poetry
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&display=swap');`
+- **CSS Rule:** `font-family: 'Libre Baskerville', serif;`
+## Crimson Pro (كريمسون برو) — `crimson-pro`
+- **Family:** `Crimson Pro` | **Arabic:** No | **Style:** serif | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700
+- **Categories:** english, poetry
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@300;400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Crimson Pro', serif;`
+## Bungee (بنجي) — `bungee`
+- **Family:** `Bungee` | **Arabic:** No | **Style:** display | **License:** OFL
+- **Weights:** 400
+- **Categories:** english, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Bungee&display=swap');`
+- **CSS Rule:** `font-family: 'Bungee', sans-serif;`
+## Lobster (لوبستر) — `lobster`
+- **Family:** `Lobster` | **Arabic:** No | **Style:** handwriting | **License:** OFL
+- **Weights:** 400
+- **Categories:** english, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Lobster&display=swap');`
+- **CSS Rule:** `font-family: 'Lobster', sans-serif;`
+## Titan One (تايتن ون) — `titan-one`
+- **Family:** `Titan One` | **Arabic:** No | **Style:** display | **License:** OFL
+- **Weights:** 400
+- **Categories:** english, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Titan+One&display=swap');`
+- **CSS Rule:** `font-family: 'Titan One', sans-serif;`
+## Karla (كارلا) — `karla`
+- **Family:** `Karla` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Karla:wght@300;400;500;600;700;800&display=swap');`
+- **CSS Rule:** `font-family: 'Karla', sans-serif;`
+## Mulish (موليش) — `mulish`
+- **Family:** `Mulish` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Mulish:wght@300;400;500;600;700;800&display=swap');`
+- **CSS Rule:** `font-family: 'Mulish', sans-serif;`
+## Inconsolata (إنكونسولاتا) — `inconsolata`
+- **Family:** `Inconsolata` | **Arabic:** No | **Style:** mono | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Inconsolata:wght@300;400;500;600;700;800&display=swap');`
+- **CSS Rule:** `font-family: 'Inconsolata', monospace;`
+## Figtree (فيج تري) — `figtree`
+- **Family:** `Figtree` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800, 900
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600;700;800;900&display=swap');`
+- **CSS Rule:** `font-family: 'Figtree', sans-serif;`
+## Onest (أونست) — `onest`
+- **Family:** `Onest` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500;600;700;800&display=swap');`
+- **CSS Rule:** `font-family: 'Onest', sans-serif;`
+## Geist (غايست) — `geist`
+- **Family:** `Geist` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800, 900
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800;900&display=swap');`
+- **CSS Rule:** `font-family: 'Geist', sans-serif;`
+## Geist Mono (غايست مونو) — `geist-mono`
+- **Family:** `Geist Mono` | **Arabic:** No | **Style:** mono | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Geist+Mono:wght@300;400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Geist Mono', monospace;`
+## Lexend (ليكسند) — `lexend`
+- **Family:** `Lexend` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800&display=swap');`
+- **CSS Rule:** `font-family: 'Lexend', sans-serif;`
+## Barlow (بارلو) — `barlow`
+- **Family:** `Barlow` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800
+- **Categories:** english, infographic, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600;700;800&display=swap');`
+- **CSS Rule:** `font-family: 'Barlow', sans-serif;`
+## Barlow Condensed (بارلو كوندنسد) — `barlow-condensed`
+- **Family:** `Barlow Condensed` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 400, 500, 600, 700, 800
+- **Categories:** english, posters, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800&display=swap');`
+- **CSS Rule:** `font-family: 'Barlow Condensed', sans-serif;`
+## Kanit (كانيت) — `kanit`
+- **Family:** `Kanit` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800
+- **Categories:** english, posters, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800&display=swap');`
+- **CSS Rule:** `font-family: 'Kanit', sans-serif;`
+## Heebo (هيبو) — `heebo`
+- **Family:** `Heebo` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800&display=swap');`
+- **CSS Rule:** `font-family: 'Heebo', sans-serif;`
+## Cabin (كابين) — `cabin`
+- **Family:** `Cabin` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 400, 500, 600, 700
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Cabin:wght@400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Cabin', sans-serif;`
+## Titillium Web (تيتيليوم ويب) — `titillium-web`
+- **Family:** `Titillium Web` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 600, 700, 900
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Titillium+Web:wght@300;400;600;700;900&display=swap');`
+- **CSS Rule:** `font-family: 'Titillium Web', sans-serif;`
+## Bitter (بيتر) — `bitter`
+- **Family:** `Bitter` | **Arabic:** No | **Style:** serif | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800
+- **Categories:** english, poetry
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Bitter:wght@300;400;500;600;700;800&display=swap');`
+- **CSS Rule:** `font-family: 'Bitter', serif;`
+## Zilla Slab (زيلا سلاب) — `zilla-slab`
+- **Family:** `Zilla Slab` | **Arabic:** No | **Style:** serif | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700
+- **Categories:** english, posters, poetry
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@300;400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Zilla Slab', serif;`
+## Arvo (أرفو) — `arvo`
+- **Family:** `Arvo` | **Arabic:** No | **Style:** serif | **License:** OFL
+- **Weights:** 400, 700
+- **Categories:** english, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Arvo:wght@400;700&display=swap');`
+- **CSS Rule:** `font-family: 'Arvo', serif;`
+## PT Serif (بي تي سيريف) — `pt-serif`
+- **Family:** `PT Serif` | **Arabic:** No | **Style:** serif | **License:** OFL
+- **Weights:** 400, 700
+- **Categories:** english, poetry
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&display=swap');`
+- **CSS Rule:** `font-family: 'PT Serif', serif;`
+## PT Sans (بي تي سانس) — `pt-sans`
+- **Family:** `PT Sans` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 400, 700
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&display=swap');`
+- **CSS Rule:** `font-family: 'PT Sans', sans-serif;`
+## EB Garamond (إي بي غاراموند) — `eb-garamond`
+- **Family:** `EB Garamond` | **Arabic:** No | **Style:** serif | **License:** OFL
+- **Weights:** 400, 500, 600, 700, 800
+- **Categories:** english, poetry
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600;700;800&display=swap');`
+- **CSS Rule:** `font-family: 'EB Garamond', serif;`
+## Bodoni Moda (بودوني مودا) — `bodoni-moda`
+- **Family:** `Bodoni Moda` | **Arabic:** No | **Style:** serif | **License:** OFL
+- **Weights:** 400, 500, 600, 700, 800, 900
+- **Categories:** english, posters, poetry
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600;700;800;900&display=swap');`
+- **CSS Rule:** `font-family: 'Bodoni Moda', serif;`
+## Archivo (أرشيفو) — `archivo`
+- **Family:** `Archivo` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800, 900
+- **Categories:** english, infographic, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700;800;900&display=swap');`
+- **CSS Rule:** `font-family: 'Archivo', sans-serif;`
+## Albert Sans (ألبرت سانس) — `albert-sans`
+- **Family:** `Albert Sans` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800, 900
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Albert+Sans:wght@300;400;500;600;700;800;900&display=swap');`
+- **CSS Rule:** `font-family: 'Albert Sans', sans-serif;`
+## Schibsted Grotesk (شيبستيد جروتيسك) — `schibsted-grotesk`
+- **Family:** `Schibsted Grotesk` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 400, 500, 600, 700, 800, 900
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800;900&display=swap');`
+- **CSS Rule:** `font-family: 'Schibsted Grotesk', sans-serif;`
+## Be Vietnam Pro (بي فيتنام برو) — `be-vietnam-pro`
+- **Family:** `Be Vietnam Pro` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800, 900
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800;900&display=swap');`
+- **CSS Rule:** `font-family: 'Be Vietnam Pro', sans-serif;`
+## Urbanist (أوربانيست) — `urbanist`
+- **Family:** `Urbanist` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 200, 300, 400, 500, 600, 700, 800, 900
+- **Categories:** english, infographic, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Urbanist:wght@200;300;400;500;600;700;800;900&display=swap');`
+- **CSS Rule:** `font-family: 'Urbanist', sans-serif;`
+## Red Hat Display (ريد هات ديسبلاي) — `red-hat-display`
+- **Family:** `Red Hat Display` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800, 900
+- **Categories:** english, infographic, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@300;400;500;600;700;800;900&display=swap');`
+- **CSS Rule:** `font-family: 'Red Hat Display', sans-serif;`
+## Spectral (سبكترال) — `spectral`
+- **Family:** `Spectral` | **Arabic:** No | **Style:** serif | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800
+- **Categories:** english, poetry
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Spectral:wght@300;400;500;600;700;800&display=swap');`
+- **CSS Rule:** `font-family: 'Spectral', serif;`
+## Vollkorn (فولكورن) — `vollkorn`
+- **Family:** `Vollkorn` | **Arabic:** No | **Style:** serif | **License:** OFL
+- **Weights:** 400, 500, 600, 700, 800, 900
+- **Categories:** english, poetry
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Vollkorn:wght@400;500;600;700;800;900&display=swap');`
+- **CSS Rule:** `font-family: 'Vollkorn', serif;`
+## Newsreader (نيوز ريدر) — `newsreader`
+- **Family:** `Newsreader` | **Arabic:** No | **Style:** serif | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800
+- **Categories:** english, poetry
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Newsreader:wght@300;400;500;600;700;800&display=swap');`
+- **CSS Rule:** `font-family: 'Newsreader', serif;`
+## Black Ops One (بلاك أوبس ون) — `black-ops-one`
+- **Family:** `Black Ops One` | **Arabic:** No | **Style:** display | **License:** OFL
+- **Weights:** 400
+- **Categories:** english, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap');`
+- **CSS Rule:** `font-family: 'Black Ops One', sans-serif;`
+## Russo One (روسو ون) — `russo-one`
+- **Family:** `Russo One` | **Arabic:** No | **Style:** display | **License:** OFL
+- **Weights:** 400
+- **Categories:** english, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Russo+One&display=swap');`
+- **CSS Rule:** `font-family: 'Russo One', sans-serif;`
+## Passion One (باشن ون) — `passion-one`
+- **Family:** `Passion One` | **Arabic:** No | **Style:** display | **License:** OFL
+- **Weights:** 400, 700, 900
+- **Categories:** english, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700;900&display=swap');`
+- **CSS Rule:** `font-family: 'Passion One', sans-serif;`
+## Bangers (بانغرز) — `bangers`
+- **Family:** `Bangers` | **Arabic:** No | **Style:** display | **License:** OFL
+- **Weights:** 400
+- **Categories:** english, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Bangers&display=swap');`
+- **CSS Rule:** `font-family: 'Bangers', sans-serif;`
+## Alfa Slab One (ألفا سلاب ون) — `alfa-slab-one`
+- **Family:** `Alfa Slab One` | **Arabic:** No | **Style:** serif | **License:** OFL
+- **Weights:** 400
+- **Categories:** english, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&display=swap');`
+- **CSS Rule:** `font-family: 'Alfa Slab One', serif;`
+## Luckiest Guy (لاكست غاي) — `luckiest-guy`
+- **Family:** `Luckiest Guy` | **Arabic:** No | **Style:** display | **License:** Apache-2.0
+- **Weights:** 400
+- **Categories:** english, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap');`
+- **CSS Rule:** `font-family: 'Luckiest Guy', sans-serif;`
+## Satisfy (ساتيسفاي) — `satisfy`
+- **Family:** `Satisfy` | **Arabic:** No | **Style:** handwriting | **License:** Apache-2.0
+- **Weights:** 400
+- **Categories:** english, poetry, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Satisfy&display=swap');`
+- **CSS Rule:** `font-family: 'Satisfy', sans-serif;`
+## Dancing Script (دانسينغ سكريبت) — `dancing-script`
+- **Family:** `Dancing Script` | **Arabic:** No | **Style:** handwriting | **License:** OFL
+- **Weights:** 400, 500, 600, 700
+- **Categories:** english, poetry, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Dancing Script', sans-serif;`
+## Great Vibes (غريت فايبز) — `great-vibes`
+- **Family:** `Great Vibes` | **Arabic:** No | **Style:** handwriting | **License:** OFL
+- **Weights:** 400
+- **Categories:** english, poetry, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');`
+- **CSS Rule:** `font-family: 'Great Vibes', sans-serif;`
+## Major Mono Display (ميجور مونو ديسبلاي) — `major-mono-display`
+- **Family:** `Major Mono Display` | **Arabic:** No | **Style:** mono | **License:** OFL
+- **Weights:** 400
+- **Categories:** english, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Major+Mono+Display&display=swap');`
+- **CSS Rule:** `font-family: 'Major Mono Display', monospace;`
+## Syne Mono (ساين مونو) — `syne-mono`
+- **Family:** `Syne Mono` | **Arabic:** No | **Style:** mono | **License:** OFL
+- **Weights:** 400
+- **Categories:** english, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Syne+Mono&display=swap');`
+- **CSS Rule:** `font-family: 'Syne Mono', monospace;`
+## Overpass Mono (أوفر باس مونو) — `overpass-mono`
+- **Family:** `Overpass Mono` | **Arabic:** No | **Style:** mono | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Overpass+Mono:wght@300;400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Overpass Mono', monospace;`
+## DM Mono (دي إم مونو) — `dm-mono`
+- **Family:** `DM Mono` | **Arabic:** No | **Style:** mono | **License:** OFL
+- **Weights:** 300, 400, 500
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&display=swap');`
+- **CSS Rule:** `font-family: 'DM Mono', monospace;`
+## Azeret Mono (أزيريت مونو) — `azeret-mono`
+- **Family:** `Azeret Mono` | **Arabic:** No | **Style:** mono | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Azeret+Mono:wght@300;400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Azeret Mono', monospace;`
+## STIX Two Text (ستيكس تو تكست) — `stix-two-text`
+- **Family:** `STIX Two Text` | **Arabic:** No | **Style:** serif | **License:** OFL
+- **Weights:** 400, 500, 600, 700
+- **Categories:** english, poetry
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=STIX+Two+Text:wght@400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'STIX Two Text', serif;`
+## Jost (جوست) — `jost`
+- **Family:** `Jost` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800, 900
+- **Categories:** english, infographic, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700;800;900&display=swap');`
+- **CSS Rule:** `font-family: 'Jost', sans-serif;`
+## Assistant (أسيستانت) — `assistant`
+- **Family:** `Assistant` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;500;600;700;800&display=swap');`
+- **CSS Rule:** `font-family: 'Assistant', sans-serif;`
+## Commissioner (كوميشنر) — `commissioner`
+- **Family:** `Commissioner` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Commissioner:wght@300;400;500;600;700;800&display=swap');`
+- **CSS Rule:** `font-family: 'Commissioner', sans-serif;`
+## Epilogue (إبيلوج) — `epilogue`
+- **Family:** `Epilogue` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800, 900
+- **Categories:** english, infographic, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Epilogue:wght@300;400;500;600;700;800;900&display=swap');`
+- **CSS Rule:** `font-family: 'Epilogue', sans-serif;`
+## Chivo (شيفو) — `chivo`
+- **Family:** `Chivo` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800, 900
+- **Categories:** english, infographic, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Chivo:wght@300;400;500;600;700;800;900&display=swap');`
+- **CSS Rule:** `font-family: 'Chivo', sans-serif;`
+## Rubik Mono One (روبيك مونو ون) — `rubik-mono-one`
+- **Family:** `Rubik Mono One` | **Arabic:** No | **Style:** display | **License:** OFL
+- **Weights:** 400
+- **Categories:** english, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Rubik+Mono+One&display=swap');`
+- **CSS Rule:** `font-family: 'Rubik Mono One', sans-serif;`
+## Syncopate (سايكيدليك سينك) — `righteous-2`
+- **Family:** `Syncopate` | **Arabic:** No | **Style:** display | **License:** OFL
+- **Weights:** 400, 700
+- **Categories:** english, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&display=swap');`
+- **CSS Rule:** `font-family: 'Syncopate', sans-serif;`
+## Michroma (مايكروما) — `michroma`
+- **Family:** `Michroma` | **Arabic:** No | **Style:** display | **License:** OFL
+- **Weights:** 400
+- **Categories:** english, posters, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Michroma&display=swap');`
+- **CSS Rule:** `font-family: 'Michroma', sans-serif;`
+## Philosopher (فيلوسوفر) — `philosopher`
+- **Family:** `Philosopher` | **Arabic:** No | **Style:** serif | **License:** OFL
+- **Weights:** 400, 700
+- **Categories:** english, poetry
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Philosopher:wght@400;700&display=swap');`
+- **CSS Rule:** `font-family: 'Philosopher', serif;`
+## Prata (براتا) — `prata`
+- **Family:** `Prata` | **Arabic:** No | **Style:** serif | **License:** OFL
+- **Weights:** 400
+- **Categories:** english, poetry, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Prata&display=swap');`
+- **CSS Rule:** `font-family: 'Prata', serif;`
+## Cardo (كاردو) — `cardo`
+- **Family:** `Cardo` | **Arabic:** No | **Style:** serif | **License:** OFL
+- **Weights:** 400, 700
+- **Categories:** english, poetry
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Cardo:wght@400;700&display=swap');`
+- **CSS Rule:** `font-family: 'Cardo', serif;`
+## Alegreya (أليغريا) — `alegreya`
+- **Family:** `Alegreya` | **Arabic:** No | **Style:** serif | **License:** OFL
+- **Weights:** 400, 500, 600, 700, 800, 900
+- **Categories:** english, poetry
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Alegreya:wght@400;500;600;700;800;900&display=swap');`
+- **CSS Rule:** `font-family: 'Alegreya', serif;`
+## Cormorant (كورمورانت) — `cormorant`
+- **Family:** `Cormorant` | **Arabic:** No | **Style:** serif | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700
+- **Categories:** english, poetry, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Cormorant:wght@300;400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Cormorant', serif;`
+## Zen Dots (زين دوتس) — `zen-dots`
+- **Family:** `Zen Dots` | **Arabic:** No | **Style:** display | **License:** OFL
+- **Weights:** 400
+- **Categories:** english, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Zen+Dots&display=swap');`
+- **CSS Rule:** `font-family: 'Zen Dots', sans-serif;`
+## Monoton (مونوتون) — `monoton`
+- **Family:** `Monoton` | **Arabic:** No | **Style:** display | **License:** OFL
+- **Weights:** 400
+- **Categories:** english, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Monoton&display=swap');`
+- **CSS Rule:** `font-family: 'Monoton', sans-serif;`
+## VT323 (في تي ٣٢٣) — `vt323`
+- **Family:** `VT323` | **Arabic:** No | **Style:** mono | **License:** OFL
+- **Weights:** 400
+- **Categories:** english, posters, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');`
+- **CSS Rule:** `font-family: 'VT323', monospace;`
+## Teko (تيكو) — `teko`
+- **Family:** `Teko` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700
+- **Categories:** english, posters, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Teko:wght@300;400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Teko', sans-serif;`
+## Dosis (دوزيس) — `plus-jakarta-2`
+- **Family:** `Dosis` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Dosis:wght@300;400;500;600;700;800&display=swap');`
+- **CSS Rule:** `font-family: 'Dosis', sans-serif;`
+## Varela Round (فاريلا راوند) — `varela-round`
+- **Family:** `Varela Round` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 400
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Varela+Round&display=swap');`
+- **CSS Rule:** `font-family: 'Varela Round', sans-serif;`
+## Archivo Narrow (أرشيفو نارو) — `archivo-narrow`
+- **Family:** `Archivo Narrow` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 400, 500, 600, 700
+- **Categories:** english, infographic, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Archivo Narrow', sans-serif;`
+## IBM Plex Sans (آي بي إم بلكس سانس) — `ibm-plex-sans`
+- **Family:** `IBM Plex Sans` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'IBM Plex Sans', sans-serif;`
+## IBM Plex Serif (آي بي إم بلكس سيريف) — `ibm-plex-serif`
+- **Family:** `IBM Plex Serif` | **Arabic:** No | **Style:** serif | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700
+- **Categories:** english, poetry
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@300;400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'IBM Plex Serif', serif;`
+## Noto Sans (نوتو سانس) — `noto-sans`
+- **Family:** `Noto Sans` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@300;400;500;600;700;800&display=swap');`
+- **CSS Rule:** `font-family: 'Noto Sans', sans-serif;`
+## Noto Serif (نوتو سيريف) — `noto-serif`
+- **Family:** `Noto Serif` | **Arabic:** No | **Style:** serif | **License:** OFL
+- **Weights:** 400, 500, 600, 700
+- **Categories:** english, poetry
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Noto Serif', serif;`
+## Kalam (كلام) — `syne-tactile`
+- **Family:** `Kalam` | **Arabic:** No | **Style:** handwriting | **License:** OFL
+- **Weights:** 300, 400, 700
+- **Categories:** english, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&display=swap');`
+- **CSS Rule:** `font-family: 'Kalam', sans-serif;`
+## Indie Flower (إندي فلاور) — `indie-flower`
+- **Family:** `Indie Flower` | **Arabic:** No | **Style:** handwriting | **License:** OFL
+- **Weights:** 400
+- **Categories:** english, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap');`
+- **CSS Rule:** `font-family: 'Indie Flower', sans-serif;`
+## Amatic SC (أماتيك إس سي) — `amatic-sc`
+- **Family:** `Amatic SC` | **Arabic:** No | **Style:** handwriting | **License:** OFL
+- **Weights:** 400, 700
+- **Categories:** english, posters, poetry
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&display=swap');`
+- **CSS Rule:** `font-family: 'Amatic SC', sans-serif;`
+## Fugaz One (فوغاز ون) — `fugaz-one`
+- **Family:** `Fugaz One` | **Arabic:** No | **Style:** display | **License:** OFL
+- **Weights:** 400
+- **Categories:** english, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Fugaz+One&display=swap');`
+- **CSS Rule:** `font-family: 'Fugaz One', sans-serif;`
+## Staatliches (شتاتليخس) — `staatliches`
+- **Family:** `Staatliches` | **Arabic:** No | **Style:** display | **License:** OFL
+- **Weights:** 400
+- **Categories:** english, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Staatliches&display=swap');`
+- **CSS Rule:** `font-family: 'Staatliches', sans-serif;`
+## Ultra (ألترا) — `ultra`
+- **Family:** `Ultra` | **Arabic:** No | **Style:** serif | **License:** Apache-2.0
+- **Weights:** 400
+- **Categories:** english, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Ultra&display=swap');`
+- **CSS Rule:** `font-family: 'Ultra', serif;`
+## Signika (سبكترا بلس) — `righteous-alt`
+- **Family:** `Signika` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Signika:wght@300;400;500;600;700&display=swap');`
+- **CSS Rule:** `font-family: 'Signika', sans-serif;`
+## Catamaran (كاتاماران) — `catamaran`
+- **Family:** `Catamaran` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800, 900
+- **Categories:** english, infographic
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Catamaran:wght@300;400;500;600;700;800;900&display=swap');`
+- **CSS Rule:** `font-family: 'Catamaran', sans-serif;`
+## Prompt (برومبت) — `prompt`
+- **Family:** `Prompt` | **Arabic:** No | **Style:** sans | **License:** OFL
+- **Weights:** 300, 400, 500, 600, 700, 800, 900
+- **Categories:** english, infographic, posters
+- **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700;800;900&display=swap');`
+- **CSS Rule:** `font-family: 'Prompt', sans-serif;`

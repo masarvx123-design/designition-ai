@@ -1,8 +1,8 @@
 {
-  "name": "saff-ai",
-  "version": "1.0.0",
+  "name": "khatt-ai",
+  "version": "2.0.0",
   "private": false,
-  "description": "صَفّ AI (Saff AI) — Open-source Arabic & English Font Library (125+ fonts) built for humans and AI agents (Antigravity, Claude, ChatGPT, Cursor, Copilot).",
+  "description": "خَطّ AI (Khatt AI) — Open-source Arabic & English Font Library (125+ fonts) & 100+ Writing Motion / Match-Cut Video Studio built for humans and AI agents (Antigravity, Claude, ChatGPT, Cursor, Copilot).",
   "type": "module",
   "scripts": {
     "dev": "vite",

@@ -1,0 +1,7 @@
+# Saff AI Font Library Rules (Cursor / Windsurf)
+When selecting fonts for Arabic or bilingual UIs:
+- Query `public/api/fonts.json` or `public/llms.txt` (or use the `saff-ai` MCP server).
+- Use `IBM Plex Sans Arabic` or `Alexandria` for modern SaaS & infographics.
+- Use `Amiri` or `El Messiri` for poetry, editorial, and literary layouts.
+- Use `Lalezar`, `Rakkas`, or `Bebas Neue` for bold posters and thumbnails.
+- Never apply `letter-spacing` to Arabic text.

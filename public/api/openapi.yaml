@@ -1,0 +1,24 @@
+openapi: 3.1.0
+info:
+  title: Khatt AI Font & Motion API (خَطّ AI)
+  version: 2.0.0
+  description: >
+    Query 190+ curated Arabic and English fonts and 115+ writing motion / match-cut video effects.
+servers:
+  - url: https://masarvx123-design.github.io/khatt-ai
+    description: Khatt AI GitHub Pages deployment
+paths:
+  /api/fonts.json:
+    get:
+      operationId: getAllFonts
+      summary: Get the complete catalog of 190+ Arabic & English fonts
+      responses:
+        "200":
+          description: Full JSON catalog of fonts
+  /api/effects.json:
+    get:
+      operationId: getMotionEffects
+      summary: Get all 115+ Writing Motion & Match Cut video effects
+      responses:
+        "200":
+          description: Full JSON catalog of motion effects
