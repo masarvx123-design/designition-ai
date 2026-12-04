@@ -189,7 +189,11 @@ export function Blender3DConverter({
     const scene = sceneRef.current;
     if (!scene) return;
 
-    const applyShapes = (shapes: THREE.Shape[] | ColoredShape[], flipY: boolean) => {
+    const applyShapes = (
+      shapes: THREE.Shape[] | ColoredShape[],
+      flipY: boolean,
+      texDims?: { w: number; h: number }
+    ) => {
       if (cancelled || !sceneRef.current) return;
       if (currentGroupRef.current) {
         sceneRef.current.remove(currentGroupRef.current);
@@ -213,6 +217,8 @@ export function Blender3DConverter({
           emissiveIntensity: activeMat.emissiveIntensity,
           preserveColors,
           textureDataUrl: mode === 'image' ? imageDataUrl : undefined,
+          textureWidth: texDims?.w,
+          textureHeight: texDims?.h,
         },
         flipY
       );
@@ -231,8 +237,8 @@ export function Blender3DConverter({
     } else if (mode === 'svg') {
       applyShapes(svgTo3DColoredShapes(svgCode), true);
     } else if (mode === 'image' && imageDataUrl) {
-      imageTo3DShapes(imageDataUrl, imgThreshold, imgInvert).then((shapes) => {
-        applyShapes(shapes, false);
+      imageTo3DShapes(imageDataUrl, imgThreshold, imgInvert).then((res) => {
+        applyShapes(res.shapes, false, { w: res.imageWidth, h: res.imageHeight });
       });
     }
 

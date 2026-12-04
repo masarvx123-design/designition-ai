@@ -9,6 +9,12 @@ export interface ColoredShape {
   color?: string;
 }
 
+export interface Image3DResult {
+  shapes: ColoredShape[];
+  imageWidth: number;
+  imageHeight: number;
+}
+
 export interface Mesh3DOptions {
   depth: number;
   bevelThickness: number;
@@ -21,6 +27,8 @@ export interface Mesh3DOptions {
   emissiveIntensity?: number;
   preserveColors?: boolean;
   textureDataUrl?: string;
+  textureWidth?: number;
+  textureHeight?: number;
 }
 
 export const BUILTIN_SVG_LOGOS: { id: string; nameAr: string; svg: string }[] = [
@@ -274,7 +282,7 @@ export async function imageTo3DShapes(
   dataUrl: string,
   threshold = 140,
   invert = false
-): Promise<THREE.Shape[]> {
+): Promise<Image3DResult> {
   const img = await new Promise<HTMLImageElement>((resolve, reject) => {
     const el = new Image();
     el.onload = () => resolve(el);
@@ -291,7 +299,7 @@ export async function imageTo3DShapes(
   canvas.width = w;
   canvas.height = h;
   const ctx = canvas.getContext('2d');
-  if (!ctx) return [];
+  if (!ctx) return { shapes: [], imageWidth: w, imageHeight: h };
 
   ctx.clearRect(0, 0, w, h);
   ctx.drawImage(img, 0, 0, w, h);
@@ -330,7 +338,30 @@ export async function imageTo3DShapes(
   const rawContours = traceBinaryContours(grid, w, h);
   rawContours.sort((a, b) => Math.abs(polygonArea(b)) - Math.abs(polygonArea(a)));
 
-  const shapes: THREE.Shape[] = [];
+  // Sample average edge/fill color for each contour so extruded side walls match the logo!
+  const sampleContourHex = (poly: [number, number][]): string => {
+    let rSum = 0;
+    let gSum = 0;
+    let bSum = 0;
+    let count = 0;
+    const step = Math.max(1, Math.floor(poly.length / 24));
+    for (let k = 0; k < poly.length; k += step) {
+      const px = Math.min(w - 1, Math.max(0, Math.round(poly[k][0])));
+      const py = Math.min(h - 1, Math.max(0, Math.round(-poly[k][1])));
+      const idx = (py * w + px) * 4;
+      if (imgData[idx + 3] > 80) {
+        rSum += imgData[idx];
+        gSum += imgData[idx + 1];
+        bSum += imgData[idx + 2];
+        count++;
+      }
+    }
+    if (count === 0) return '#1E293B';
+    const toHex = (n: number) => Math.round(n / count).toString(16).padStart(2, '0');
+    return `#${toHex(rSum)}${toHex(gSum)}${toHex(bSum)}`;
+  };
+
+  const shapes: ColoredShape[] = [];
   const outerPolys: { poly: [number, number][]; shape: THREE.Shape }[] = [];
 
   for (const poly of rawContours) {
@@ -352,12 +383,12 @@ export async function imageTo3DShapes(
       shape.moveTo(poly[0][0], poly[0][1]);
       for (let i = 1; i < poly.length; i++) shape.lineTo(poly[i][0], poly[i][1]);
       shape.closePath();
-      shapes.push(shape);
+      shapes.push({ shape, color: sampleContourHex(poly) });
       outerPolys.push({ poly, shape });
     }
   }
 
-  return shapes;
+  return { shapes, imageWidth: w, imageHeight: h };
 }
 
 export function svgTo3DColoredShapes(svgMarkup: string): ColoredShape[] {
@@ -437,7 +468,14 @@ export function build3DMeshGroup(
 
     let mat: THREE.Material | THREE.Material[] = defaultMaterial;
     if (texturedFrontMat) {
-      mat = [texturedFrontMat, defaultMaterial];
+      const sideMat = color
+        ? new THREE.MeshStandardMaterial({
+            color: new THREE.Color(color),
+            metalness: opts.metalness,
+            roughness: opts.roughness,
+          })
+        : defaultMaterial;
+      mat = [texturedFrontMat, sideMat];
     } else if (opts.preserveColors && color) {
       mat = new THREE.MeshStandardMaterial({
         color: new THREE.Color(color),
@@ -467,9 +505,12 @@ export function build3DMeshGroup(
     const pos = m.geometry.attributes.position;
     if (texturedFrontMat && pos && m.geometry.attributes.uv) {
       const uv = m.geometry.attributes.uv;
+      const texW = opts.textureWidth || Math.max(1e-5, size.x);
+      const texH = opts.textureHeight || Math.max(1e-5, size.y);
       for (let k = 0; k < pos.count; k++) {
-        const u = (pos.getX(k) - box.min.x) / Math.max(1e-5, size.x);
-        const v = (pos.getY(k) - box.min.y) / Math.max(1e-5, size.y);
+        // Exact pixel-space UV mapping: x in [0..texW], y in [-texH..0]
+        const u = opts.textureWidth ? pos.getX(k) / texW : (pos.getX(k) - box.min.x) / Math.max(1e-5, size.x);
+        const v = opts.textureHeight ? 1 + pos.getY(k) / texH : (pos.getY(k) - box.min.y) / Math.max(1e-5, size.y);
         uv.setXY(k, u, v);
       }
       uv.needsUpdate = true;
