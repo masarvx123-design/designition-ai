@@ -1,5 +1,5 @@
 {
-  "total": 150,
+  "total": 200,
   "stickers": [
     {
       "id": "arr-curved-hand",
@@ -2102,6 +2102,706 @@
       ],
       "viewBox": "0 0 64 64",
       "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M24 40L48 16L54 22L30 46L14 50L18 34L24 40Z\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></svg>"
+    },
+    {
+      "id": "soc-youtube-frame",
+      "nameAr": "مشغل فيديو يوتيوب",
+      "nameEn": "YouTube Video Frame",
+      "category": "social",
+      "tags": [
+        "youtube",
+        "video",
+        "creator",
+        "يوتيوب"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"14\" width=\"52\" height=\"36\" rx=\"10\" stroke=\"currentColor\" stroke-width=\"3.8\"/><path d=\"M26 23L42 32L26 41V23Z\" fill=\"currentColor\"/></svg>"
+    },
+    {
+      "id": "soc-insta-cam",
+      "nameAr": "كاميرا ريلز وإنستغرام",
+      "nameEn": "Reels Camera Lens",
+      "category": "social",
+      "tags": [
+        "instagram",
+        "reels",
+        "camera",
+        "انستغرام"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"10\" width=\"44\" height=\"44\" rx=\"12\" stroke=\"currentColor\" stroke-width=\"3.8\"/><circle cx=\"32\" cy=\"32\" r=\"10\" stroke=\"currentColor\" stroke-width=\"3.8\"/><circle cx=\"45\" cy=\"19\" r=\"3\" fill=\"currentColor\"/></svg>"
+    },
+    {
+      "id": "soc-tiktok-note",
+      "nameAr": "نغمة شورتس وتيك توك",
+      "nameEn": "Short Video Music Note",
+      "category": "social",
+      "tags": [
+        "tiktok",
+        "shorts",
+        "music",
+        "تيك توك"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M36 10V40A10 10 0 1 1 26 30M36 10C38 18 44 22 52 23\" stroke=\"currentColor\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+    },
+    {
+      "id": "soc-whatsapp-chat",
+      "nameAr": "فقاعة تواصل واتساب",
+      "nameEn": "Messaging Phone Bubble",
+      "category": "social",
+      "tags": [
+        "whatsapp",
+        "chat",
+        "dm",
+        "واتساب"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M32 10A22 22 0 0 1 54 32A22 22 0 0 1 20 50L10 54L14 44A22 22 0 0 1 32 10Z\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M24 25C25 32 32 39 39 40L42 36L37 33M24 25L28 22L31 27\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+    },
+    {
+      "id": "soc-podcast-rss",
+      "nameAr": "إشارة بودكاست RSS",
+      "nameEn": "Podcast Broadcast Waves",
+      "category": "social",
+      "tags": [
+        "podcast",
+        "rss",
+        "radio",
+        "بودكاست"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"16\" cy=\"48\" r=\"5\" fill=\"currentColor\"/><path d=\"M12 32A20 20 0 0 1 32 52M12 16A36 36 0 0 1 48 52\" stroke=\"currentColor\" stroke-width=\"4.5\" stroke-linecap=\"round\"/></svg>"
+    },
+    {
+      "id": "soc-subscribe-plus",
+      "nameAr": "زر متابعة وإضافة +",
+      "nameEn": "Follow User Plus",
+      "category": "social",
+      "tags": [
+        "follow",
+        "subscribe",
+        "user",
+        "متابعة"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"26\" cy=\"22\" r=\"10\" stroke=\"currentColor\" stroke-width=\"3.5\"/><path d=\"M10 52C10 42 17 36 26 36C31 36 35 38 38 41M48 24V38M41 31H55\" stroke=\"currentColor\" stroke-width=\"3.8\" stroke-linecap=\"round\"/></svg>"
+    },
+    {
+      "id": "soc-repost-loop",
+      "nameAr": "أسهم إعادة النشر",
+      "nameEn": "Repost Retweet Loop",
+      "category": "social",
+      "tags": [
+        "repost",
+        "retweet",
+        "share",
+        "إعادة"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M14 26V18H46M40 12L46 18L40 24M50 38V46H18M24 40L18 46L24 52\" stroke=\"currentColor\" stroke-width=\"3.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+    },
+    {
+      "id": "soc-comment-dots",
+      "nameAr": "تعليق بثلاث نقاط",
+      "nameEn": "Comment Dots Bubble",
+      "category": "social",
+      "tags": [
+        "comment",
+        "reply",
+        "chat",
+        "تعليق"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"8\" y=\"12\" width=\"48\" height=\"34\" rx=\"10\" stroke=\"currentColor\" stroke-width=\"3.5\"/><path d=\"M22 46L14 54V44\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><circle cx=\"22\" cy=\"29\" r=\"3\" fill=\"currentColor\"/><circle cx=\"32\" cy=\"29\" r=\"3\" fill=\"currentColor\"/><circle cx=\"42\" cy=\"29\" r=\"3\" fill=\"currentColor\"/></svg>"
+    },
+    {
+      "id": "soc-mention-at",
+      "nameAr": "علامة المنشن @",
+      "nameEn": "Mention At Symbol",
+      "category": "social",
+      "tags": [
+        "mention",
+        "at",
+        "tag",
+        "منشن"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"32\" cy=\"32\" r=\"9\" stroke=\"currentColor\" stroke-width=\"3.8\"/><path d=\"M41 23V35C41 39 44 41 47 41C51 41 54 37 54 31C54 19 44 10 32 10C19.8 10 10 19.8 10 32C10 44.2 19.8 54 32 54C37 54 42 52 46 49\" stroke=\"currentColor\" stroke-width=\"3.8\" stroke-linecap=\"round\"/></svg>"
+    },
+    {
+      "id": "soc-hashtag-bold",
+      "nameAr": "وسم هاشتاق #",
+      "nameEn": "Bold Hashtag Sign",
+      "category": "social",
+      "tags": [
+        "hashtag",
+        "trend",
+        "tag",
+        "هاشتاق"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 24H54M10 40H52M26 10L20 54M44 10L38 54\" stroke=\"currentColor\" stroke-width=\"4.5\" stroke-linecap=\"round\"/></svg>"
+    },
+    {
+      "id": "soc-camcorder-live",
+      "nameAr": "كاميرا تصوير ستوري",
+      "nameEn": "Story Camcorder Icon",
+      "category": "social",
+      "tags": [
+        "video",
+        "camcorder",
+        "live",
+        "تصوير"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"8\" y=\"18\" width=\"34\" height=\"28\" rx=\"5\" stroke=\"currentColor\" stroke-width=\"3.5\"/><path d=\"M42 27L56 19V45L42 37V27Z\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></svg>"
+    },
+    {
+      "id": "soc-thumbtack-pin",
+      "nameAr": "دبوس تثبيت المنشور",
+      "nameEn": "Pin Post Thumbtack",
+      "category": "social",
+      "tags": [
+        "pin",
+        "sticky",
+        "top",
+        "تثبيت"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M22 12H42L38 28L46 36H18L26 28L22 12Z\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M32 36V54\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>"
+    },
+    {
+      "id": "soc-poll-bars",
+      "nameAr": "استطلاع رأي تفاعلي",
+      "nameEn": "Interactive Poll Bars",
+      "category": "social",
+      "tags": [
+        "poll",
+        "vote",
+        "story",
+        "تصويت"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"12\" width=\"44\" height=\"12\" rx=\"4\" stroke=\"currentColor\" stroke-width=\"3\"/><rect x=\"10\" y=\"12\" width=\"32\" height=\"12\" rx=\"4\" fill=\"currentColor\"/><rect x=\"10\" y=\"32\" width=\"44\" height=\"12\" rx=\"4\" stroke=\"currentColor\" stroke-width=\"3\"/><rect x=\"10\" y=\"32\" width=\"18\" height=\"12\" rx=\"4\" fill=\"currentColor\"/></svg>"
+    },
+    {
+      "id": "soc-dm-envelope",
+      "nameAr": "رسالة خاص DM سريعة",
+      "nameEn": "Direct Message Envelope",
+      "category": "social",
+      "tags": [
+        "dm",
+        "mail",
+        "message",
+        "رسالة"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"8\" y=\"14\" width=\"48\" height=\"36\" rx=\"5\" stroke=\"currentColor\" stroke-width=\"3.5\"/><path d=\"M10 17L32 35L54 17\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></svg>"
+    },
+    {
+      "id": "soc-link-bio",
+      "nameAr": "شجرة روابط البايو",
+      "nameEn": "Link In Bio Tree",
+      "category": "social",
+      "tags": [
+        "bio",
+        "links",
+        "tree",
+        "روابط"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M32 10V54M32 28L16 14M32 28L48 14M32 42L16 34M32 42L48 34\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>"
+    },
+    {
+      "id": "soc-story-ring",
+      "nameAr": "حلقة ستوري نشطة",
+      "nameEn": "Active Story Ring",
+      "category": "social",
+      "tags": [
+        "story",
+        "avatar",
+        "ring",
+        "ستوري"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"32\" cy=\"32\" r=\"24\" stroke=\"currentColor\" stroke-width=\"3.8\" stroke-dasharray=\"10 4\"/><circle cx=\"32\" cy=\"27\" r=\"7\" stroke=\"currentColor\" stroke-width=\"3.2\"/><path d=\"M20 46C22 40 27 38 32 38C37 38 42 40 44 46\" stroke=\"currentColor\" stroke-width=\"3.2\" stroke-linecap=\"round\"/></svg>"
+    },
+    {
+      "id": "soc-github-branch",
+      "nameAr": "تفرع مستودع برمجي",
+      "nameEn": "Git Repo Branch",
+      "category": "social",
+      "tags": [
+        "git",
+        "github",
+        "branch",
+        "مستودع"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"20\" cy=\"14\" r=\"6\" stroke=\"currentColor\" stroke-width=\"3.5\"/><circle cx=\"20\" cy=\"50\" r=\"6\" stroke=\"currentColor\" stroke-width=\"3.5\"/><circle cx=\"46\" cy=\"22\" r=\"6\" stroke=\"currentColor\" stroke-width=\"3.5\"/><path d=\"M20 20V44M20 36C20 28 46 34 46 28\" stroke=\"currentColor\" stroke-width=\"3.5\"/></svg>"
+    },
+    {
+      "id": "soc-thumbs-down",
+      "nameAr": "عدم إعجاب أو تحذير",
+      "nameEn": "Thumbs Down Dislike",
+      "category": "social",
+      "tags": [
+        "dislike",
+        "no",
+        "avoid",
+        "تحذير"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M46 36H54V12H46V36ZM46 36L36 52C33 52 31 50 31 46V40H16C13 40 11 37 12 34L16 16C17 13.5 19 12 22 12H46\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></svg>"
+    },
+    {
+      "id": "soc-community-users",
+      "nameAr": "مجموعة مجتمع ومتابعين",
+      "nameEn": "Community Group Users",
+      "category": "social",
+      "tags": [
+        "community",
+        "team",
+        "group",
+        "مجتمع"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"24\" cy=\"22\" r=\"8\" stroke=\"currentColor\" stroke-width=\"3.5\"/><circle cx=\"44\" cy=\"24\" r=\"6\" stroke=\"currentColor\" stroke-width=\"3.2\"/><path d=\"M8 50C8 41 15 36 24 36C33 36 40 41 40 50M42 36C49 36 56 40 56 48\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linecap=\"round\"/></svg>"
+    },
+    {
+      "id": "soc-subtitles-cc",
+      "nameAr": "زر الترجمة والكابشن CC",
+      "nameEn": "Closed Captions CC",
+      "category": "social",
+      "tags": [
+        "captions",
+        "cc",
+        "subtitles",
+        "كابشن"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"8\" y=\"16\" width=\"48\" height=\"32\" rx=\"6\" stroke=\"currentColor\" stroke-width=\"3.5\"/><path d=\"M27 27C23 24 17 26 17 32C17 38 23 40 27 37M47 27C43 24 37 26 37 32C37 38 43 40 47 37\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linecap=\"round\"/></svg>"
+    },
+    {
+      "id": "soc-swipe-up",
+      "nameAr": "أيقونة اسحب للأعلى",
+      "nameEn": "Swipe Up Gesture",
+      "category": "social",
+      "tags": [
+        "swipe",
+        "up",
+        "story",
+        "اسحب"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M18 32L32 18L46 32M18 46L32 32L46 46\" stroke=\"currentColor\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+    },
+    {
+      "id": "soc-screen-record",
+      "nameAr": "تسجيل شاشة REC",
+      "nameEn": "Screen Record Dot",
+      "category": "social",
+      "tags": [
+        "record",
+        "rec",
+        "capture",
+        "تسجيل"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"32\" cy=\"32\" r=\"22\" stroke=\"currentColor\" stroke-width=\"3.5\"/><circle cx=\"32\" cy=\"32\" r=\"11\" fill=\"currentColor\"/></svg>"
+    },
+    {
+      "id": "soc-volume-mute",
+      "nameAr": "كتم الصوت Mute",
+      "nameEn": "Audio Mute Speaker",
+      "category": "social",
+      "tags": [
+        "mute",
+        "silent",
+        "audio",
+        "كتم"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M10 25H20L34 14V50L20 39H10V25Z\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M43 25L55 39M55 25L43 39\" stroke=\"currentColor\" stroke-width=\"3.8\" stroke-linecap=\"round\"/></svg>"
+    },
+    {
+      "id": "soc-volume-high",
+      "nameAr": "مكبر صوت مرتفع",
+      "nameEn": "High Volume Speaker",
+      "category": "social",
+      "tags": [
+        "sound",
+        "speaker",
+        "loud",
+        "صوت"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M10 25H20L34 14V50L20 39H10V25Z\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M42 24A12 12 0 0 1 42 40M49 17A22 22 0 0 1 49 47\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linecap=\"round\"/></svg>"
+    },
+    {
+      "id": "soc-trending-fire",
+      "nameAr": "صعود ترند فيروسي",
+      "nameEn": "Viral Trend Spark",
+      "category": "social",
+      "tags": [
+        "viral",
+        "boost",
+        "algorithm",
+        "ترند"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M8 46L24 30L34 38L54 14\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M42 14H54V26\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"24\" cy=\"30\" r=\"4\" fill=\"currentColor\"/><circle cx=\"34\" cy=\"38\" r=\"4\" fill=\"currentColor\"/></svg>"
+    },
+    {
+      "id": "com-shopping-cart",
+      "nameAr": "عربة تسوق إلكتروني",
+      "nameEn": "E-Commerce Cart",
+      "category": "commerce",
+      "tags": [
+        "cart",
+        "shop",
+        "buy",
+        "عربة"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M8 12H16L22 40H48L54 20H18\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"24\" cy=\"50\" r=\"4\" fill=\"currentColor\"/><circle cx=\"46\" cy=\"50\" r=\"4\" fill=\"currentColor\"/></svg>"
+    },
+    {
+      "id": "com-shopping-bag",
+      "nameAr": "حقيبة تسوق فاخرة",
+      "nameEn": "Retail Shopping Bag",
+      "category": "commerce",
+      "tags": [
+        "bag",
+        "store",
+        "fashion",
+        "حقيبة"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M14 22H50L54 54H10L14 22Z\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M22 22V18A10 10 0 0 1 42 18V22\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linecap=\"round\"/></svg>"
+    },
+    {
+      "id": "com-credit-card",
+      "nameAr": "بطاقة دفع بنكية",
+      "nameEn": "Credit Payment Card",
+      "category": "commerce",
+      "tags": [
+        "card",
+        "visa",
+        "pay",
+        "بطاقة"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"8\" y=\"16\" width=\"48\" height=\"32\" rx=\"5\" stroke=\"currentColor\" stroke-width=\"3.5\"/><path d=\"M8 26H56M16 38H28\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linecap=\"round\"/></svg>"
+    },
+    {
+      "id": "com-cash-bill",
+      "nameAr": "ورقة نقدية وأرباح",
+      "nameEn": "Cash Banknote Bill",
+      "category": "commerce",
+      "tags": [
+        "cash",
+        "money",
+        "profit",
+        "نقود"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"8\" y=\"16\" width=\"48\" height=\"32\" rx=\"4\" stroke=\"currentColor\" stroke-width=\"3.5\"/><circle cx=\"32\" cy=\"32\" r=\"7\" stroke=\"currentColor\" stroke-width=\"3.2\"/><path d=\"M15 24V28M49 36V40\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>"
+    },
+    {
+      "id": "com-wallet",
+      "nameAr": "محفظة مالية رقمية",
+      "nameEn": "Digital Wallet",
+      "category": "commerce",
+      "tags": [
+        "wallet",
+        "balance",
+        "crypto",
+        "محفظة"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"16\" width=\"44\" height=\"34\" rx=\"5\" stroke=\"currentColor\" stroke-width=\"3.5\"/><path d=\"M40 28H54V38H40A5 5 0 0 1 40 28Z\" stroke=\"currentColor\" stroke-width=\"3.2\"/><circle cx=\"42\" cy=\"33\" r=\"2\" fill=\"currentColor\"/></svg>"
+    },
+    {
+      "id": "com-receipt-bill",
+      "nameAr": "فاتورة شراء مسننة",
+      "nameEn": "Itemized Receipt Bill",
+      "category": "commerce",
+      "tags": [
+        "receipt",
+        "invoice",
+        "bill",
+        "فاتورة"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M16 10H48V54L42 49L36 54L32 49L28 54L22 49L16 54V10Z\" stroke=\"currentColor\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><path d=\"M24 22H40M24 30H40M24 38H34\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>"
+    },
+    {
+      "id": "com-barcode",
+      "nameAr": "باركود المنتج التجاري",
+      "nameEn": "Product Barcode Scan",
+      "category": "commerce",
+      "tags": [
+        "barcode",
+        "sku",
+        "product",
+        "باركود"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M10 16V48M18 16V48M24 16V48M32 16V48M38 16V48M46 16V48M54 16V48\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>"
+    },
+    {
+      "id": "com-delivery-truck",
+      "nameAr": "شاحنة توصيل سريع",
+      "nameEn": "Express Delivery Truck",
+      "category": "commerce",
+      "tags": [
+        "truck",
+        "shipping",
+        "delivery",
+        "توصيل"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"8\" y=\"16\" width=\"30\" height=\"26\" rx=\"2\" stroke=\"currentColor\" stroke-width=\"3.5\"/><path d=\"M38 24H48L56 32V42H38V24Z\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><circle cx=\"20\" cy=\"46\" r=\"5\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"3.5\"/><circle cx=\"46\" cy=\"46\" r=\"5\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"3.5\"/></svg>"
+    },
+    {
+      "id": "com-package-box",
+      "nameAr": "طرد شحن مغلف",
+      "nameEn": "Shipping Package Box",
+      "category": "commerce",
+      "tags": [
+        "box",
+        "parcel",
+        "order",
+        "طرد"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 20L32 10L52 20V44L32 54L12 44V20Z\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M12 20L32 30L52 20M32 30V54M22 15L42 25\" stroke=\"currentColor\" stroke-width=\"3\"/></svg>"
+    },
+    {
+      "id": "com-storefront",
+      "nameAr": "واجهة متجر محلي",
+      "nameEn": "Retail Storefront",
+      "category": "commerce",
+      "tags": [
+        "store",
+        "shop",
+        "boutique",
+        "متجر"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M10 24L14 12H50L54 24C54 27.3 51.3 30 48 30C44.7 30 42 27.3 42 24C42 27.3 39.3 30 36 30C32.7 30 30 27.3 30 24C30 27.3 27.3 30 24 30C20.7 30 18 27.3 18 24C18 27.3 15.3 30 12 30\" stroke=\"currentColor\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><path d=\"M14 30V52H50V30M26 52V38H38V52\" stroke=\"currentColor\" stroke-width=\"3.2\"/></svg>"
+    },
+    {
+      "id": "com-gift-card",
+      "nameAr": "بطاقة إهداء وقسيمة",
+      "nameEn": "Gift Voucher Card",
+      "category": "commerce",
+      "tags": [
+        "voucher",
+        "gift",
+        "card",
+        "قسيمة"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"8\" y=\"16\" width=\"48\" height=\"32\" rx=\"5\" stroke=\"currentColor\" stroke-width=\"3.5\"/><path d=\"M8 32H56M26 16V48\" stroke=\"currentColor\" stroke-width=\"3.2\"/><circle cx=\"22\" cy=\"28\" r=\"3\" stroke=\"currentColor\" stroke-width=\"2.5\"/><circle cx=\"30\" cy=\"28\" r=\"3\" stroke=\"currentColor\" stroke-width=\"2.5\"/></svg>"
+    },
+    {
+      "id": "com-calculator",
+      "nameAr": "آلة حاسبة للتكاليف",
+      "nameEn": "Finance Calculator",
+      "category": "commerce",
+      "tags": [
+        "calc",
+        "budget",
+        "math",
+        "حاسبة"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"14\" y=\"8\" width=\"36\" height=\"48\" rx=\"5\" stroke=\"currentColor\" stroke-width=\"3.5\"/><rect x=\"20\" y=\"14\" width=\"24\" height=\"10\" rx=\"2\" stroke=\"currentColor\" stroke-width=\"2.8\"/><circle cx=\"23\" cy=\"33\" r=\"2.5\" fill=\"currentColor\"/><circle cx=\"32\" cy=\"33\" r=\"2.5\" fill=\"currentColor\"/><circle cx=\"41\" cy=\"33\" r=\"2.5\" fill=\"currentColor\"/><circle cx=\"23\" cy=\"43\" r=\"2.5\" fill=\"currentColor\"/><circle cx=\"32\" cy=\"43\" r=\"2.5\" fill=\"currentColor\"/><circle cx=\"41\" cy=\"43\" r=\"2.5\" fill=\"currentColor\"/></svg>"
+    },
+    {
+      "id": "com-briefcase",
+      "nameAr": "حقيبة أعمال وصفقات",
+      "nameEn": "Business Briefcase",
+      "category": "commerce",
+      "tags": [
+        "business",
+        "work",
+        "b2b",
+        "أعمال"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"20\" width=\"44\" height=\"32\" rx=\"5\" stroke=\"currentColor\" stroke-width=\"3.5\"/><path d=\"M24 20V14C24 12.9 24.9 12 26 12H38C39.1 12 40 12.9 40 14V20M10 34H54\" stroke=\"currentColor\" stroke-width=\"3.5\"/></svg>"
+    },
+    {
+      "id": "com-safe-vault",
+      "nameAr": "خزنة أمان مالية",
+      "nameEn": "Bank Safe Vault",
+      "category": "commerce",
+      "tags": [
+        "vault",
+        "safe",
+        "bank",
+        "خزنة"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"12\" width=\"44\" height=\"40\" rx=\"5\" stroke=\"currentColor\" stroke-width=\"3.5\"/><circle cx=\"32\" cy=\"32\" r=\"10\" stroke=\"currentColor\" stroke-width=\"3.5\"/><path d=\"M32 22V28M32 36V42M22 32H28M36 32H42\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>"
+    },
+    {
+      "id": "com-document-pdf",
+      "nameAr": "مستند عرض سعر PDF",
+      "nameEn": "Proposal Document File",
+      "category": "commerce",
+      "tags": [
+        "doc",
+        "pdf",
+        "contract",
+        "مستند"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M16 10H38L48 20V54H16V10Z\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M38 10V20H48M24 30H40M24 38H40M24 46H34\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>"
+    },
+    {
+      "id": "com-return-box",
+      "nameAr": "استرجاع وضمان المنتج",
+      "nameEn": "Return Guarantee Arrow",
+      "category": "commerce",
+      "tags": [
+        "return",
+        "refund",
+        "guarantee",
+        "استرجاع"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M18 22H42A12 12 0 0 1 42 46H22\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M24 14L15 22L24 30\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+    },
+    {
+      "id": "com-sale-badge",
+      "nameAr": "ملصق خصم % حاد",
+      "nameEn": "Flash Sale Burst",
+      "category": "commerce",
+      "tags": [
+        "sale",
+        "discount",
+        "offer",
+        "خصم"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M32 8L39 14L48 12L51 21L58 26L54 34L58 42L51 47L48 56L39 54L32 58L25 54L16 56L13 47L6 42L10 34L6 26L13 21L16 12L25 14L32 8Z\" stroke=\"currentColor\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><path d=\"M24 40L40 24\" stroke=\"currentColor\" stroke-width=\"3.8\" stroke-linecap=\"round\"/><circle cx=\"25\" cy=\"25\" r=\"3\" fill=\"currentColor\"/><circle cx=\"39\" cy=\"39\" r=\"3\" fill=\"currentColor\"/></svg>"
+    },
+    {
+      "id": "com-bank-building",
+      "nameAr": "مبنى بنك أو مؤسسة",
+      "nameEn": "Bank Institution Building",
+      "category": "commerce",
+      "tags": [
+        "bank",
+        "finance",
+        "columns",
+        "بنك"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M10 24L32 10L54 24H10Z\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M16 24V46M26 24V46M38 24V46M48 24V46M10 52H54\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linecap=\"round\"/></svg>"
+    },
+    {
+      "id": "com-dollar-coin",
+      "nameAr": "عملة دولار ذهبية",
+      "nameEn": "Dollar Currency Coin",
+      "category": "commerce",
+      "tags": [
+        "dollar",
+        "usd",
+        "price",
+        "دولار"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"32\" cy=\"32\" r=\"22\" stroke=\"currentColor\" stroke-width=\"3.5\"/><path d=\"M32 16V48M39 24C39 21 36 19 32 19C28 19 25 21.5 25 24.5C25 28 28 29.5 32 31C36 32.5 39 34 39 37.5C39 41 36 43 32 43C28 43 25 41 25 38\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linecap=\"round\"/></svg>"
+    },
+    {
+      "id": "com-check-shield",
+      "nameAr": "ضمان الجودة الموثق",
+      "nameEn": "Quality Guarantee Shield",
+      "category": "commerce",
+      "tags": [
+        "guarantee",
+        "quality",
+        "trust",
+        "ضمان"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M32 8L50 15V31C50 43 42 51 32 56C22 51 14 43 14 31V15L32 8Z\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"3.5\"/><path d=\"M23 32L29 38L41 25\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+    },
+    {
+      "id": "com-scale-weight",
+      "nameAr": "ثقل ميزان الوزن الصافي",
+      "nameEn": "Product Weight Icon",
+      "category": "commerce",
+      "tags": [
+        "weight",
+        "kg",
+        "shipping",
+        "وزن"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"32\" cy=\"17\" r=\"6\" stroke=\"currentColor\" stroke-width=\"3.5\"/><path d=\"M18 23H46L52 52H12L18 23Z\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/></svg>"
+    },
+    {
+      "id": "com-clipboard-check",
+      "nameAr": "قائمة طلبات مكتملة",
+      "nameEn": "Order Checklist Clipboard",
+      "category": "commerce",
+      "tags": [
+        "checklist",
+        "orders",
+        "tasks",
+        "قائمة"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"14\" y=\"12\" width=\"36\" height=\"44\" rx=\"4\" stroke=\"currentColor\" stroke-width=\"3.5\"/><rect x=\"24\" y=\"8\" width=\"16\" height=\"8\" rx=\"2\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M22 30L27 35L36 25M22 42H40\" stroke=\"currentColor\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+    },
+    {
+      "id": "com-calendar-booking",
+      "nameAr": "تقويم حجز المواعيد",
+      "nameEn": "Booking Schedule Calendar",
+      "category": "commerce",
+      "tags": [
+        "calendar",
+        "booking",
+        "date",
+        "حجز"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"14\" width=\"44\" height=\"40\" rx=\"5\" stroke=\"currentColor\" stroke-width=\"3.5\"/><path d=\"M10 26H54M22 8V18M42 8V18\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><rect x=\"20\" y=\"34\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"currentColor\"/></svg>"
+    },
+    {
+      "id": "com-support-headset",
+      "nameAr": "دعم فني 24/7",
+      "nameEn": "Customer Support Headset",
+      "category": "commerce",
+      "tags": [
+        "support",
+        "help",
+        "service",
+        "دعم"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M14 34V28A18 18 0 0 1 50 28V34\" stroke=\"currentColor\" stroke-width=\"3.5\"/><rect x=\"10\" y=\"32\" width=\"8\" height=\"14\" rx=\"4\" stroke=\"currentColor\" stroke-width=\"3.2\"/><rect x=\"46\" y=\"32\" width=\"8\" height=\"14\" rx=\"4\" stroke=\"currentColor\" stroke-width=\"3.2\"/><path d=\"M50 46C50 51 44 54 34 54\" stroke=\"currentColor\" stroke-width=\"3.2\" stroke-linecap=\"round\"/></svg>"
+    },
+    {
+      "id": "com-handshake-deal",
+      "nameAr": "اتفاق وشراكة تجارية",
+      "nameEn": "Partnership Deal Badge",
+      "category": "commerce",
+      "tags": [
+        "deal",
+        "partner",
+        "contract",
+        "شراكة"
+      ],
+      "viewBox": "0 0 64 64",
+      "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M10 26L22 18L32 26L42 18L54 26L46 42L32 50L18 42L10 26Z\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M24 32L32 38L40 32\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
     }
   ]
 }

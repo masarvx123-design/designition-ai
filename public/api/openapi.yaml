@@ -25,7 +25,7 @@ paths:
   /api/stickers.json:
     get:
       operationId: getVectorStickers
-      summary: Get all 150 unique SVG vector stickers and editing accessories
+      summary: Get all 200 unique SVG vector stickers and editing accessories
       responses:
         "200":
           description: Full JSON catalog of unique SVG stickers

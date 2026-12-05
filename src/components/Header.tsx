@@ -1,4 +1,4 @@
-import { Moon, Sun, Bot, Layers, Sparkles, Video, Box, Smartphone, Monitor, Volume2, LayoutGrid, Image as ImageIcon, Shapes } from 'lucide-react';
+import { Moon, Sun, Bot, Layers, Sparkles, Video, Box, Smartphone, Monitor, Volume2, LayoutGrid, Shapes } from 'lucide-react';
 
 interface HeaderProps {
   darkMode: boolean;
@@ -15,8 +15,6 @@ interface HeaderProps {
   onToggleSfx: () => void;
   uiOpen: boolean;
   onToggleUi: () => void;
-  posterOpen: boolean;
-  onTogglePoster: () => void;
   stickersOpen: boolean;
   onToggleStickers: () => void;
   mobileView: boolean;
@@ -38,8 +36,6 @@ export function Header({
   onToggleSfx,
   uiOpen,
   onToggleUi,
-  posterOpen,
-  onTogglePoster,
   stickersOpen,
   onToggleStickers,
   mobileView,
@@ -119,30 +115,16 @@ export function Header({
 
           <button
             type="button"
-            onClick={onTogglePoster}
-            className={`inline-flex h-9 items-center gap-1.5 rounded-xl border px-3 text-xs font-bold transition active:scale-95 focus:outline-none focus:ring-2 focus:ring-[#FF5500] ${
-              posterOpen
-                ? 'border-slate-900 bg-slate-900 text-white dark:border-white dark:bg-white dark:text-slate-900'
-                : 'border-orange-200 bg-orange-50 text-[#FF5500] hover:bg-orange-100 dark:border-orange-900/50 dark:bg-orange-950/40 dark:text-orange-400'
-            }`}
-            title="استوديو الصور المصغرة والبوسترات (Thumbnail & Poster Studio)"
-          >
-            <ImageIcon className="h-4 w-4" />
-            <span className="hidden md:inline">بوسترات</span>
-          </button>
-
-          <button
-            type="button"
             onClick={onToggleStickers}
             className={`inline-flex h-9 items-center gap-1.5 rounded-xl border px-3 text-xs font-bold transition active:scale-95 focus:outline-none focus:ring-2 focus:ring-[#FF5500] ${
               stickersOpen
                 ? 'border-slate-900 bg-slate-900 text-white dark:border-white dark:bg-white dark:text-slate-900'
                 : 'border-orange-200 bg-orange-50 text-[#FF5500] hover:bg-orange-100 dark:border-orange-900/50 dark:bg-orange-950/40 dark:text-orange-400'
             }`}
-            title="150 ملحق فيكتور SVG بدون تكرار"
+            title="200 ملحق فيكتور SVG (عادي + فيديو أنيميشن)"
           >
             <Shapes className="h-4 w-4" />
-            <span className="hidden md:inline">150 فيكتور</span>
+            <span className="hidden md:inline">200 فيكتور</span>
           </button>
 
           <button

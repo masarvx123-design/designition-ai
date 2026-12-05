@@ -248,54 +248,11 @@ server.tool(
 );
 
 server.tool(
-  'generate_poster_config',
-  'Generate a ready-to-export HD Thumbnail or Social Poster URL (16:9, 1:1, 9:16) with Designition AI Poster Studio.',
-  {
-    title: z.string().describe('Main headline text (Arabic or English)'),
-    subtitle: z.string().optional().describe('Secondary subtitle line'),
-    badge: z.string().optional().describe('Top pill badge text'),
-    fontId: z.string().optional().describe('Font ID (default cairo)'),
-    ratio: z.enum(['16:9', '1:1', '9:16']).optional().describe('Aspect ratio'),
-    theme: z.enum(['white-orange', 'dark-orange', 'dot-grid', 'gradient-fire', 'editorial']).optional().describe('Poster theme'),
-    autoExport: z.boolean().optional().describe('Set true to trigger automatic PNG download when opened'),
-  },
-  async ({
-    title,
-    subtitle = '',
-    badge = 'DESIGNITION AI',
-    fontId = 'cairo',
-    ratio = '16:9',
-    theme = 'white-orange',
-    autoExport = true,
-  }) => {
-    const params = new URLSearchParams({
-      poster: '1',
-      title,
-      subtitle,
-      badge,
-      font: fontId,
-      ratio,
-      theme,
-      autoExport: autoExport ? '1' : '0',
-    });
-    const posterUrl = `https://masarvx123-design.github.io/designition-ai/?${params.toString()}`;
-    return {
-      content: [
-        {
-          type: 'text',
-          text: JSON.stringify({ title, subtitle, badge, fontId, ratio, theme, posterUrl }, null, 2),
-        },
-      ],
-    };
-  }
-);
-
-server.tool(
   'search_stickers',
-  'Search the 150 unique open-source SVG vector stickers & editing accessories (arrows, doodles, badges, frames, charts, tech icons).',
+  'Search the 200 unique open-source SVG vector stickers & editing accessories (arrows, doodles, badges, frames, charts, tech, social, commerce icons).',
   {
     query: z.string().optional().describe('Search keyword in Arabic or English'),
-    category: z.enum(['all', 'arrows', 'doodles', 'badges', 'frames', 'charts', 'tech']).optional().describe('Sticker category'),
+    category: z.enum(['all', 'arrows', 'doodles', 'badges', 'frames', 'charts', 'tech', 'social', 'commerce']).optional().describe('Sticker category'),
     limit: z.number().optional().describe('Max results to return (default 10)'),
   },
   async ({ query = '', category = 'all', limit = 10 }) => {

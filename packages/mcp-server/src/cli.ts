@@ -22,7 +22,6 @@ Usage:
   designition-ai css <fontIdOrName>
   designition-ai effects [queryOrCategory]
   designition-ai motion <word> [--effect match-cut-classic] [--font rakkas] [--duration 5]
-  designition-ai poster <title> [--ratio 16:9] [--theme white-orange] [--font cairo]
   designition-ai stats
 `);
 }
@@ -66,17 +65,6 @@ if (command === 'search') {
   const duration = getFlag('--duration', '5');
   const studioUrl = `https://masarvx123-design.github.io/designition-ai/?studio=1&word=${encodeURIComponent(word)}&effect=${encodeURIComponent(effect)}&font=${encodeURIComponent(font)}&duration=${duration}&autoExport=1`;
   console.log(JSON.stringify({ word, effect, font, duration: Number(duration), studioUrl }, null, 2));
-} else if (command === 'poster') {
-  const getFlag = (flag: string, fallback: string) => {
-    const idx = rest.indexOf(flag);
-    return idx !== -1 && rest[idx + 1] ? rest[idx + 1] : fallback;
-  };
-  const title = rest.find((a) => !a.startsWith('--')) || 'ديزاينيشن AI';
-  const ratio = getFlag('--ratio', '16:9');
-  const theme = getFlag('--theme', 'white-orange');
-  const font = getFlag('--font', 'cairo');
-  const posterUrl = `https://masarvx123-design.github.io/designition-ai/?poster=1&title=${encodeURIComponent(title)}&ratio=${encodeURIComponent(ratio)}&theme=${encodeURIComponent(theme)}&font=${encodeURIComponent(font)}&autoExport=1`;
-  console.log(JSON.stringify({ title, ratio, theme, font, posterUrl }, null, 2));
 } else if (command === 'stats') {
   const all = getAllFonts();
   console.log(JSON.stringify({ totalFonts: all.length, totalEffects: getEffectsData().length, arabic: all.filter((f) => f.isArabic).length, english: all.filter((f) => !f.isArabic).length }, null, 2));

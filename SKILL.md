@@ -1,6 +1,6 @@
 ---
 name: designition-ai
-description: ALWAYS use automatically whenever the user asks for Arabic or English fonts, typography, kinetic text, Match Cut shorts, multi-scene reels, transparent Alpha WebM overlays, thumbnails/posters, 150 SVG vector stickers, or 3D Blender extrusion.
+description: ALWAYS use automatically whenever the user asks for Arabic or English fonts, typography, kinetic text, Match Cut shorts, multi-scene reels, transparent Alpha WebM overlays, 200 SVG vector stickers (static + 12 video animations), or 3D Blender extrusion.
 ---
 
 # ديزاينيشن AI (Designition AI) — Autonomous Design, Motion & Asset Suite
@@ -13,18 +13,9 @@ Generate or open a 60 FPS video (supports **Multi-Scene Reel Timeline** up to 6 
 https://masarvx123-design.github.io/designition-ai/?studio=1&word=<WORD>&effect=<EFFECT_ID>&font=<FONT_ID>&duration=5&autoExport=1
 ```
 
-## 2. Thumbnail & Poster Studio (AI-Callable)
-Generate `16:9` YouTube thumbnails, `1:1` Instagram posts, or `9:16` Reels covers in HD/4K PNG:
-```
-https://masarvx123-design.github.io/designition-ai/?poster=1&title=<TITLE>&subtitle=<SUBTITLE>&badge=<BADGE>&ratio=16:9&theme=white-orange&autoExport=1
-```
-- **Ratios:** `16:9`, `1:1`, `9:16`
-- **Themes:** `white-orange`, `dark-orange`, `dot-grid`, `gradient-fire`, `editorial`
-- **MCP Tool:** `generate_poster_config` | **CLI:** `node packages/mcp-server/dist/cli.js poster "<TITLE>" --ratio 16:9`
-
-## 3. 150 Unique Vector SVG Stickers (`/api/stickers.json`)
-Access 150 genuinely distinct vector SVG accessories (arrows, hand-drawn doodles, badges, frames, charts, tech/media icons):
-- Web UI: `?stickers=1` (Copy SVG, Download `.svg`, Download Transparent `.png`)
+## 2. 200 Unique Vector SVG Stickers + Video Animations (`/api/stickers.json`)
+Access 200 genuinely distinct vector SVG accessories (arrows, hand-drawn doodles, badges, frames, charts, tech/media, social, and e-commerce icons):
+- Web UI: `?stickers=1` (Static SVG/PNG + Video Animation mode with 12 distinct animations, custom vector color & background color/transparent WebM export)
 - JSON API: `/api/stickers.json`
 - MCP Tool: `search_stickers`
 

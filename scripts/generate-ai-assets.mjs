@@ -81,11 +81,10 @@ const llmsTxt = `# ديزاينيشن AI (Designition AI) — AI-First Font Libr
 - OpenAPI 3.1 Spec (ChatGPT Actions): /api/openapi.yaml
 - AI Plugin Manifest: /.well-known/ai-plugin.json
 
-## Automatic 5-Second Video & Poster Generation URLs
-AI agents can open or link directly to generate a 5s Match Cut / Alpha WebM video or HD PNG Poster/Thumbnail:
+## Automatic 5-Second Video & Animated Vector URLs
+AI agents can open or link directly to generate a 5s Match Cut / Alpha WebM video or access 200 unique SVG vectors (static + animated video):
 - Video Studio (Multi-Scene + Alpha WebM): \`/?studio=1&word=<WORD>&effect=<EFFECT_ID>&font=<FONT_ID>&duration=5&autoExport=1\`
-- Thumbnail & Poster Studio: \`/?poster=1&title=<TITLE>&subtitle=<SUBTITLE>&badge=<BADGE>&ratio=16:9&theme=white-orange&autoExport=1\`
-- 150 Unique Vector Stickers: \`/?stickers=1\`
+- 200 Unique Vector Stickers (Static + 12 Video Animations): \`/?stickers=1\`
 
 Popular Effect IDs:
 - \`match-cut-classic\`: Newspaper/editorial Match Cut with locked highlighted word (Arabic & English)
