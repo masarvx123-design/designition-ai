@@ -1,4 +1,4 @@
-import { Box, LayoutGrid, Sparkles, Video, Volume2 } from 'lucide-react';
+import { Box, Image as ImageIcon, LayoutGrid, Shapes, Sparkles, Video, Volume2 } from 'lucide-react';
 import { useEffect, useState } from 'react';
 
 interface WritingMotionHeroProps {
@@ -6,6 +6,8 @@ interface WritingMotionHeroProps {
   onOpenBlender: () => void;
   onOpenUiArsenal: () => void;
   onOpenSfx: () => void;
+  onOpenPoster: () => void;
+  onOpenStickers: () => void;
   studioOpen: boolean;
   blenderOpen: boolean;
 }
@@ -17,6 +19,8 @@ export function WritingMotionHero({
   onOpenBlender,
   onOpenUiArsenal,
   onOpenSfx,
+  onOpenPoster,
+  onOpenStickers,
   studioOpen,
   blenderOpen,
 }: WritingMotionHeroProps) {
@@ -68,6 +72,24 @@ export function WritingMotionHero({
             >
               <Video className="h-4 w-4" />
               <span>استوديو الفيديو (5 ثوانٍ)</span>
+            </button>
+
+            <button
+              type="button"
+              onClick={onOpenPoster}
+              className="inline-flex items-center gap-1.5 rounded-2xl border border-slate-200 bg-white px-4 py-2.5 text-xs font-bold text-slate-800 transition hover:border-[#FF5500] hover:text-[#FF5500] dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
+            >
+              <ImageIcon className="h-4 w-4 text-[#FF5500]" />
+              <span>استوديو البوسترات</span>
+            </button>
+
+            <button
+              type="button"
+              onClick={onOpenStickers}
+              className="inline-flex items-center gap-1.5 rounded-2xl border border-slate-200 bg-white px-4 py-2.5 text-xs font-bold text-slate-800 transition hover:border-[#FF5500] hover:text-[#FF5500] dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
+            >
+              <Shapes className="h-4 w-4 text-[#FF5500]" />
+              <span>150 ملحق فيكتور</span>
             </button>
 
             <button

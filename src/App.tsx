@@ -14,6 +14,8 @@ import { SearchFilterBar } from './components/SearchFilterBar';
 import { SfxLibraryPanel } from './components/SfxLibraryPanel';
 import { UiArsenalPanel } from './components/UiArsenalPanel';
 import { WritingMotionHero } from './components/WritingMotionHero';
+import { ThumbnailPosterStudio, PosterRatio, PosterTheme } from './components/ThumbnailPosterStudio';
+import { VectorStickersPanel } from './components/VectorStickersPanel';
 import { toArabicDigits } from './utils/fontLoader';
 
 type SortOption = 'default' | 'weights' | 'alpha';
@@ -45,6 +47,15 @@ export function App() {
   const [blenderOpen, setBlenderOpen] = useState<boolean>(() => urlParams.get('3d') === '1');
   const [sfxOpen, setSfxOpen] = useState<boolean>(() => urlParams.get('sfx') === '1');
   const [uiOpen, setUiOpen] = useState<boolean>(() => urlParams.get('ui') === '1');
+  const [posterOpen, setPosterOpen] = useState<boolean>(() => urlParams.get('poster') === '1');
+  const [stickersOpen, setStickersOpen] = useState<boolean>(() => urlParams.get('stickers') === '1');
+  const posterTitle = urlParams.get('title') || undefined;
+  const posterSubtitle = urlParams.get('subtitle') || undefined;
+  const posterBadge = urlParams.get('badge') || undefined;
+  const posterFontId = urlParams.get('font') || undefined;
+  const posterRatio = (urlParams.get('ratio') as PosterRatio) || undefined;
+  const posterTheme = (urlParams.get('theme') as PosterTheme) || undefined;
+  const posterAutoExport = urlParams.get('poster') === '1' && urlParams.get('autoExport') === '1';
   const [studioWord, setStudioWord] = useState<string>(() => urlParams.get('word') || 'مسار');
   const [studioEffect, setStudioEffect] = useState<string>(
     () => urlParams.get('effect') || 'match-cut-classic'
@@ -181,6 +192,8 @@ export function App() {
           setBlenderOpen(false);
           setSfxOpen(false);
           setUiOpen(false);
+          setPosterOpen(false);
+          setStickersOpen(false);
           setStudioOpen((s) => !s);
         }}
         blenderOpen={blenderOpen}
@@ -188,6 +201,8 @@ export function App() {
           setStudioOpen(false);
           setSfxOpen(false);
           setUiOpen(false);
+          setPosterOpen(false);
+          setStickersOpen(false);
           setBlenderOpen((b) => !b);
         }}
         sfxOpen={sfxOpen}
@@ -195,6 +210,8 @@ export function App() {
           setStudioOpen(false);
           setBlenderOpen(false);
           setUiOpen(false);
+          setPosterOpen(false);
+          setStickersOpen(false);
           setSfxOpen((x) => !x);
         }}
         uiOpen={uiOpen}
@@ -202,7 +219,27 @@ export function App() {
           setStudioOpen(false);
           setBlenderOpen(false);
           setSfxOpen(false);
+          setPosterOpen(false);
+          setStickersOpen(false);
           setUiOpen((u) => !u);
+        }}
+        posterOpen={posterOpen}
+        onTogglePoster={() => {
+          setStudioOpen(false);
+          setBlenderOpen(false);
+          setSfxOpen(false);
+          setUiOpen(false);
+          setStickersOpen(false);
+          setPosterOpen((p) => !p);
+        }}
+        stickersOpen={stickersOpen}
+        onToggleStickers={() => {
+          setStudioOpen(false);
+          setBlenderOpen(false);
+          setSfxOpen(false);
+          setUiOpen(false);
+          setPosterOpen(false);
+          setStickersOpen((st) => !st);
         }}
         mobileView={mobileView}
         onToggleMobileView={() => setMobileView((m) => !m)}
@@ -215,22 +252,44 @@ export function App() {
             setStudioOpen(false);
             setSfxOpen(false);
             setUiOpen(false);
+            setPosterOpen(false);
+            setStickersOpen(false);
             setBlenderOpen(true);
           }}
           onOpenUiArsenal={() => {
             setStudioOpen(false);
             setBlenderOpen(false);
             setSfxOpen(false);
+            setPosterOpen(false);
+            setStickersOpen(false);
             setUiOpen(true);
           }}
           onOpenSfx={() => {
             setStudioOpen(false);
             setBlenderOpen(false);
             setUiOpen(false);
+            setPosterOpen(false);
+            setStickersOpen(false);
             setSfxOpen(true);
           }}
+          onOpenPoster={() => {
+            setStudioOpen(false);
+            setBlenderOpen(false);
+            setSfxOpen(false);
+            setUiOpen(false);
+            setStickersOpen(false);
+            setPosterOpen(true);
+          }}
+          onOpenStickers={() => {
+            setStudioOpen(false);
+            setBlenderOpen(false);
+            setSfxOpen(false);
+            setUiOpen(false);
+            setPosterOpen(false);
+            setStickersOpen(true);
+          }}
           studioOpen={studioOpen}
-          blenderOpen={blenderOpen || sfxOpen || uiOpen}
+          blenderOpen={blenderOpen || sfxOpen || uiOpen || posterOpen || stickersOpen}
         />
 
         {studioOpen && (
@@ -249,6 +308,20 @@ export function App() {
         {sfxOpen && <SfxLibraryPanel />}
 
         {uiOpen && <UiArsenalPanel />}
+
+        {posterOpen && (
+          <ThumbnailPosterStudio
+            initialTitle={posterTitle}
+            initialSubtitle={posterSubtitle}
+            initialBadge={posterBadge}
+            initialFontId={posterFontId}
+            initialRatio={posterRatio}
+            initialTheme={posterTheme}
+            autoExportOnMount={posterAutoExport}
+          />
+        )}
+
+        {stickersOpen && <VectorStickersPanel />}
 
         <SearchFilterBar
           searchQuery={searchQuery}

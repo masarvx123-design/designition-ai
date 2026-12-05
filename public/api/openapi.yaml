@@ -22,3 +22,10 @@ paths:
       responses:
         "200":
           description: Full JSON catalog of motion effects
+  /api/stickers.json:
+    get:
+      operationId: getVectorStickers
+      summary: Get all 150 unique SVG vector stickers and editing accessories
+      responses:
+        "200":
+          description: Full JSON catalog of unique SVG stickers

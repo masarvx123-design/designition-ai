@@ -9,7 +9,7 @@
     "designition-ai-mcp": "dist/index.js"
   },
   "scripts": {
-    "build": "tsc && node -e \"const fs=require('fs'); fs.copyFileSync('src/fonts-data.json','dist/fonts-data.json'); fs.copyFileSync('src/effects-data.json','dist/effects-data.json');\""
+    "build": "tsc && node -e \"const fs=require('fs'); fs.copyFileSync('src/fonts-data.json','dist/fonts-data.json'); fs.copyFileSync('src/effects-data.json','dist/effects-data.json'); fs.copyFileSync('src/stickers-data.json','dist/stickers-data.json');\""
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.12.0"

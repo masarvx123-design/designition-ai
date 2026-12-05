@@ -138,6 +138,30 @@ export function MotionVideoStudio({
   const [highlightColor, setHighlightColor] = useState('#FACC15');
   const [bgMode, setBgMode] = useState<BgMode>('auto');
   const [customBgColor, setCustomBgColor] = useState('#FFFFFF');
+  const [transparentBg, setTransparentBg] = useState(false);
+
+  // Multi-Scene Reel Builder (add multiple scenes & export as one continuous video)
+  interface StudioScene {
+    id: string;
+    word: string;
+    effectId: string;
+    fontId: string;
+    duration: number;
+    textColor: string;
+    highlightColor: string;
+  }
+  const [scenes, setScenes] = useState<StudioScene[]>([
+    {
+      id: 'scene-1',
+      word: initialWord,
+      effectId: initialEffect,
+      fontId: initialFontId,
+      duration: 5,
+      textColor: '#111827',
+      highlightColor: '#FACC15',
+    },
+  ]);
+  const [activeSceneIdx, setActiveSceneIdx] = useState(0);
 
   // Letter-level Emoji Animation (54+ styles)
   const [emojiEnabled, setEmojiEnabled] = useState(false);
@@ -197,6 +221,68 @@ export function MotionVideoStudio({
     });
   }, [effectCategory, effectSearch]);
 
+  // Keep active scene synced when editing word/effect/font/duration/colors
+  useEffect(() => {
+    setScenes((prev) =>
+      prev.map((sc, idx) =>
+        idx === activeSceneIdx
+          ? { ...sc, word, effectId, fontId: selectedFontId, duration, textColor, highlightColor }
+          : sc
+      )
+    );
+  }, [word, effectId, selectedFontId, duration, textColor, highlightColor, activeSceneIdx]);
+
+  const totalDuration = useMemo(
+    () => (scenes.length > 1 ? scenes.reduce((acc, s) => acc + s.duration, 0) : duration),
+    [scenes, duration]
+  );
+
+  const selectScene = (idx: number) => {
+    const sc = scenes[idx];
+    if (!sc) return;
+    setActiveSceneIdx(idx);
+    setWord(sc.word);
+    setEffectId(sc.effectId);
+    setSelectedFontId(sc.fontId);
+    setDuration(sc.duration);
+    setTextColor(sc.textColor);
+    setHighlightColor(sc.highlightColor);
+  };
+
+  const addScene = () => {
+    if (scenes.length >= 6) return;
+    const newScene: StudioScene = {
+      id: `scene-${Date.now()}`,
+      word: scenes.length === 1 ? 'جرّب الآن' : `مشهد ${scenes.length + 1}`,
+      effectId: 'typed-bar-dark-clean',
+      fontId: selectedFontId,
+      duration: 2.5,
+      textColor,
+      highlightColor,
+    };
+    const next = [...scenes, newScene];
+    setScenes(next);
+    setActiveSceneIdx(next.length - 1);
+    setWord(newScene.word);
+    setEffectId(newScene.effectId);
+    setDuration(newScene.duration);
+  };
+
+  const removeScene = (idx: number) => {
+    if (scenes.length <= 1) return;
+    const next = scenes.filter((_, i) => i !== idx);
+    const nextIdx = Math.min(activeSceneIdx, next.length - 1);
+    setScenes(next);
+    setActiveSceneIdx(nextIdx);
+    const sc = next[nextIdx];
+    setWord(sc.word);
+    setEffectId(sc.effectId);
+    setSelectedFontId(sc.fontId);
+    setDuration(sc.duration);
+    setTextColor(sc.textColor);
+    setHighlightColor(sc.highlightColor);
+  };
+
   const renderParams: MotionRenderParams = useMemo(
     () => ({
       text: word,
@@ -213,6 +299,7 @@ export function MotionVideoStudio({
       bgMode,
       customBgColor,
       fontSizeScale,
+      transparentBg,
       emojiAttachment: emojiEnabled
         ? { charIndex: emojiCharIdx, emoji: selectedEmoji, motionId: emojiMotionId }
         : null,
@@ -232,12 +319,40 @@ export function MotionVideoStudio({
       bgMode,
       customBgColor,
       fontSizeScale,
+      transparentBg,
       emojiEnabled,
       emojiCharIdx,
       selectedEmoji,
       emojiMotionId,
     ]
   );
+
+  // Render helper that resolves which scene is active at global time `globalT`
+  const renderAtGlobalTime = (ctx: CanvasRenderingContext2D, w: number, h: number, globalT: number) => {
+    if (scenes.length <= 1) {
+      renderMotionFrame(ctx, w, h, globalT, renderParams);
+      return;
+    }
+    let acc = 0;
+    for (let i = 0; i < scenes.length; i++) {
+      const sc = scenes[i];
+      if (globalT <= acc + sc.duration || i === scenes.length - 1) {
+        const localT = Math.max(0, globalT - acc);
+        const fontEntry = FONTS_CATALOG.find((f) => f.id === sc.fontId) || selectedFont;
+        renderMotionFrame(ctx, w, h, localT, {
+          ...renderParams,
+          text: sc.word,
+          effectId: sc.effectId,
+          fontFamily: fontEntry.family,
+          duration: sc.duration,
+          textColor: sc.textColor,
+          highlightColor: sc.highlightColor,
+        });
+        return;
+      }
+      acc += sc.duration;
+    }
+  };
 
   // Zero-lag 60fps Preview Loop (updates canvas + slider DOM directly without React re-renders)
   useEffect(() => {
@@ -253,18 +368,18 @@ export function MotionVideoStudio({
 
     const syncTimelineDom = (t: number) => {
       if (sliderRef.current) sliderRef.current.value = String(t);
-      if (timeLabelRef.current) timeLabelRef.current.textContent = `${t.toFixed(1)}s/${duration}s`;
+      if (timeLabelRef.current) timeLabelRef.current.textContent = `${t.toFixed(1)}s/${totalDuration.toFixed(1)}s`;
     };
 
     const tick = (now: number) => {
       let t = currentTimeRef.current;
       if (isPlaying && !isExporting) {
         const elapsed = Math.max(0, (now - startTimestampRef.current) / 1000);
-        t = elapsed % duration;
+        t = elapsed % totalDuration;
         currentTimeRef.current = t;
         syncTimelineDom(t);
       }
-      renderMotionFrame(ctx, dims.width, dims.height, t, renderParams);
+      renderAtGlobalTime(ctx, dims.width, dims.height, t);
       if (isPlaying && !isExporting) {
         rafId = requestAnimationFrame(tick);
       }
@@ -275,11 +390,11 @@ export function MotionVideoStudio({
       rafId = requestAnimationFrame(tick);
     } else {
       syncTimelineDom(currentTimeRef.current);
-      renderMotionFrame(ctx, dims.width, dims.height, currentTimeRef.current, renderParams);
+      renderAtGlobalTime(ctx, dims.width, dims.height, currentTimeRef.current);
     }
 
     return () => cancelAnimationFrame(rafId);
-  }, [isPlaying, isExporting, aspectRatio, duration, renderParams]);
+  }, [isPlaying, isExporting, aspectRatio, totalDuration, renderParams, scenes]);
 
   const handleReplay = () => {
     currentTimeRef.current = 0;
@@ -309,13 +424,15 @@ export function MotionVideoStudio({
       return;
     }
 
-    const mimeCandidates = [
-      'video/mp4;codecs=avc1.42E01E',
-      'video/mp4',
-      'video/webm;codecs=vp9',
-      'video/webm;codecs=vp8',
-      'video/webm',
-    ];
+    const mimeCandidates = transparentBg
+      ? ['video/webm;codecs=vp9', 'video/webm;codecs=vp8', 'video/webm']
+      : [
+          'video/mp4;codecs=avc1.42E01E',
+          'video/mp4',
+          'video/webm;codecs=vp9',
+          'video/webm;codecs=vp8',
+          'video/webm',
+        ];
     const mimeType = mimeCandidates.find((m) => MediaRecorder.isTypeSupported(m)) || 'video/webm';
     const ext = mimeType.includes('mp4') ? 'mp4' : 'webm';
 
@@ -335,7 +452,7 @@ export function MotionVideoStudio({
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url;
-      a.download = `khatt-ai-${effectId}-${duration}s.${ext}`;
+      a.download = `designition-ai-${transparentBg ? 'alpha-' : ''}${totalDuration}s.${ext}`;
       a.click();
       URL.revokeObjectURL(url);
       setIsExporting(false);
@@ -343,13 +460,13 @@ export function MotionVideoStudio({
     };
 
     recorder.start(100);
-    const totalMs = duration * 1000;
+    const totalMs = totalDuration * 1000;
     const start = performance.now();
 
     const step = (now: number) => {
       const elapsedMs = now - start;
-      const t = Math.min(duration, elapsedMs / 1000);
-      renderMotionFrame(ctx, dims.width, dims.height, t, renderParams);
+      const t = Math.min(totalDuration, elapsedMs / 1000);
+      renderAtGlobalTime(ctx, dims.width, dims.height, t);
       setExportProgress(Math.min(99, Math.round((elapsedMs / totalMs) * 100)));
 
       if (elapsedMs < totalMs) {
@@ -428,6 +545,49 @@ export function MotionVideoStudio({
       <div className="grid grid-cols-1 gap-5 lg:grid-cols-12">
         {/* Left/Right Controls (7 cols) */}
         <div className="space-y-4 lg:col-span-7">
+          {/* Multi-Scene Reel Timeline Bar */}
+          <div className="space-y-2 rounded-2xl border border-orange-200/80 bg-orange-50/40 p-3 dark:border-orange-900/40 dark:bg-orange-950/20">
+            <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+              <span className="font-extrabold text-[#FF5500]">
+                🎬 المشاهد المتتالية (Multi-Scene Reel • {totalDuration.toFixed(1)}ث)
+              </span>
+              <button
+                type="button"
+                onClick={addScene}
+                disabled={scenes.length >= 6}
+                className="rounded-lg bg-[#FF5500] px-2.5 py-1 text-[11px] font-bold text-white hover:bg-[#E04B00] disabled:opacity-50"
+              >
+                + إضافة مشهد ({scenes.length}/6)
+              </button>
+            </div>
+            <div className="flex flex-wrap gap-1.5">
+              {scenes.map((sc, idx) => (
+                <div
+                  key={sc.id}
+                  className={`inline-flex items-center gap-1.5 rounded-xl border px-2.5 py-1 text-[11px] font-bold transition ${
+                    idx === activeSceneIdx
+                      ? 'border-[#FF5500] bg-[#FF5500] text-white shadow-2xs'
+                      : 'border-slate-200 bg-white text-slate-700 hover:border-orange-300 dark:border-slate-700 dark:bg-[#131622] dark:text-slate-200'
+                  }`}
+                >
+                  <button type="button" onClick={() => selectScene(idx)}>
+                    {idx + 1}. {sc.word.slice(0, 12)} ({sc.duration}ث)
+                  </button>
+                  {scenes.length > 1 && (
+                    <button
+                      type="button"
+                      onClick={() => removeScene(idx)}
+                      className="opacity-75 hover:opacity-100"
+                      title="حذف المشهد"
+                    >
+                      ×
+                    </button>
+                  )}
+                </div>
+              ))}
+            </div>
+          </div>
+
           {/* 1. Text & Font */}
           <div className="space-y-3 rounded-2xl border border-slate-200 bg-[#FAFAFA] p-4 dark:border-slate-800 dark:bg-[#0B0D14]">
             <div className="flex items-center gap-1.5 text-xs font-bold text-slate-800 dark:text-slate-200">
@@ -757,6 +917,19 @@ export function MotionVideoStudio({
                   className="h-6 w-8 cursor-pointer rounded border border-slate-200 bg-white p-0.5"
                 />
               )}
+
+              <button
+                type="button"
+                onClick={() => setTransparentBg((v) => !v)}
+                className={`rounded-lg px-2.5 py-1 font-bold transition ${
+                  transparentBg
+                    ? 'bg-[#FF5500] text-white'
+                    : 'border border-slate-200 bg-white text-slate-700 hover:border-[#FF5500] dark:border-slate-700 dark:bg-[#131622] dark:text-slate-200'
+                }`}
+                title="تصدير فيديو بخلفية شفافة (Alpha WebM) لـ CapCut و Premiere"
+              >
+                {transparentBg ? '✓ خلفية شفافة (Alpha WebM)' : 'خلفية شفافة (Alpha)'}
+              </button>
             </div>
           </div>
 
@@ -843,11 +1016,23 @@ export function MotionVideoStudio({
               {activeEffect.nameAr}
             </span>
             <span dir="ltr" className="rounded-md bg-orange-100 px-2 py-0.5 text-[10px] font-bold text-[#FF5500] dark:bg-orange-950/50">
-              {aspectRatio} • {duration}s • 60 FPS
+              {aspectRatio} • {totalDuration.toFixed(1)}s • 60 FPS
             </span>
           </div>
 
-          <div className="flex w-full flex-1 items-center justify-center overflow-hidden rounded-2xl border border-slate-200 bg-slate-100 p-2 dark:border-slate-800 dark:bg-black/40">
+          <div
+            className="flex w-full flex-1 items-center justify-center overflow-hidden rounded-2xl border border-slate-200 bg-slate-100 p-2 dark:border-slate-800 dark:bg-black/40"
+            style={
+              transparentBg
+                ? {
+                    backgroundImage:
+                      'linear-gradient(45deg, #cbd5e1 25%, transparent 25%), linear-gradient(-45deg, #cbd5e1 25%, transparent 25%), linear-gradient(45deg, transparent 75%, #cbd5e1 75%), linear-gradient(-45deg, transparent 75%, #cbd5e1 75%)',
+                    backgroundSize: '20px 20px',
+                    backgroundPosition: '0 0, 0 10px, 10px -10px, -10px 0px',
+                  }
+                : undefined
+            }
+          >
             <canvas
               ref={canvasRef}
               className="max-h-[460px] w-auto max-w-full rounded-xl shadow-md"
@@ -878,18 +1063,18 @@ export function MotionVideoStudio({
                 ref={sliderRef}
                 type="range"
                 min={0}
-                max={duration}
+                max={totalDuration}
                 step={0.02}
                 defaultValue={0}
                 onChange={(e) => {
                   const val = Number(e.target.value);
                   setIsPlaying(false);
                   currentTimeRef.current = val;
-                  if (timeLabelRef.current) timeLabelRef.current.textContent = `${val.toFixed(1)}s/${duration}s`;
+                  if (timeLabelRef.current) timeLabelRef.current.textContent = `${val.toFixed(1)}s/${totalDuration.toFixed(1)}s`;
                   const canvas = canvasRef.current;
                   const ctx = canvas?.getContext('2d');
                   if (canvas && ctx) {
-                    renderMotionFrame(ctx, canvas.width, canvas.height, val, renderParams);
+                    renderAtGlobalTime(ctx, canvas.width, canvas.height, val);
                   }
                 }}
                 className="h-1.5 flex-1 cursor-pointer accent-[#FF5500]"

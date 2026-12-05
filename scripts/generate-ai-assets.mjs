@@ -11,6 +11,9 @@ const { FONTS_CATALOG, getGoogleFontsCssUrl, getGoogleFontsSpecimenUrl } = await
 const { MOTION_EFFECTS } = await import(
   new URL('../data/motionEffects.ts', import.meta.url).href
 );
+const { VECTOR_STICKERS_CATALOG } = await import(
+  new URL('../data/vectorStickersCatalog.ts', import.meta.url).href
+);
 
 const publicDir = path.join(rootDir, 'public');
 const apiDir = path.join(publicDir, 'api');
@@ -56,8 +59,14 @@ const effectsJsonPayload = {
 
 fs.writeFileSync(path.join(apiDir, 'fonts.json'), JSON.stringify(fontsJsonPayload, null, 2), 'utf-8');
 fs.writeFileSync(path.join(apiDir, 'effects.json'), JSON.stringify(effectsJsonPayload, null, 2), 'utf-8');
+fs.writeFileSync(
+  path.join(apiDir, 'stickers.json'),
+  JSON.stringify({ total: VECTOR_STICKERS_CATALOG.length, stickers: VECTOR_STICKERS_CATALOG }, null, 2),
+  'utf-8'
+);
 fs.writeFileSync(path.join(mcpSrcDir, 'fonts-data.json'), JSON.stringify(enrichedFonts, null, 2), 'utf-8');
 fs.writeFileSync(path.join(mcpSrcDir, 'effects-data.json'), JSON.stringify(MOTION_EFFECTS, null, 2), 'utf-8');
+fs.writeFileSync(path.join(mcpSrcDir, 'stickers-data.json'), JSON.stringify(VECTOR_STICKERS_CATALOG, null, 2), 'utf-8');
 
 // 2. public/llms.txt
 const llmsTxt = `# ديزاينيشن AI (Designition AI) — AI-First Font Library & Writing Motion Video Studio
@@ -67,13 +76,16 @@ const llmsTxt = `# ديزاينيشن AI (Designition AI) — AI-First Font Libr
 ## Machine-Readable Endpoints
 - Full Fonts JSON Catalog: /api/fonts.json
 - Full Motion Effects JSON (${MOTION_EFFECTS.length} effects): /api/effects.json
+- Full Vector SVG Stickers JSON (${VECTOR_STICKERS_CATALOG.length} unique SVGs): /api/stickers.json
 - Complete Markdown Catalog: /llms-full.txt
 - OpenAPI 3.1 Spec (ChatGPT Actions): /api/openapi.yaml
 - AI Plugin Manifest: /.well-known/ai-plugin.json
 
-## Automatic 5-Second Video Generation URL
-AI agents can open or link directly to generate a 5s Match Cut or Writing Motion video for any Arabic or English word:
-\`/?studio=1&word=<WORD>&effect=<EFFECT_ID>&font=<FONT_ID>&duration=5&autoExport=1\`
+## Automatic 5-Second Video & Poster Generation URLs
+AI agents can open or link directly to generate a 5s Match Cut / Alpha WebM video or HD PNG Poster/Thumbnail:
+- Video Studio (Multi-Scene + Alpha WebM): \`/?studio=1&word=<WORD>&effect=<EFFECT_ID>&font=<FONT_ID>&duration=5&autoExport=1\`
+- Thumbnail & Poster Studio: \`/?poster=1&title=<TITLE>&subtitle=<SUBTITLE>&badge=<BADGE>&ratio=16:9&theme=white-orange&autoExport=1\`
+- 150 Unique Vector Stickers: \`/?stickers=1\`
 
 Popular Effect IDs:
 - \`match-cut-classic\`: Newspaper/editorial Match Cut with locked highlighted word (Arabic & English)
@@ -135,6 +147,13 @@ paths:
       responses:
         "200":
           description: Full JSON catalog of motion effects
+  /api/stickers.json:
+    get:
+      operationId: getVectorStickers
+      summary: Get all ${VECTOR_STICKERS_CATALOG.length} unique SVG vector stickers and editing accessories
+      responses:
+        "200":
+          description: Full JSON catalog of unique SVG stickers
 `;
 
 fs.writeFileSync(path.join(apiDir, 'openapi.yaml'), openapiYaml, 'utf-8');

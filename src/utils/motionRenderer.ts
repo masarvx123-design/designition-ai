@@ -27,6 +27,7 @@ export interface MotionRenderParams {
   fontSizeScale: number;
   emojiAttachment?: EmojiAttachment | null;
   disableBlur?: boolean;
+  transparentBg?: boolean;
 }
 
 const EFFECTS_MAP = new Map(MOTION_EFFECTS.map((e) => [e.id, e]));
@@ -416,18 +417,20 @@ export function renderMotionFrame(
     params.bgMode === 'dark-grid' ||
     (params.bgMode === 'auto' && recipe.bg === 'dark');
 
-  let bgFill: string | CanvasGradient = '#FFFFFF';
-  if (params.bgMode === 'custom') bgFill = params.customBgColor;
-  else if (params.bgMode === 'orange-studio' || (params.bgMode === 'auto' && recipe.bg === 'orange')) {
-    const g = ctx.createLinearGradient(0, 0, w, h);
-    g.addColorStop(0, '#FFF7ED');
-    g.addColorStop(1, '#FFEDD5');
-    bgFill = g;
-  } else if (params.bgMode === 'paper') bgFill = '#EFECE6';
-  else if (useDarkBg) bgFill = '#0B0D14';
+  if (!params.transparentBg) {
+    let bgFill: string | CanvasGradient = '#FFFFFF';
+    if (params.bgMode === 'custom') bgFill = params.customBgColor;
+    else if (params.bgMode === 'orange-studio' || (params.bgMode === 'auto' && recipe.bg === 'orange')) {
+      const g = ctx.createLinearGradient(0, 0, w, h);
+      g.addColorStop(0, '#FFF7ED');
+      g.addColorStop(1, '#FFEDD5');
+      bgFill = g;
+    } else if (params.bgMode === 'paper') bgFill = '#EFECE6';
+    else if (useDarkBg) bgFill = '#0B0D14';
 
-  ctx.fillStyle = bgFill;
-  ctx.fillRect(0, 0, w, h);
+    ctx.fillStyle = bgFill;
+    ctx.fillRect(0, 0, w, h);
+  }
 
   const fill =
     useDarkBg && params.colorMode === 'solid' && params.textColor === '#111827'
