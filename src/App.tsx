@@ -12,6 +12,7 @@ import { MotionVideoStudio } from './components/MotionVideoStudio';
 import { PreviewControls } from './components/PreviewControls';
 import { SearchFilterBar } from './components/SearchFilterBar';
 import { SfxLibraryPanel } from './components/SfxLibraryPanel';
+import { UiArsenalPanel } from './components/UiArsenalPanel';
 import { WritingMotionHero } from './components/WritingMotionHero';
 import { toArabicDigits } from './utils/fontLoader';
 
@@ -43,6 +44,7 @@ export function App() {
   );
   const [blenderOpen, setBlenderOpen] = useState<boolean>(() => urlParams.get('3d') === '1');
   const [sfxOpen, setSfxOpen] = useState<boolean>(() => urlParams.get('sfx') === '1');
+  const [uiOpen, setUiOpen] = useState<boolean>(() => urlParams.get('ui') === '1');
   const [studioWord, setStudioWord] = useState<string>(() => urlParams.get('word') || 'مسار');
   const [studioEffect, setStudioEffect] = useState<string>(
     () => urlParams.get('effect') || 'match-cut-classic'
@@ -178,19 +180,29 @@ export function App() {
         onToggleStudio={() => {
           setBlenderOpen(false);
           setSfxOpen(false);
+          setUiOpen(false);
           setStudioOpen((s) => !s);
         }}
         blenderOpen={blenderOpen}
         onToggleBlender={() => {
           setStudioOpen(false);
           setSfxOpen(false);
+          setUiOpen(false);
           setBlenderOpen((b) => !b);
         }}
         sfxOpen={sfxOpen}
         onToggleSfx={() => {
           setStudioOpen(false);
           setBlenderOpen(false);
+          setUiOpen(false);
           setSfxOpen((x) => !x);
+        }}
+        uiOpen={uiOpen}
+        onToggleUi={() => {
+          setStudioOpen(false);
+          setBlenderOpen(false);
+          setSfxOpen(false);
+          setUiOpen((u) => !u);
         }}
         mobileView={mobileView}
         onToggleMobileView={() => setMobileView((m) => !m)}
@@ -202,10 +214,23 @@ export function App() {
           onOpenBlender={() => {
             setStudioOpen(false);
             setSfxOpen(false);
+            setUiOpen(false);
             setBlenderOpen(true);
           }}
+          onOpenUiArsenal={() => {
+            setStudioOpen(false);
+            setBlenderOpen(false);
+            setSfxOpen(false);
+            setUiOpen(true);
+          }}
+          onOpenSfx={() => {
+            setStudioOpen(false);
+            setBlenderOpen(false);
+            setUiOpen(false);
+            setSfxOpen(true);
+          }}
           studioOpen={studioOpen}
-          blenderOpen={blenderOpen || sfxOpen}
+          blenderOpen={blenderOpen || sfxOpen || uiOpen}
         />
 
         {studioOpen && (
@@ -222,6 +247,8 @@ export function App() {
         )}
 
         {sfxOpen && <SfxLibraryPanel />}
+
+        {uiOpen && <UiArsenalPanel />}
 
         <SearchFilterBar
           searchQuery={searchQuery}

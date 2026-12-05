@@ -1,4 +1,4 @@
-import { Moon, Sun, Bot, Layers, Sparkles, Video, Box, Smartphone, Monitor, Volume2 } from 'lucide-react';
+import { Moon, Sun, Bot, Layers, Sparkles, Video, Box, Smartphone, Monitor, Volume2, LayoutGrid } from 'lucide-react';
 
 interface HeaderProps {
   darkMode: boolean;
@@ -13,6 +13,8 @@ interface HeaderProps {
   onToggleBlender: () => void;
   sfxOpen: boolean;
   onToggleSfx: () => void;
+  uiOpen: boolean;
+  onToggleUi: () => void;
   mobileView: boolean;
   onToggleMobileView: () => void;
 }
@@ -30,6 +32,8 @@ export function Header({
   onToggleBlender,
   sfxOpen,
   onToggleSfx,
+  uiOpen,
+  onToggleUi,
   mobileView,
   onToggleMobileView,
 }: HeaderProps) {
@@ -69,7 +73,7 @@ export function Header({
                 DESIGNITION AI
               </span>
               <span>•</span>
-              <span>{totalFonts}+ خطاً • 52 حركة أصلية • 1000+ ملحق</span>
+              <span>{totalFonts}+ خطاً • 52 حركة • 150 مكوّن ويب</span>
             </div>
           </div>
         </div>
@@ -107,6 +111,20 @@ export function Header({
 
           <button
             type="button"
+            onClick={onToggleUi}
+            className={`inline-flex h-9 items-center gap-1.5 rounded-xl border px-3 text-xs font-bold transition active:scale-95 focus:outline-none focus:ring-2 focus:ring-[#FF5500] ${
+              uiOpen
+                ? 'border-slate-900 bg-slate-900 text-white dark:border-white dark:bg-white dark:text-slate-900'
+                : 'border-orange-200 bg-orange-50 text-[#FF5500] hover:bg-orange-100 dark:border-orange-900/50 dark:bg-orange-950/40 dark:text-orange-400'
+            }`}
+            title="مكتبة الـ 150 زر ومكوّن ويب تفاعلي"
+          >
+            <LayoutGrid className="h-4 w-4" />
+            <span className="hidden md:inline">150 مكوّن ويب</span>
+          </button>
+
+          <button
+            type="button"
             onClick={onToggleSfx}
             className={`inline-flex h-9 items-center gap-1.5 rounded-xl border px-3 text-xs font-bold transition active:scale-95 focus:outline-none focus:ring-2 focus:ring-[#FF5500] ${
               sfxOpen
@@ -116,7 +134,7 @@ export function Header({
             title="مكتبة المؤثرات الصوتية المجانية (Z7 SFX Pack)"
           >
             <Volume2 className="h-4 w-4" />
-            <span className="hidden md:inline">الملحقات والأصوات</span>
+            <span className="hidden lg:inline">أصوات SFX</span>
           </button>
 
           <button
