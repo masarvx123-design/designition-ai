@@ -15,13 +15,6 @@ export interface Image3DResult {
   imageHeight: number;
 }
 
-export interface MultiSideTextures {
-  front?: string;
-  back?: string;
-  right?: string;
-  left?: string;
-}
-
 export interface Mesh3DOptions {
   depth: number;
   bevelThickness: number;
@@ -36,7 +29,6 @@ export interface Mesh3DOptions {
   textureDataUrl?: string;
   textureWidth?: number;
   textureHeight?: number;
-  sideTextures?: MultiSideTextures;
 }
 
 export const BUILTIN_SVG_LOGOS: { id: string; nameAr: string; svg: string }[] = [
@@ -525,36 +517,6 @@ export function build3DMeshGroup(
     }
     m.geometry.translate(-center.x, -center.y, -center.z);
     m.geometry.scale(targetScale, targetScale, targetScale);
-  }
-
-  // Optional Back / Right / Left side panels when user uploads 2-4 multi-view logo images
-  if (opts.sideTextures && (opts.sideTextures.back || opts.sideTextures.right || opts.sideTextures.left)) {
-    const normW = size.x * targetScale;
-    const normH = size.y * targetScale;
-    const normD = size.z * targetScale;
-    const texLoader = new THREE.TextureLoader();
-
-    const makePanel = (dataUrl: string, pw: number, ph: number, pos: [number, number, number], rotY: number, name: string) => {
-      const tex = texLoader.load(dataUrl);
-      tex.colorSpace = THREE.SRGBColorSpace;
-      const mat = new THREE.MeshStandardMaterial({ map: tex, transparent: true, alphaTest: 0.1, roughness: 0.35 });
-      const geom = new THREE.PlaneGeometry(pw, ph);
-      const mesh = new THREE.Mesh(geom, mat);
-      mesh.position.set(...pos);
-      mesh.rotation.y = rotY;
-      mesh.name = name;
-      group.add(mesh);
-    };
-
-    if (opts.sideTextures.back) {
-      makePanel(opts.sideTextures.back, normW, normH, [0, 0, -normD / 2 - 0.02], Math.PI, 'Khatt_Back_View');
-    }
-    if (opts.sideTextures.right) {
-      makePanel(opts.sideTextures.right, Math.max(0.6, normD), normH, [normW / 2 + 0.02, 0, 0], Math.PI / 2, 'Khatt_Right_View');
-    }
-    if (opts.sideTextures.left) {
-      makePanel(opts.sideTextures.left, Math.max(0.6, normD), normH, [-normW / 2 - 0.02, 0, 0], -Math.PI / 2, 'Khatt_Left_View');
-    }
   }
 
   return group;

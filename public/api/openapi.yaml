@@ -3,7 +3,7 @@ info:
   title: Designition AI Font & Motion API (ديزاينيشن AI)
   version: 2.0.0
   description: >
-    Query 190+ curated Arabic and English fonts and 216+ writing motion / match-cut video effects.
+    Query 190+ curated Arabic and English fonts and 52+ writing motion / match-cut video effects.
 servers:
   - url: https://masarvx123-design.github.io/designition-ai
     description: Designition AI GitHub Pages deployment
@@ -18,7 +18,7 @@ paths:
   /api/effects.json:
     get:
       operationId: getMotionEffects
-      summary: Get all 216+ Writing Motion & Match Cut video effects
+      summary: Get all 52+ Writing Motion & Match Cut video effects
       responses:
         "200":
           description: Full JSON catalog of motion effects

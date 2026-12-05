@@ -2,8 +2,8 @@
   "schema_version": "v1",
   "name_for_human": "Designition AI Font & Motion Studio (ديزاينيشن AI)",
   "name_for_model": "khatt_ai",
-  "description_for_human": "Browse 190+ Arabic & English fonts and generate 5-second Match Cut & Writing Motion videos with 216+ effects.",
-  "description_for_model": "Search 190+ Arabic & English fonts, recommend pairings, and generate 5-second Match Cut & Writing Motion video configurations across 216+ effects.",
+  "description_for_human": "Browse 190+ Arabic & English fonts and generate 5-second Match Cut & Writing Motion videos with 52+ effects.",
+  "description_for_model": "Search 190+ Arabic & English fonts, recommend pairings, and generate 5-second Match Cut & Writing Motion video configurations across 52+ effects.",
   "auth": {
     "type": "none"
   },

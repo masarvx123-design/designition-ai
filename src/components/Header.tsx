@@ -69,7 +69,7 @@ export function Header({
                 DESIGNITION AI
               </span>
               <span>•</span>
-              <span>{totalFonts}+ خطاً • +216 حركة • 50 صوتاً</span>
+              <span>{totalFonts}+ خطاً • 52 حركة أصلية • 1000+ ملحق</span>
             </div>
           </div>
         </div>
@@ -116,7 +116,7 @@ export function Header({
             title="مكتبة المؤثرات الصوتية المجانية (Z7 SFX Pack)"
           >
             <Volume2 className="h-4 w-4" />
-            <span className="hidden md:inline">أصوات SFX</span>
+            <span className="hidden md:inline">الملحقات والأصوات</span>
           </button>
 
           <button

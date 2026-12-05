@@ -88,16 +88,16 @@ export interface MotionEffect {
 }
 
 export const MOTION_CATEGORIES: { id: MotionCategory | 'all'; labelAr: string; labelEn: string }[] = [
-  { id: 'all', labelAr: 'الكل (216)', labelEn: 'All (216)' },
+  { id: 'all', labelAr: 'الكل (52)', labelEn: 'All (52)' },
   { id: 'match-cut', labelAr: 'ماتش كت (6)', labelEn: 'Match Cut' },
-  { id: 'writing-stroke', labelAr: 'عامود الكتابة | (30)', labelEn: 'Typewriter |' },
-  { id: 'animate-gsap', labelAr: 'مكتبة Animate & GSAP (72)', labelEn: 'Animate & GSAP' },
-  { id: 'rough-notation', labelAr: 'رسم وتظليل Rough (54)', labelEn: 'Rough Notation' },
-  { id: 'viral-captions', labelAr: 'تايبوجرافي الريلز 3D (54)', labelEn: 'Reels & 3D' },
+  { id: 'writing-stroke', labelAr: 'عامود الكتابة | (8)', labelEn: 'Typewriter |' },
+  { id: 'animate-gsap', labelAr: 'مكتبة Animate & GSAP (18)', labelEn: 'Animate & GSAP' },
+  { id: 'rough-notation', labelAr: 'رسم وتظليل Rough (10)', labelEn: 'Rough Notation' },
+  { id: 'viral-captions', labelAr: 'تايبوجرافي الريلز 3D (10)', labelEn: 'Reels & 3D' },
 ];
 
-const EFFECTS: MotionEffect[] = [
-  // 1. MATCH CUT (6 distinct real variants)
+export const MOTION_EFFECTS: MotionEffect[] = [
+  // 1. MATCH CUT (6)
   {
     id: 'match-cut-classic',
     nameAr: 'ماتش كت كلاسيك',
@@ -149,182 +149,115 @@ const EFFECTS: MotionEffect[] = [
     descriptionAr: 'ماتش كت مع شريط أخبار سفلي متزامن',
     recipe: { kind: 'match-cut', enter: 'none', loop: 'pulse', matchCutVariant: 'news-ticker' },
   },
+
+  // 2. TYPEWRITERJS / CURSOR | (8 unique)
+  {
+    id: 'typed-bar-dark-clean',
+    nameAr: 'عامود كتابة | داكن',
+    nameEn: 'Typed Cursor Dark |',
+    category: 'writing-stroke',
+    descriptionAr: 'عامود النص النابض | يكتب الكلمة بسلاسة على خلفية داكنة',
+    badge: 'شائع',
+    recipe: { kind: 'cursor', enter: 'none', loop: 'none', bg: 'dark', cursorStyle: 'bar' },
+  },
+  {
+    id: 'typed-bar-white-clean',
+    nameAr: 'عامود كتابة | أبيض',
+    nameEn: 'Typed Cursor White |',
+    category: 'writing-stroke',
+    descriptionAr: 'عامود النص البرتقالي | يكتب الكلمة على خلفية بيضاء نقية',
+    recipe: { kind: 'cursor', enter: 'none', loop: 'none', bg: 'white', cursorStyle: 'bar' },
+  },
+  {
+    id: 'typed-bar-orange-clean',
+    nameAr: 'عامود كتابة | استوديو برتقالي',
+    nameEn: 'Typed Cursor Orange |',
+    category: 'writing-stroke',
+    descriptionAr: 'عامود كتابة | مع تدرج استوديو دافئ',
+    recipe: { kind: 'cursor', enter: 'none', loop: 'none', bg: 'orange', cursorStyle: 'bar' },
+  },
+  {
+    id: 'typed-thick-dark-clean',
+    nameAr: 'ماسح ضوئي عمودي |',
+    nameEn: 'Thick Bar Sweep',
+    category: 'writing-stroke',
+    descriptionAr: 'عمود ضوئي برتقالي عريض يكشف الكلمة خلفه',
+    recipe: { kind: 'cursor', enter: 'none', loop: 'none', bg: 'dark', cursorStyle: 'thick' },
+  },
+  {
+    id: 'typed-term-dark-clean',
+    nameAr: 'فك تشفير الطرفية |',
+    nameEn: 'Terminal Decode |',
+    category: 'writing-stroke',
+    descriptionAr: 'كتابة تقنية بمؤشر | مع فك تشفير الرموز',
+    recipe: { kind: 'cursor', enter: 'none', loop: 'none', bg: 'dark', cursorStyle: 'terminal' },
+  },
+  {
+    id: 'typed-under-white-clean',
+    nameAr: 'كتابة | + تسطير متزامن',
+    nameEn: 'Cursor + Underline',
+    category: 'writing-stroke',
+    descriptionAr: 'كتابة بمؤشر | مع رسم خط برتقالي أسفل الكلمة',
+    recipe: { kind: 'cursor', enter: 'none', loop: 'none', bg: 'white', cursorStyle: 'underline' },
+  },
+  {
+    id: 'typed-high-white-clean',
+    nameAr: 'كتابة | + ماركر فوري',
+    nameEn: 'Cursor + Marker',
+    category: 'writing-stroke',
+    descriptionAr: 'كتابة بمؤشر | مع سحب تظليل لوني خلف الكلمة',
+    recipe: { kind: 'cursor', enter: 'none', loop: 'none', bg: 'white', cursorStyle: 'highlight' },
+  },
+  {
+    id: 'typed-bar-dark-float',
+    nameAr: 'كتابة | + طفو مستمر',
+    nameEn: 'Cursor + Float',
+    category: 'writing-stroke',
+    descriptionAr: 'كتابة بمؤشر | مع حركة طفو ناعمة بعد الاكتمال',
+    recipe: { kind: 'cursor', enter: 'none', loop: 'float', bg: 'dark', cursorStyle: 'bar' },
+  },
+
+  // 3. ANIMATE.CSS + GSAP (18 unique entrances)
+  { id: 'anim-bounceIn-none', nameAr: 'ارتداد للداخل', nameEn: 'BounceIn', category: 'animate-gsap', descriptionAr: 'دخول ارتدادي مرن من مكتبة Animate.css', recipe: { kind: 'kinetic', enter: 'bounceIn', loop: 'none', bg: 'white' } },
+  { id: 'anim-bounceInDown-none', nameAr: 'سقوط وارتداد علوي', nameEn: 'BounceInDown', category: 'animate-gsap', descriptionAr: 'سقوط من الأعلى مع ارتداد واقعي', recipe: { kind: 'kinetic', enter: 'bounceInDown', loop: 'none', bg: 'white' } },
+  { id: 'anim-bounceInUp-none', nameAr: 'صعود وارتداد سفلي', nameEn: 'BounceInUp', category: 'animate-gsap', descriptionAr: 'صعود من الأسفل مع ارتداد متزن', recipe: { kind: 'kinetic', enter: 'bounceInUp', loop: 'none', bg: 'white' } },
+  { id: 'anim-backInDown-none', nameAr: 'اندفاع خلفي من الأعلى', nameEn: 'BackInDown', category: 'animate-gsap', descriptionAr: 'دخول GSAP مع ارتداد عكسي ناعم', recipe: { kind: 'kinetic', enter: 'backInDown', loop: 'none', bg: 'white' } },
+  { id: 'anim-backInUp-none', nameAr: 'اندفاع خلفي من الأسفل', nameEn: 'BackInUp', category: 'animate-gsap', descriptionAr: 'صعود بتسارع خلفي وتوقف دقيق', recipe: { kind: 'kinetic', enter: 'backInUp', loop: 'none', bg: 'white' } },
+  { id: 'anim-backInRight-none', nameAr: 'دخول جانبي يمين', nameEn: 'BackInRight', category: 'animate-gsap', descriptionAr: 'انزلاق سريع من اليمين يناسب العربية', recipe: { kind: 'kinetic', enter: 'backInRight', loop: 'none', bg: 'white' } },
+  { id: 'anim-zoomIn-none', nameAr: 'تقريب GSAP سريع', nameEn: 'ZoomIn', category: 'animate-gsap', descriptionAr: 'تكبير أسي سلس من المركز', recipe: { kind: 'kinetic', enter: 'zoomIn', loop: 'none', bg: 'white' } },
+  { id: 'anim-zoomOutIn-none', nameAr: 'هبوط من حجم ضخم', nameEn: 'ZoomOutIn', category: 'animate-gsap', descriptionAr: 'ضربة دخول عملاقة تستقر في المنتصف', recipe: { kind: 'kinetic', enter: 'zoomOutIn', loop: 'none', bg: 'white' } },
+  { id: 'anim-flipInX-none', nameAr: 'قلب 3D أفقي', nameEn: 'FlipInX', category: 'animate-gsap', descriptionAr: 'دوران ثلاثي الأبعاد حول المحور الأفقي', recipe: { kind: 'kinetic', enter: 'flipInX', loop: 'none', bg: 'white' } },
+  { id: 'anim-flipInY-none', nameAr: 'قلب 3D عمودي', nameEn: 'FlipInY', category: 'animate-gsap', descriptionAr: 'دوران ثلاثي الأبعاد حول المحور العمودي', recipe: { kind: 'kinetic', enter: 'flipInY', loop: 'none', bg: 'white' } },
+  { id: 'anim-rotateIn-none', nameAr: 'دوران وقفل حاد', nameEn: 'RotateIn', category: 'animate-gsap', descriptionAr: 'دوران ديناميكي مع تكبير حتى الثبات', recipe: { kind: 'kinetic', enter: 'rotateIn', loop: 'none', bg: 'white' } },
+  { id: 'anim-lightSpeedInRight-none', nameAr: 'سرعة الضوء يمين', nameEn: 'LightSpeedInRight', category: 'animate-gsap', descriptionAr: 'اندفاع فائق السرعة مع إمالة وتمويه حركي', recipe: { kind: 'kinetic', enter: 'lightSpeedInRight', loop: 'none', bg: 'white' } },
+  { id: 'anim-lightSpeedInLeft-none', nameAr: 'سرعة الضوء يسار', nameEn: 'LightSpeedInLeft', category: 'animate-gsap', descriptionAr: 'اندفاع خاطف من اليسار بتأثير سرعة', recipe: { kind: 'kinetic', enter: 'lightSpeedInLeft', loop: 'none', bg: 'white' } },
+  { id: 'anim-jackInTheBox-none', nameAr: 'قفزة الصندوق المرن', nameEn: 'JackInTheBox', category: 'animate-gsap', descriptionAr: 'انبثاق زنبركي مع التفاف خفيف', recipe: { kind: 'kinetic', enter: 'jackInTheBox', loop: 'none', bg: 'white' } },
+  { id: 'anim-rollIn-none', nameAr: 'تدحرج ديناميكي', nameEn: 'RollIn', category: 'animate-gsap', descriptionAr: 'دخول متدحرج سلس إلى منتصف الشاشة', recipe: { kind: 'kinetic', enter: 'rollIn', loop: 'none', bg: 'white' } },
+  { id: 'anim-blurFocusIn-none', nameAr: 'سحب تركيز العدسة', nameEn: 'FocusPullIn', category: 'animate-gsap', descriptionAr: 'انتقال سينمائي من ضبابية العدسة إلى حدة تامة', recipe: { kind: 'kinetic', enter: 'blurFocusIn', loop: 'none', bg: 'white' } },
+  { id: 'anim-maskedRise-none', nameAr: 'كشف من قناع السطر', nameEn: 'MaskedLineRise', category: 'animate-gsap', descriptionAr: 'صعود حاد للكلمة من خلف قناع أفقي', recipe: { kind: 'kinetic', enter: 'maskedRise', loop: 'none', bg: 'white' } },
+  { id: 'anim-bounceIn-tada', nameAr: 'ارتداد + ضربة Tada', nameEn: 'BounceIn + Tada', category: 'animate-gsap', descriptionAr: 'دخول ارتدادي مع اهتزاز تفاعلي لافت', recipe: { kind: 'kinetic', enter: 'bounceIn', loop: 'tada', bg: 'white' } },
+
+  // 4. ROUGH NOTATION (10 unique)
+  { id: 'rough-highlight-0', nameAr: 'تظليل ماركر يدوي', nameEn: 'Rough Highlight', category: 'rough-notation', descriptionAr: 'سحب تظليل ماركر خلف الكلمة بأسلوب Rough Notation', recipe: { kind: 'kinetic', enter: 'zoomIn', loop: 'none', decorator: 'highlight', bg: 'white' } },
+  { id: 'rough-underline-0', nameAr: 'تسطير يدوي متحرك', nameEn: 'Rough Underline', category: 'rough-notation', descriptionAr: 'رسم خط برتقالي أسفل الكلمة', recipe: { kind: 'kinetic', enter: 'backInUp', loop: 'none', decorator: 'underline', bg: 'white' } },
+  { id: 'rough-doubleUnderline-0', nameAr: 'تسطير مزدوج يدوي', nameEn: 'Rough DoubleLine', category: 'rough-notation', descriptionAr: 'رسم خطين متوازيين أسفل الكلمة', recipe: { kind: 'kinetic', enter: 'zoomIn', loop: 'pulse', decorator: 'doubleUnderline', bg: 'white' } },
+  { id: 'rough-circle-0', nameAr: 'دائرة يدوية حول الكلمة', nameEn: 'Rough Circle', category: 'rough-notation', descriptionAr: 'رسم دائرة حرة تحيط بالنص لإبرازه', recipe: { kind: 'kinetic', enter: 'bounceIn', loop: 'none', decorator: 'circle', bg: 'white' } },
+  { id: 'rough-box-0', nameAr: 'صندوق مرسوم حول النص', nameEn: 'Rough Box', category: 'rough-notation', descriptionAr: 'إطار صندوقي يُرسم حول الكلمة', recipe: { kind: 'kinetic', enter: 'zoomIn', loop: 'none', decorator: 'box', bg: 'white' } },
+  { id: 'rough-bracket-0', nameAr: 'أقواس التوثيق', nameEn: 'Rough Brackets', category: 'rough-notation', descriptionAr: 'قوسان متقابلان يحتضنان النص', recipe: { kind: 'kinetic', enter: 'wipeCenter', loop: 'none', decorator: 'bracket', bg: 'white' } },
+  { id: 'rough-strike-0', nameAr: 'خط شطب متحرك', nameEn: 'Rough Strike', category: 'rough-notation', descriptionAr: 'خط شطب برتقالي يمر عبر الكلمة', recipe: { kind: 'kinetic', enter: 'zoomIn', loop: 'none', decorator: 'strike', bg: 'white' } },
+  { id: 'rough-cross-0', nameAr: 'علامة X يدوية', nameEn: 'Rough Cross', category: 'rough-notation', descriptionAr: 'رسم علامة X متقاطعة فوق الكلمة', recipe: { kind: 'kinetic', enter: 'bounceIn', loop: 'wobble', decorator: 'cross', bg: 'white' } },
+  { id: 'rough-pill-0', nameAr: 'كبسولة لونية بارزة', nameEn: 'Caption Pill', category: 'rough-notation', descriptionAr: 'ظهور داخل كبسولة لونية أنيقة', recipe: { kind: 'kinetic', enter: 'jackInTheBox', loop: 'pulse', decorator: 'pill', bg: 'white' } },
+  { id: 'rough-highlight-1', nameAr: 'ماركر على خلفية داكنة', nameEn: 'Rough Highlight Dark', category: 'rough-notation', descriptionAr: 'تظليل ماركر بتباين قوي على خلفية داكنة', recipe: { kind: 'kinetic', enter: 'flipInX', loop: 'heartBeat', decorator: 'highlight', bg: 'dark' } },
+
+  // 5. VIRAL REELS & 3D (10 unique)
+  { id: 'viral-extrude3d-0', nameAr: 'تجسيم 3D + ضربة هوك', nameEn: '3D Extrude Slam', category: 'viral-captions', descriptionAr: 'نص مجسم بـ 10 طبقات 3D مع ضربة دخول واهتزاز', recipe: { kind: 'kinetic', enter: 'zoomOutIn', loop: 'shakeX', decorator: 'extrude3d', bg: 'dark' } },
+  { id: 'viral-rgbSplit-0', nameAr: 'انقسام لوني RGB + هوك', nameEn: 'RGB Split Slam', category: 'viral-captions', descriptionAr: 'انقسام سيان وبرتقالي مع ارتطام قوي', recipe: { kind: 'kinetic', enter: 'zoomOutIn', loop: 'heartBeat', decorator: 'rgbSplit', bg: 'dark' } },
+  { id: 'viral-goldShine-0', nameAr: 'لمعان ذهبي فاخر', nameEn: 'Gold Foil Shine', category: 'viral-captions', descriptionAr: 'تدرج معدني ذهبي مع شعاع إضاءة متحرك', recipe: { kind: 'kinetic', enter: 'flipInY', loop: 'float', decorator: 'goldShine', bg: 'dark' } },
+  { id: 'viral-sticker-0', nameAr: 'ملصق 3D بحدود بيضاء', nameEn: '3D Sticker Pop', category: 'viral-captions', descriptionAr: 'ملصق بحدود بيضاء سميكة وظل عميق يقفز للشاشة', recipe: { kind: 'kinetic', enter: 'jackInTheBox', loop: 'tada', decorator: 'sticker', bg: 'orange' } },
+  { id: 'viral-pill-0', nameAr: 'كبسولة ريلز + شد مطاطي', nameEn: 'Reels Pill Rubber', category: 'viral-captions', descriptionAr: 'كبسولة لونية للريلز مع مطاطية مستمرة', recipe: { kind: 'kinetic', enter: 'wipeCenter', loop: 'rubberBand', decorator: 'pill', bg: 'orange' } },
+  { id: 'viral-none-0', nameAr: 'هوك عملاق + اهتزاز', nameEn: 'Slam Hook Dark', category: 'viral-captions', descriptionAr: 'ضربة هوك لأول ثانية في الريلز على خلفية داكنة', recipe: { kind: 'kinetic', enter: 'zoomOutIn', loop: 'shakeX', decorator: 'none', bg: 'dark' } },
+  { id: 'viral-none-2', nameAr: 'سحب خاطف + إمالة', nameEn: 'Whip Speed Skew', category: 'viral-captions', descriptionAr: 'اندفاع جانبي سريع مع إمالة إيقاعية', recipe: { kind: 'kinetic', enter: 'lightSpeedInRight', loop: 'skewPulse', decorator: 'none', bg: 'dark' } },
+  { id: 'viral-none-5', nameAr: 'سقوط جيلي مرن', nameEn: 'Drop Jello', category: 'viral-captions', descriptionAr: 'سقوط من الأعلى مع مرونة جيلي حية', recipe: { kind: 'kinetic', enter: 'bounceInDown', loop: 'jello', decorator: 'none', bg: 'white' } },
+  { id: 'viral-none-6', nameAr: 'تعليق وبندول متأرجح', nameEn: 'Hang Swing', category: 'viral-captions', descriptionAr: 'دخول علوي مع تأرجح بندول سلس', recipe: { kind: 'kinetic', enter: 'backInDown', loop: 'swing', decorator: 'none', bg: 'white' } },
+  { id: 'viral-none-7', nameAr: 'عدسة متوسعة + نبض', nameEn: 'Iris Open Pulse', category: 'viral-captions', descriptionAr: 'انفتاح دائري من المركز مع نبضة مستمرة', recipe: { kind: 'kinetic', enter: 'irisOpen', loop: 'pulse', decorator: 'none', bg: 'dark' } },
 ];
-
-// 2. TYPEWRITERJS / TYPED.JS CURSOR | (30 real variants)
-const CURSOR_STYLES: Array<{ id: string; ar: string; en: string; style: MotionRecipe['cursorStyle']; bg: 'white' | 'dark' | 'orange'; dec?: DecoratorType }> = [
-  { id: 'bar-dark', ar: 'عامود كتابة | داكن', en: 'Typed Cursor Dark |', style: 'bar', bg: 'dark' },
-  { id: 'bar-white', ar: 'عامود كتابة | أبيض', en: 'Typed Cursor White |', style: 'bar', bg: 'white' },
-  { id: 'bar-orange', ar: 'عامود كتابة | برتقالي', en: 'Typed Cursor Orange |', style: 'bar', bg: 'orange' },
-  { id: 'thick-dark', ar: 'ماسح ضوئي | داكن', en: 'Thick Bar Sweep Dark', style: 'thick', bg: 'dark' },
-  { id: 'thick-white', ar: 'ماسح ضوئي | أبيض', en: 'Thick Bar Sweep White', style: 'thick', bg: 'white' },
-  { id: 'term-dark', ar: 'فك تشفير الطرفية |', en: 'Terminal Decode |', style: 'terminal', bg: 'dark' },
-  { id: 'under-white', ar: 'كتابة | + تسطير أبيض', en: 'Cursor + Underline White', style: 'underline', bg: 'white' },
-  { id: 'under-dark', ar: 'كتابة | + تسطير داكن', en: 'Cursor + Underline Dark', style: 'underline', bg: 'dark' },
-  { id: 'high-white', ar: 'كتابة | + ماركر أبيض', en: 'Cursor + Marker White', style: 'highlight', bg: 'white' },
-  { id: 'high-dark', ar: 'كتابة | + ماركر داكن', en: 'Cursor + Marker Dark', style: 'highlight', bg: 'dark' },
-];
-
-const CURSOR_LOOPS: Array<{ id: string; ar: string; en: string; loop: LoopAnim }> = [
-  { id: 'clean', ar: 'ثابت', en: 'Clean', loop: 'none' },
-  { id: 'pulse', ar: '+ نبضة', en: 'Pulse', loop: 'pulse' },
-  { id: 'float', ar: '+ طفو', en: 'Float', loop: 'float' },
-];
-
-for (const cs of CURSOR_STYLES) {
-  for (const cl of CURSOR_LOOPS) {
-    EFFECTS.push({
-      id: `typed-${cs.id}-${cl.id}`,
-      nameAr: `${cs.ar} ${cl.ar === 'ثابت' ? '' : cl.ar}`.trim(),
-      nameEn: `${cs.en} ${cl.en === 'Clean' ? '' : cl.en}`.trim(),
-      category: 'writing-stroke',
-      descriptionAr: 'تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية',
-      badge: cs.id === 'bar-dark' && cl.id === 'clean' ? 'شائع' : undefined,
-      recipe: {
-        kind: 'cursor',
-        enter: 'none',
-        loop: cl.loop,
-        bg: cs.bg,
-        cursorStyle: cs.style,
-      },
-    });
-  }
-}
-
-// 3. ANIMATE.CSS + GSAP KINETIC ENTRANCES & LOOPS (24 entrances x 3 loops = 72 real effects)
-const ANIMATE_ENTRANCES: Array<{ id: EnterAnim; ar: string; en: string }> = [
-  { id: 'bounceIn', ar: 'ارتداد للداخل', en: 'BounceIn' },
-  { id: 'bounceInDown', ar: 'سقوط وارتداد علوي', en: 'BounceInDown' },
-  { id: 'bounceInUp', ar: 'صعود وارتداد سفلي', en: 'BounceInUp' },
-  { id: 'bounceInLeft', ar: 'دخول ارتدادي يسار', en: 'BounceInLeft' },
-  { id: 'bounceInRight', ar: 'دخول ارتدادي يمين', en: 'BounceInRight' },
-  { id: 'backInDown', ar: 'اندفاع خلفي من الأعلى', en: 'BackInDown' },
-  { id: 'backInUp', ar: 'اندفاع خلفي من الأسفل', en: 'BackInUp' },
-  { id: 'backInLeft', ar: 'اندفاع خلفي يسار', en: 'BackInLeft' },
-  { id: 'backInRight', ar: 'اندفاع خلفي يمين', en: 'BackInRight' },
-  { id: 'zoomIn', ar: 'تقريب GSAP سريع', en: 'ZoomIn' },
-  { id: 'zoomInDown', ar: 'تقريب وسقوط علوي', en: 'ZoomInDown' },
-  { id: 'zoomInUp', ar: 'تقريب وصعود سفلي', en: 'ZoomInUp' },
-  { id: 'zoomOutIn', ar: 'هبوط من حجم ضخم', en: 'ZoomOutIn' },
-  { id: 'flipInX', ar: 'قلب 3D أفقي', en: 'FlipInX' },
-  { id: 'flipInY', ar: 'قلب 3D عمودي', en: 'FlipInY' },
-  { id: 'rotateIn', ar: 'دوران وقفل حاد', en: 'RotateIn' },
-  { id: 'rotateInDownLeft', ar: 'دوران مائل يسار', en: 'RotateInDownLeft' },
-  { id: 'rotateInDownRight', ar: 'دوران مائل يمين', en: 'RotateInDownRight' },
-  { id: 'lightSpeedInRight', ar: 'سرعة الضوء يمين', en: 'LightSpeedInRight' },
-  { id: 'lightSpeedInLeft', ar: 'سرعة الضوء يسار', en: 'LightSpeedInLeft' },
-  { id: 'jackInTheBox', ar: 'قفزة الصندوق المرن', en: 'JackInTheBox' },
-  { id: 'rollIn', ar: 'تدحرج ديناميكي', en: 'RollIn' },
-  { id: 'blurFocusIn', ar: 'سحب تركيز العدسة', en: 'FocusPullIn' },
-  { id: 'maskedRise', ar: 'كشف من قناع السطر', en: 'MaskedLineRise' },
-];
-
-const ANIMATE_LOOPS: Array<{ id: LoopAnim; ar: string; en: string }> = [
-  { id: 'none', ar: '', en: '' },
-  { id: 'rubberBand', ar: '+ شد مطاطي', en: '+ RubberBand' },
-  { id: 'tada', ar: '+ ضربة Tada', en: '+ Tada' },
-];
-
-for (const ent of ANIMATE_ENTRANCES) {
-  for (const lp of ANIMATE_LOOPS) {
-    EFFECTS.push({
-      id: `anim-${ent.id}-${lp.id}`,
-      nameAr: `${ent.ar} ${lp.ar}`.trim(),
-      nameEn: `${ent.en} ${lp.en}`.trim(),
-      category: 'animate-gsap',
-      descriptionAr: 'حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص',
-      recipe: {
-        kind: 'kinetic',
-        enter: ent.id,
-        loop: lp.id,
-        bg: 'white',
-      },
-    });
-  }
-}
-
-// 4. ROUGH NOTATION HAND-DRAWN ANNOTATIONS (9 decorators x 6 combos = 54 real effects)
-const ROUGH_DECORATORS: Array<{ id: DecoratorType; ar: string; en: string }> = [
-  { id: 'highlight', ar: 'تظليل ماركر', en: 'Rough Highlight' },
-  { id: 'underline', ar: 'تسطير يدوي', en: 'Rough Underline' },
-  { id: 'doubleUnderline', ar: 'تسطير مزدوج', en: 'Rough DoubleLine' },
-  { id: 'circle', ar: 'دائرة يدوية', en: 'Rough Circle' },
-  { id: 'box', ar: 'صندوق مرسوم', en: 'Rough Box' },
-  { id: 'bracket', ar: 'أقواس التوثيق', en: 'Rough Brackets' },
-  { id: 'strike', ar: 'خط شطب', en: 'Rough Strike' },
-  { id: 'cross', ar: 'علامة X يدوية', en: 'Rough Cross' },
-  { id: 'pill', ar: 'كبسولة لونية', en: 'Caption Pill' },
-];
-
-const ROUGH_COMBOS: Array<{ ent: EnterAnim; lp: LoopAnim; bg: 'white' | 'dark'; ar: string; en: string }> = [
-  { ent: 'zoomIn', lp: 'none', bg: 'white', ar: '(أبيض)', en: 'White' },
-  { ent: 'zoomIn', lp: 'none', bg: 'dark', ar: '(داكن)', en: 'Dark' },
-  { ent: 'backInUp', lp: 'pulse', bg: 'white', ar: '+ صعود ونبض', en: '+ BackUp Pulse' },
-  { ent: 'bounceIn', lp: 'wobble', bg: 'white', ar: '+ ارتداد واهتزاز', en: '+ Bounce Wobble' },
-  { ent: 'wipeRTL', lp: 'jello', bg: 'white', ar: '+ مسح RTL', en: '+ Wipe RTL' },
-  { ent: 'flipInX', lp: 'heartBeat', bg: 'dark', ar: '+ قلب 3D داكن', en: '+ Flip3D Dark' },
-];
-
-for (const rd of ROUGH_DECORATORS) {
-  for (let idx = 0; idx < ROUGH_COMBOS.length; idx++) {
-    const rc = ROUGH_COMBOS[idx];
-    EFFECTS.push({
-      id: `rough-${rd.id}-${idx}`,
-      nameAr: `${rd.ar} ${rc.ar}`,
-      nameEn: `${rd.en} ${rc.en}`,
-      category: 'rough-notation',
-      descriptionAr: 'رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص',
-      recipe: {
-        kind: 'kinetic',
-        enter: rc.ent,
-        loop: rc.lp,
-        decorator: rd.id,
-        bg: rc.bg,
-      },
-    });
-  }
-}
-
-// 5. VIRAL REELS, 3D EXTRUDE, RGB SPLIT & STICKER POP (54 real high-impact effects)
-const VIRAL_STYLES: Array<{ dec: DecoratorType; ar: string; en: string }> = [
-  { dec: 'extrude3d', ar: 'تجسيم 3D', en: '3D Extrude' },
-  { dec: 'rgbSplit', ar: 'انقسام RGB', en: 'RGB Split' },
-  { dec: 'goldShine', ar: 'لمعان ذهبي', en: 'Gold Shine' },
-  { dec: 'sticker', ar: 'ملصق 3D', en: '3D Sticker' },
-  { dec: 'pill', ar: 'كبسولة ريلز', en: 'Reels Pill' },
-  { dec: 'none', ar: 'تايبوجرافي صافي', en: 'Pure Kinetic' },
-];
-
-const VIRAL_MOTIONS: Array<{ ent: EnterAnim; lp: LoopAnim; bg: 'white' | 'dark' | 'orange'; ar: string; en: string }> = [
-  { ent: 'zoomOutIn', lp: 'shakeX', bg: 'dark', ar: 'ضربة هوك داكنة', en: 'Slam Hook Dark' },
-  { ent: 'zoomOutIn', lp: 'heartBeat', bg: 'white', ar: 'ضربة هوك بيضاء', en: 'Slam Hook White' },
-  { ent: 'lightSpeedInRight', lp: 'skewPulse', bg: 'dark', ar: 'اندفاع خاطف', en: 'Whip Speed' },
-  { ent: 'jackInTheBox', lp: 'tada', bg: 'orange', ar: 'انفجار تفاعلي', en: 'Jack Tada' },
-  { ent: 'flipInY', lp: 'float', bg: 'dark', ar: 'قلب 3D وطفو', en: 'Flip3D Float' },
-  { ent: 'bounceInDown', lp: 'jello', bg: 'white', ar: 'سقوط جيلي مرن', en: 'Drop Jello' },
-  { ent: 'backInDown', lp: 'swing', bg: 'white', ar: 'تعليق وبندول', en: 'Hang Swing' },
-  { ent: 'irisOpen', lp: 'pulse', bg: 'dark', ar: 'عدسة متوسعة', en: 'Iris Pulse' },
-  { ent: 'wipeCenter', lp: 'rubberBand', bg: 'orange', ar: 'ستارة ومطاط', en: 'Curtain Rubber' },
-];
-
-for (const vs of VIRAL_STYLES) {
-  for (let idx = 0; idx < VIRAL_MOTIONS.length; idx++) {
-    const vm = VIRAL_MOTIONS[idx];
-    EFFECTS.push({
-      id: `viral-${vs.dec}-${idx}`,
-      nameAr: `${vs.ar} • ${vm.ar}`,
-      nameEn: `${vs.en} • ${vm.en}`,
-      category: 'viral-captions',
-      descriptionAr: 'تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة',
-      recipe: {
-        kind: 'kinetic',
-        enter: vm.ent,
-        loop: vm.lp,
-        decorator: vs.dec,
-        bg: vm.bg,
-      },
-    });
-  }
-}
-
-export const MOTION_EFFECTS: MotionEffect[] = EFFECTS;

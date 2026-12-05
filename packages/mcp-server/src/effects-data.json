@@ -85,7 +85,7 @@
     "nameAr": "عامود كتابة | داكن",
     "nameEn": "Typed Cursor Dark |",
     "category": "writing-stroke",
-    "descriptionAr": "تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية",
+    "descriptionAr": "عامود النص النابض | يكتب الكلمة بسلاسة على خلفية داكنة",
     "badge": "شائع",
     "recipe": {
       "kind": "cursor",
@@ -96,198 +96,44 @@
     }
   },
   {
-    "id": "typed-bar-dark-pulse",
-    "nameAr": "عامود كتابة | داكن + نبضة",
-    "nameEn": "Typed Cursor Dark | Pulse",
-    "category": "writing-stroke",
-    "descriptionAr": "تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية",
-    "recipe": {
-      "kind": "cursor",
-      "enter": "none",
-      "loop": "pulse",
-      "bg": "dark",
-      "cursorStyle": "bar"
-    }
-  },
-  {
-    "id": "typed-bar-dark-float",
-    "nameAr": "عامود كتابة | داكن + طفو",
-    "nameEn": "Typed Cursor Dark | Float",
-    "category": "writing-stroke",
-    "descriptionAr": "تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية",
-    "recipe": {
-      "kind": "cursor",
-      "enter": "none",
-      "loop": "float",
-      "bg": "dark",
-      "cursorStyle": "bar"
-    }
-  },
-  {
     "id": "typed-bar-white-clean",
     "nameAr": "عامود كتابة | أبيض",
     "nameEn": "Typed Cursor White |",
     "category": "writing-stroke",
-    "descriptionAr": "تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية",
+    "descriptionAr": "عامود النص البرتقالي | يكتب الكلمة على خلفية بيضاء نقية",
     "recipe": {
       "kind": "cursor",
       "enter": "none",
       "loop": "none",
-      "bg": "white",
-      "cursorStyle": "bar"
-    }
-  },
-  {
-    "id": "typed-bar-white-pulse",
-    "nameAr": "عامود كتابة | أبيض + نبضة",
-    "nameEn": "Typed Cursor White | Pulse",
-    "category": "writing-stroke",
-    "descriptionAr": "تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية",
-    "recipe": {
-      "kind": "cursor",
-      "enter": "none",
-      "loop": "pulse",
-      "bg": "white",
-      "cursorStyle": "bar"
-    }
-  },
-  {
-    "id": "typed-bar-white-float",
-    "nameAr": "عامود كتابة | أبيض + طفو",
-    "nameEn": "Typed Cursor White | Float",
-    "category": "writing-stroke",
-    "descriptionAr": "تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية",
-    "recipe": {
-      "kind": "cursor",
-      "enter": "none",
-      "loop": "float",
       "bg": "white",
       "cursorStyle": "bar"
     }
   },
   {
     "id": "typed-bar-orange-clean",
-    "nameAr": "عامود كتابة | برتقالي",
+    "nameAr": "عامود كتابة | استوديو برتقالي",
     "nameEn": "Typed Cursor Orange |",
     "category": "writing-stroke",
-    "descriptionAr": "تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية",
+    "descriptionAr": "عامود كتابة | مع تدرج استوديو دافئ",
     "recipe": {
       "kind": "cursor",
       "enter": "none",
       "loop": "none",
-      "bg": "orange",
-      "cursorStyle": "bar"
-    }
-  },
-  {
-    "id": "typed-bar-orange-pulse",
-    "nameAr": "عامود كتابة | برتقالي + نبضة",
-    "nameEn": "Typed Cursor Orange | Pulse",
-    "category": "writing-stroke",
-    "descriptionAr": "تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية",
-    "recipe": {
-      "kind": "cursor",
-      "enter": "none",
-      "loop": "pulse",
-      "bg": "orange",
-      "cursorStyle": "bar"
-    }
-  },
-  {
-    "id": "typed-bar-orange-float",
-    "nameAr": "عامود كتابة | برتقالي + طفو",
-    "nameEn": "Typed Cursor Orange | Float",
-    "category": "writing-stroke",
-    "descriptionAr": "تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية",
-    "recipe": {
-      "kind": "cursor",
-      "enter": "none",
-      "loop": "float",
       "bg": "orange",
       "cursorStyle": "bar"
     }
   },
   {
     "id": "typed-thick-dark-clean",
-    "nameAr": "ماسح ضوئي | داكن",
-    "nameEn": "Thick Bar Sweep Dark",
+    "nameAr": "ماسح ضوئي عمودي |",
+    "nameEn": "Thick Bar Sweep",
     "category": "writing-stroke",
-    "descriptionAr": "تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية",
+    "descriptionAr": "عمود ضوئي برتقالي عريض يكشف الكلمة خلفه",
     "recipe": {
       "kind": "cursor",
       "enter": "none",
       "loop": "none",
       "bg": "dark",
-      "cursorStyle": "thick"
-    }
-  },
-  {
-    "id": "typed-thick-dark-pulse",
-    "nameAr": "ماسح ضوئي | داكن + نبضة",
-    "nameEn": "Thick Bar Sweep Dark Pulse",
-    "category": "writing-stroke",
-    "descriptionAr": "تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية",
-    "recipe": {
-      "kind": "cursor",
-      "enter": "none",
-      "loop": "pulse",
-      "bg": "dark",
-      "cursorStyle": "thick"
-    }
-  },
-  {
-    "id": "typed-thick-dark-float",
-    "nameAr": "ماسح ضوئي | داكن + طفو",
-    "nameEn": "Thick Bar Sweep Dark Float",
-    "category": "writing-stroke",
-    "descriptionAr": "تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية",
-    "recipe": {
-      "kind": "cursor",
-      "enter": "none",
-      "loop": "float",
-      "bg": "dark",
-      "cursorStyle": "thick"
-    }
-  },
-  {
-    "id": "typed-thick-white-clean",
-    "nameAr": "ماسح ضوئي | أبيض",
-    "nameEn": "Thick Bar Sweep White",
-    "category": "writing-stroke",
-    "descriptionAr": "تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية",
-    "recipe": {
-      "kind": "cursor",
-      "enter": "none",
-      "loop": "none",
-      "bg": "white",
-      "cursorStyle": "thick"
-    }
-  },
-  {
-    "id": "typed-thick-white-pulse",
-    "nameAr": "ماسح ضوئي | أبيض + نبضة",
-    "nameEn": "Thick Bar Sweep White Pulse",
-    "category": "writing-stroke",
-    "descriptionAr": "تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية",
-    "recipe": {
-      "kind": "cursor",
-      "enter": "none",
-      "loop": "pulse",
-      "bg": "white",
-      "cursorStyle": "thick"
-    }
-  },
-  {
-    "id": "typed-thick-white-float",
-    "nameAr": "ماسح ضوئي | أبيض + طفو",
-    "nameEn": "Thick Bar Sweep White Float",
-    "category": "writing-stroke",
-    "descriptionAr": "تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية",
-    "recipe": {
-      "kind": "cursor",
-      "enter": "none",
-      "loop": "float",
-      "bg": "white",
       "cursorStyle": "thick"
     }
   },
@@ -296,133 +142,35 @@
     "nameAr": "فك تشفير الطرفية |",
     "nameEn": "Terminal Decode |",
     "category": "writing-stroke",
-    "descriptionAr": "تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية",
+    "descriptionAr": "كتابة تقنية بمؤشر | مع فك تشفير الرموز",
     "recipe": {
       "kind": "cursor",
       "enter": "none",
       "loop": "none",
-      "bg": "dark",
-      "cursorStyle": "terminal"
-    }
-  },
-  {
-    "id": "typed-term-dark-pulse",
-    "nameAr": "فك تشفير الطرفية | + نبضة",
-    "nameEn": "Terminal Decode | Pulse",
-    "category": "writing-stroke",
-    "descriptionAr": "تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية",
-    "recipe": {
-      "kind": "cursor",
-      "enter": "none",
-      "loop": "pulse",
-      "bg": "dark",
-      "cursorStyle": "terminal"
-    }
-  },
-  {
-    "id": "typed-term-dark-float",
-    "nameAr": "فك تشفير الطرفية | + طفو",
-    "nameEn": "Terminal Decode | Float",
-    "category": "writing-stroke",
-    "descriptionAr": "تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية",
-    "recipe": {
-      "kind": "cursor",
-      "enter": "none",
-      "loop": "float",
       "bg": "dark",
       "cursorStyle": "terminal"
     }
   },
   {
     "id": "typed-under-white-clean",
-    "nameAr": "كتابة | + تسطير أبيض",
-    "nameEn": "Cursor + Underline White",
+    "nameAr": "كتابة | + تسطير متزامن",
+    "nameEn": "Cursor + Underline",
     "category": "writing-stroke",
-    "descriptionAr": "تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية",
+    "descriptionAr": "كتابة بمؤشر | مع رسم خط برتقالي أسفل الكلمة",
     "recipe": {
       "kind": "cursor",
       "enter": "none",
       "loop": "none",
       "bg": "white",
-      "cursorStyle": "underline"
-    }
-  },
-  {
-    "id": "typed-under-white-pulse",
-    "nameAr": "كتابة | + تسطير أبيض + نبضة",
-    "nameEn": "Cursor + Underline White Pulse",
-    "category": "writing-stroke",
-    "descriptionAr": "تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية",
-    "recipe": {
-      "kind": "cursor",
-      "enter": "none",
-      "loop": "pulse",
-      "bg": "white",
-      "cursorStyle": "underline"
-    }
-  },
-  {
-    "id": "typed-under-white-float",
-    "nameAr": "كتابة | + تسطير أبيض + طفو",
-    "nameEn": "Cursor + Underline White Float",
-    "category": "writing-stroke",
-    "descriptionAr": "تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية",
-    "recipe": {
-      "kind": "cursor",
-      "enter": "none",
-      "loop": "float",
-      "bg": "white",
-      "cursorStyle": "underline"
-    }
-  },
-  {
-    "id": "typed-under-dark-clean",
-    "nameAr": "كتابة | + تسطير داكن",
-    "nameEn": "Cursor + Underline Dark",
-    "category": "writing-stroke",
-    "descriptionAr": "تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية",
-    "recipe": {
-      "kind": "cursor",
-      "enter": "none",
-      "loop": "none",
-      "bg": "dark",
-      "cursorStyle": "underline"
-    }
-  },
-  {
-    "id": "typed-under-dark-pulse",
-    "nameAr": "كتابة | + تسطير داكن + نبضة",
-    "nameEn": "Cursor + Underline Dark Pulse",
-    "category": "writing-stroke",
-    "descriptionAr": "تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية",
-    "recipe": {
-      "kind": "cursor",
-      "enter": "none",
-      "loop": "pulse",
-      "bg": "dark",
-      "cursorStyle": "underline"
-    }
-  },
-  {
-    "id": "typed-under-dark-float",
-    "nameAr": "كتابة | + تسطير داكن + طفو",
-    "nameEn": "Cursor + Underline Dark Float",
-    "category": "writing-stroke",
-    "descriptionAr": "تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية",
-    "recipe": {
-      "kind": "cursor",
-      "enter": "none",
-      "loop": "float",
-      "bg": "dark",
       "cursorStyle": "underline"
     }
   },
   {
     "id": "typed-high-white-clean",
-    "nameAr": "كتابة | + ماركر أبيض",
-    "nameEn": "Cursor + Marker White",
+    "nameAr": "كتابة | + ماركر فوري",
+    "nameEn": "Cursor + Marker",
     "category": "writing-stroke",
-    "descriptionAr": "تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية",
+    "descriptionAr": "كتابة بمؤشر | مع سحب تظليل لوني خلف الكلمة",
     "recipe": {
       "kind": "cursor",
       "enter": "none",
@@ -432,73 +180,17 @@
     }
   },
   {
-    "id": "typed-high-white-pulse",
-    "nameAr": "كتابة | + ماركر أبيض + نبضة",
-    "nameEn": "Cursor + Marker White Pulse",
+    "id": "typed-bar-dark-float",
+    "nameAr": "كتابة | + طفو مستمر",
+    "nameEn": "Cursor + Float",
     "category": "writing-stroke",
-    "descriptionAr": "تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية",
-    "recipe": {
-      "kind": "cursor",
-      "enter": "none",
-      "loop": "pulse",
-      "bg": "white",
-      "cursorStyle": "highlight"
-    }
-  },
-  {
-    "id": "typed-high-white-float",
-    "nameAr": "كتابة | + ماركر أبيض + طفو",
-    "nameEn": "Cursor + Marker White Float",
-    "category": "writing-stroke",
-    "descriptionAr": "تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية",
-    "recipe": {
-      "kind": "cursor",
-      "enter": "none",
-      "loop": "float",
-      "bg": "white",
-      "cursorStyle": "highlight"
-    }
-  },
-  {
-    "id": "typed-high-dark-clean",
-    "nameAr": "كتابة | + ماركر داكن",
-    "nameEn": "Cursor + Marker Dark",
-    "category": "writing-stroke",
-    "descriptionAr": "تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية",
-    "recipe": {
-      "kind": "cursor",
-      "enter": "none",
-      "loop": "none",
-      "bg": "dark",
-      "cursorStyle": "highlight"
-    }
-  },
-  {
-    "id": "typed-high-dark-pulse",
-    "nameAr": "كتابة | + ماركر داكن + نبضة",
-    "nameEn": "Cursor + Marker Dark Pulse",
-    "category": "writing-stroke",
-    "descriptionAr": "تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية",
-    "recipe": {
-      "kind": "cursor",
-      "enter": "none",
-      "loop": "pulse",
-      "bg": "dark",
-      "cursorStyle": "highlight"
-    }
-  },
-  {
-    "id": "typed-high-dark-float",
-    "nameAr": "كتابة | + ماركر داكن + طفو",
-    "nameEn": "Cursor + Marker Dark Float",
-    "category": "writing-stroke",
-    "descriptionAr": "تأثير TypewriterJS مع عامود النص النابض | دون تقطيع الحروف العربية",
+    "descriptionAr": "كتابة بمؤشر | مع حركة طفو ناعمة بعد الاكتمال",
     "recipe": {
       "kind": "cursor",
       "enter": "none",
       "loop": "float",
       "bg": "dark",
-      "cursorStyle": "highlight"
+      "cursorStyle": "bar"
     }
   },
   {
@@ -506,37 +198,11 @@
     "nameAr": "ارتداد للداخل",
     "nameEn": "BounceIn",
     "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
+    "descriptionAr": "دخول ارتدادي مرن من مكتبة Animate.css",
     "recipe": {
       "kind": "kinetic",
       "enter": "bounceIn",
       "loop": "none",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-bounceIn-rubberBand",
-    "nameAr": "ارتداد للداخل + شد مطاطي",
-    "nameEn": "BounceIn + RubberBand",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "bounceIn",
-      "loop": "rubberBand",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-bounceIn-tada",
-    "nameAr": "ارتداد للداخل + ضربة Tada",
-    "nameEn": "BounceIn + Tada",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "bounceIn",
-      "loop": "tada",
       "bg": "white"
     }
   },
@@ -545,37 +211,11 @@
     "nameAr": "سقوط وارتداد علوي",
     "nameEn": "BounceInDown",
     "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
+    "descriptionAr": "سقوط من الأعلى مع ارتداد واقعي",
     "recipe": {
       "kind": "kinetic",
       "enter": "bounceInDown",
       "loop": "none",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-bounceInDown-rubberBand",
-    "nameAr": "سقوط وارتداد علوي + شد مطاطي",
-    "nameEn": "BounceInDown + RubberBand",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "bounceInDown",
-      "loop": "rubberBand",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-bounceInDown-tada",
-    "nameAr": "سقوط وارتداد علوي + ضربة Tada",
-    "nameEn": "BounceInDown + Tada",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "bounceInDown",
-      "loop": "tada",
       "bg": "white"
     }
   },
@@ -584,115 +224,11 @@
     "nameAr": "صعود وارتداد سفلي",
     "nameEn": "BounceInUp",
     "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
+    "descriptionAr": "صعود من الأسفل مع ارتداد متزن",
     "recipe": {
       "kind": "kinetic",
       "enter": "bounceInUp",
       "loop": "none",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-bounceInUp-rubberBand",
-    "nameAr": "صعود وارتداد سفلي + شد مطاطي",
-    "nameEn": "BounceInUp + RubberBand",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "bounceInUp",
-      "loop": "rubberBand",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-bounceInUp-tada",
-    "nameAr": "صعود وارتداد سفلي + ضربة Tada",
-    "nameEn": "BounceInUp + Tada",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "bounceInUp",
-      "loop": "tada",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-bounceInLeft-none",
-    "nameAr": "دخول ارتدادي يسار",
-    "nameEn": "BounceInLeft",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "bounceInLeft",
-      "loop": "none",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-bounceInLeft-rubberBand",
-    "nameAr": "دخول ارتدادي يسار + شد مطاطي",
-    "nameEn": "BounceInLeft + RubberBand",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "bounceInLeft",
-      "loop": "rubberBand",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-bounceInLeft-tada",
-    "nameAr": "دخول ارتدادي يسار + ضربة Tada",
-    "nameEn": "BounceInLeft + Tada",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "bounceInLeft",
-      "loop": "tada",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-bounceInRight-none",
-    "nameAr": "دخول ارتدادي يمين",
-    "nameEn": "BounceInRight",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "bounceInRight",
-      "loop": "none",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-bounceInRight-rubberBand",
-    "nameAr": "دخول ارتدادي يمين + شد مطاطي",
-    "nameEn": "BounceInRight + RubberBand",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "bounceInRight",
-      "loop": "rubberBand",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-bounceInRight-tada",
-    "nameAr": "دخول ارتدادي يمين + ضربة Tada",
-    "nameEn": "BounceInRight + Tada",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "bounceInRight",
-      "loop": "tada",
       "bg": "white"
     }
   },
@@ -701,37 +237,11 @@
     "nameAr": "اندفاع خلفي من الأعلى",
     "nameEn": "BackInDown",
     "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
+    "descriptionAr": "دخول GSAP مع ارتداد عكسي ناعم",
     "recipe": {
       "kind": "kinetic",
       "enter": "backInDown",
       "loop": "none",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-backInDown-rubberBand",
-    "nameAr": "اندفاع خلفي من الأعلى + شد مطاطي",
-    "nameEn": "BackInDown + RubberBand",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "backInDown",
-      "loop": "rubberBand",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-backInDown-tada",
-    "nameAr": "اندفاع خلفي من الأعلى + ضربة Tada",
-    "nameEn": "BackInDown + Tada",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "backInDown",
-      "loop": "tada",
       "bg": "white"
     }
   },
@@ -740,115 +250,24 @@
     "nameAr": "اندفاع خلفي من الأسفل",
     "nameEn": "BackInUp",
     "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
+    "descriptionAr": "صعود بتسارع خلفي وتوقف دقيق",
     "recipe": {
       "kind": "kinetic",
       "enter": "backInUp",
       "loop": "none",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-backInUp-rubberBand",
-    "nameAr": "اندفاع خلفي من الأسفل + شد مطاطي",
-    "nameEn": "BackInUp + RubberBand",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "backInUp",
-      "loop": "rubberBand",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-backInUp-tada",
-    "nameAr": "اندفاع خلفي من الأسفل + ضربة Tada",
-    "nameEn": "BackInUp + Tada",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "backInUp",
-      "loop": "tada",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-backInLeft-none",
-    "nameAr": "اندفاع خلفي يسار",
-    "nameEn": "BackInLeft",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "backInLeft",
-      "loop": "none",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-backInLeft-rubberBand",
-    "nameAr": "اندفاع خلفي يسار + شد مطاطي",
-    "nameEn": "BackInLeft + RubberBand",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "backInLeft",
-      "loop": "rubberBand",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-backInLeft-tada",
-    "nameAr": "اندفاع خلفي يسار + ضربة Tada",
-    "nameEn": "BackInLeft + Tada",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "backInLeft",
-      "loop": "tada",
       "bg": "white"
     }
   },
   {
     "id": "anim-backInRight-none",
-    "nameAr": "اندفاع خلفي يمين",
+    "nameAr": "دخول جانبي يمين",
     "nameEn": "BackInRight",
     "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
+    "descriptionAr": "انزلاق سريع من اليمين يناسب العربية",
     "recipe": {
       "kind": "kinetic",
       "enter": "backInRight",
       "loop": "none",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-backInRight-rubberBand",
-    "nameAr": "اندفاع خلفي يمين + شد مطاطي",
-    "nameEn": "BackInRight + RubberBand",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "backInRight",
-      "loop": "rubberBand",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-backInRight-tada",
-    "nameAr": "اندفاع خلفي يمين + ضربة Tada",
-    "nameEn": "BackInRight + Tada",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "backInRight",
-      "loop": "tada",
       "bg": "white"
     }
   },
@@ -857,115 +276,11 @@
     "nameAr": "تقريب GSAP سريع",
     "nameEn": "ZoomIn",
     "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
+    "descriptionAr": "تكبير أسي سلس من المركز",
     "recipe": {
       "kind": "kinetic",
       "enter": "zoomIn",
       "loop": "none",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-zoomIn-rubberBand",
-    "nameAr": "تقريب GSAP سريع + شد مطاطي",
-    "nameEn": "ZoomIn + RubberBand",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "zoomIn",
-      "loop": "rubberBand",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-zoomIn-tada",
-    "nameAr": "تقريب GSAP سريع + ضربة Tada",
-    "nameEn": "ZoomIn + Tada",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "zoomIn",
-      "loop": "tada",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-zoomInDown-none",
-    "nameAr": "تقريب وسقوط علوي",
-    "nameEn": "ZoomInDown",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "zoomInDown",
-      "loop": "none",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-zoomInDown-rubberBand",
-    "nameAr": "تقريب وسقوط علوي + شد مطاطي",
-    "nameEn": "ZoomInDown + RubberBand",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "zoomInDown",
-      "loop": "rubberBand",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-zoomInDown-tada",
-    "nameAr": "تقريب وسقوط علوي + ضربة Tada",
-    "nameEn": "ZoomInDown + Tada",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "zoomInDown",
-      "loop": "tada",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-zoomInUp-none",
-    "nameAr": "تقريب وصعود سفلي",
-    "nameEn": "ZoomInUp",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "zoomInUp",
-      "loop": "none",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-zoomInUp-rubberBand",
-    "nameAr": "تقريب وصعود سفلي + شد مطاطي",
-    "nameEn": "ZoomInUp + RubberBand",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "zoomInUp",
-      "loop": "rubberBand",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-zoomInUp-tada",
-    "nameAr": "تقريب وصعود سفلي + ضربة Tada",
-    "nameEn": "ZoomInUp + Tada",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "zoomInUp",
-      "loop": "tada",
       "bg": "white"
     }
   },
@@ -974,37 +289,11 @@
     "nameAr": "هبوط من حجم ضخم",
     "nameEn": "ZoomOutIn",
     "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
+    "descriptionAr": "ضربة دخول عملاقة تستقر في المنتصف",
     "recipe": {
       "kind": "kinetic",
       "enter": "zoomOutIn",
       "loop": "none",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-zoomOutIn-rubberBand",
-    "nameAr": "هبوط من حجم ضخم + شد مطاطي",
-    "nameEn": "ZoomOutIn + RubberBand",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "zoomOutIn",
-      "loop": "rubberBand",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-zoomOutIn-tada",
-    "nameAr": "هبوط من حجم ضخم + ضربة Tada",
-    "nameEn": "ZoomOutIn + Tada",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "zoomOutIn",
-      "loop": "tada",
       "bg": "white"
     }
   },
@@ -1013,37 +302,11 @@
     "nameAr": "قلب 3D أفقي",
     "nameEn": "FlipInX",
     "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
+    "descriptionAr": "دوران ثلاثي الأبعاد حول المحور الأفقي",
     "recipe": {
       "kind": "kinetic",
       "enter": "flipInX",
       "loop": "none",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-flipInX-rubberBand",
-    "nameAr": "قلب 3D أفقي + شد مطاطي",
-    "nameEn": "FlipInX + RubberBand",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "flipInX",
-      "loop": "rubberBand",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-flipInX-tada",
-    "nameAr": "قلب 3D أفقي + ضربة Tada",
-    "nameEn": "FlipInX + Tada",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "flipInX",
-      "loop": "tada",
       "bg": "white"
     }
   },
@@ -1052,37 +315,11 @@
     "nameAr": "قلب 3D عمودي",
     "nameEn": "FlipInY",
     "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
+    "descriptionAr": "دوران ثلاثي الأبعاد حول المحور العمودي",
     "recipe": {
       "kind": "kinetic",
       "enter": "flipInY",
       "loop": "none",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-flipInY-rubberBand",
-    "nameAr": "قلب 3D عمودي + شد مطاطي",
-    "nameEn": "FlipInY + RubberBand",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "flipInY",
-      "loop": "rubberBand",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-flipInY-tada",
-    "nameAr": "قلب 3D عمودي + ضربة Tada",
-    "nameEn": "FlipInY + Tada",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "flipInY",
-      "loop": "tada",
       "bg": "white"
     }
   },
@@ -1091,115 +328,11 @@
     "nameAr": "دوران وقفل حاد",
     "nameEn": "RotateIn",
     "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
+    "descriptionAr": "دوران ديناميكي مع تكبير حتى الثبات",
     "recipe": {
       "kind": "kinetic",
       "enter": "rotateIn",
       "loop": "none",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-rotateIn-rubberBand",
-    "nameAr": "دوران وقفل حاد + شد مطاطي",
-    "nameEn": "RotateIn + RubberBand",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "rotateIn",
-      "loop": "rubberBand",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-rotateIn-tada",
-    "nameAr": "دوران وقفل حاد + ضربة Tada",
-    "nameEn": "RotateIn + Tada",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "rotateIn",
-      "loop": "tada",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-rotateInDownLeft-none",
-    "nameAr": "دوران مائل يسار",
-    "nameEn": "RotateInDownLeft",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "rotateInDownLeft",
-      "loop": "none",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-rotateInDownLeft-rubberBand",
-    "nameAr": "دوران مائل يسار + شد مطاطي",
-    "nameEn": "RotateInDownLeft + RubberBand",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "rotateInDownLeft",
-      "loop": "rubberBand",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-rotateInDownLeft-tada",
-    "nameAr": "دوران مائل يسار + ضربة Tada",
-    "nameEn": "RotateInDownLeft + Tada",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "rotateInDownLeft",
-      "loop": "tada",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-rotateInDownRight-none",
-    "nameAr": "دوران مائل يمين",
-    "nameEn": "RotateInDownRight",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "rotateInDownRight",
-      "loop": "none",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-rotateInDownRight-rubberBand",
-    "nameAr": "دوران مائل يمين + شد مطاطي",
-    "nameEn": "RotateInDownRight + RubberBand",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "rotateInDownRight",
-      "loop": "rubberBand",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-rotateInDownRight-tada",
-    "nameAr": "دوران مائل يمين + ضربة Tada",
-    "nameEn": "RotateInDownRight + Tada",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "rotateInDownRight",
-      "loop": "tada",
       "bg": "white"
     }
   },
@@ -1208,37 +341,11 @@
     "nameAr": "سرعة الضوء يمين",
     "nameEn": "LightSpeedInRight",
     "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
+    "descriptionAr": "اندفاع فائق السرعة مع إمالة وتمويه حركي",
     "recipe": {
       "kind": "kinetic",
       "enter": "lightSpeedInRight",
       "loop": "none",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-lightSpeedInRight-rubberBand",
-    "nameAr": "سرعة الضوء يمين + شد مطاطي",
-    "nameEn": "LightSpeedInRight + RubberBand",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "lightSpeedInRight",
-      "loop": "rubberBand",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-lightSpeedInRight-tada",
-    "nameAr": "سرعة الضوء يمين + ضربة Tada",
-    "nameEn": "LightSpeedInRight + Tada",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "lightSpeedInRight",
-      "loop": "tada",
       "bg": "white"
     }
   },
@@ -1247,37 +354,11 @@
     "nameAr": "سرعة الضوء يسار",
     "nameEn": "LightSpeedInLeft",
     "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
+    "descriptionAr": "اندفاع خاطف من اليسار بتأثير سرعة",
     "recipe": {
       "kind": "kinetic",
       "enter": "lightSpeedInLeft",
       "loop": "none",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-lightSpeedInLeft-rubberBand",
-    "nameAr": "سرعة الضوء يسار + شد مطاطي",
-    "nameEn": "LightSpeedInLeft + RubberBand",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "lightSpeedInLeft",
-      "loop": "rubberBand",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-lightSpeedInLeft-tada",
-    "nameAr": "سرعة الضوء يسار + ضربة Tada",
-    "nameEn": "LightSpeedInLeft + Tada",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "lightSpeedInLeft",
-      "loop": "tada",
       "bg": "white"
     }
   },
@@ -1286,37 +367,11 @@
     "nameAr": "قفزة الصندوق المرن",
     "nameEn": "JackInTheBox",
     "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
+    "descriptionAr": "انبثاق زنبركي مع التفاف خفيف",
     "recipe": {
       "kind": "kinetic",
       "enter": "jackInTheBox",
       "loop": "none",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-jackInTheBox-rubberBand",
-    "nameAr": "قفزة الصندوق المرن + شد مطاطي",
-    "nameEn": "JackInTheBox + RubberBand",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "jackInTheBox",
-      "loop": "rubberBand",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-jackInTheBox-tada",
-    "nameAr": "قفزة الصندوق المرن + ضربة Tada",
-    "nameEn": "JackInTheBox + Tada",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "jackInTheBox",
-      "loop": "tada",
       "bg": "white"
     }
   },
@@ -1325,37 +380,11 @@
     "nameAr": "تدحرج ديناميكي",
     "nameEn": "RollIn",
     "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
+    "descriptionAr": "دخول متدحرج سلس إلى منتصف الشاشة",
     "recipe": {
       "kind": "kinetic",
       "enter": "rollIn",
       "loop": "none",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-rollIn-rubberBand",
-    "nameAr": "تدحرج ديناميكي + شد مطاطي",
-    "nameEn": "RollIn + RubberBand",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "rollIn",
-      "loop": "rubberBand",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-rollIn-tada",
-    "nameAr": "تدحرج ديناميكي + ضربة Tada",
-    "nameEn": "RollIn + Tada",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "rollIn",
-      "loop": "tada",
       "bg": "white"
     }
   },
@@ -1364,37 +393,11 @@
     "nameAr": "سحب تركيز العدسة",
     "nameEn": "FocusPullIn",
     "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
+    "descriptionAr": "انتقال سينمائي من ضبابية العدسة إلى حدة تامة",
     "recipe": {
       "kind": "kinetic",
       "enter": "blurFocusIn",
       "loop": "none",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-blurFocusIn-rubberBand",
-    "nameAr": "سحب تركيز العدسة + شد مطاطي",
-    "nameEn": "FocusPullIn + RubberBand",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "blurFocusIn",
-      "loop": "rubberBand",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-blurFocusIn-tada",
-    "nameAr": "سحب تركيز العدسة + ضربة Tada",
-    "nameEn": "FocusPullIn + Tada",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "blurFocusIn",
-      "loop": "tada",
       "bg": "white"
     }
   },
@@ -1403,7 +406,7 @@
     "nameAr": "كشف من قناع السطر",
     "nameEn": "MaskedLineRise",
     "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
+    "descriptionAr": "صعود حاد للكلمة من خلف قناع أفقي",
     "recipe": {
       "kind": "kinetic",
       "enter": "maskedRise",
@@ -1412,1409 +415,220 @@
     }
   },
   {
-    "id": "anim-maskedRise-rubberBand",
-    "nameAr": "كشف من قناع السطر + شد مطاطي",
-    "nameEn": "MaskedLineRise + RubberBand",
+    "id": "anim-bounceIn-tada",
+    "nameAr": "ارتداد + ضربة Tada",
+    "nameEn": "BounceIn + Tada",
     "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
+    "descriptionAr": "دخول ارتدادي مع اهتزاز تفاعلي لافت",
     "recipe": {
       "kind": "kinetic",
-      "enter": "maskedRise",
-      "loop": "rubberBand",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "anim-maskedRise-tada",
-    "nameAr": "كشف من قناع السطر + ضربة Tada",
-    "nameEn": "MaskedLineRise + Tada",
-    "category": "animate-gsap",
-    "descriptionAr": "حركة حقيقية من مكتبة Animate.css و GSAP مطبقة مباشرة على النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "maskedRise",
+      "enter": "bounceIn",
       "loop": "tada",
       "bg": "white"
     }
   },
   {
     "id": "rough-highlight-0",
-    "nameAr": "تظليل ماركر (أبيض)",
-    "nameEn": "Rough Highlight White",
+    "nameAr": "تظليل ماركر يدوي",
+    "nameEn": "Rough Highlight",
     "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
+    "descriptionAr": "سحب تظليل ماركر خلف الكلمة بأسلوب Rough Notation",
     "recipe": {
       "kind": "kinetic",
       "enter": "zoomIn",
       "loop": "none",
       "decorator": "highlight",
+      "bg": "white"
+    }
+  },
+  {
+    "id": "rough-underline-0",
+    "nameAr": "تسطير يدوي متحرك",
+    "nameEn": "Rough Underline",
+    "category": "rough-notation",
+    "descriptionAr": "رسم خط برتقالي أسفل الكلمة",
+    "recipe": {
+      "kind": "kinetic",
+      "enter": "backInUp",
+      "loop": "none",
+      "decorator": "underline",
+      "bg": "white"
+    }
+  },
+  {
+    "id": "rough-doubleUnderline-0",
+    "nameAr": "تسطير مزدوج يدوي",
+    "nameEn": "Rough DoubleLine",
+    "category": "rough-notation",
+    "descriptionAr": "رسم خطين متوازيين أسفل الكلمة",
+    "recipe": {
+      "kind": "kinetic",
+      "enter": "zoomIn",
+      "loop": "pulse",
+      "decorator": "doubleUnderline",
+      "bg": "white"
+    }
+  },
+  {
+    "id": "rough-circle-0",
+    "nameAr": "دائرة يدوية حول الكلمة",
+    "nameEn": "Rough Circle",
+    "category": "rough-notation",
+    "descriptionAr": "رسم دائرة حرة تحيط بالنص لإبرازه",
+    "recipe": {
+      "kind": "kinetic",
+      "enter": "bounceIn",
+      "loop": "none",
+      "decorator": "circle",
+      "bg": "white"
+    }
+  },
+  {
+    "id": "rough-box-0",
+    "nameAr": "صندوق مرسوم حول النص",
+    "nameEn": "Rough Box",
+    "category": "rough-notation",
+    "descriptionAr": "إطار صندوقي يُرسم حول الكلمة",
+    "recipe": {
+      "kind": "kinetic",
+      "enter": "zoomIn",
+      "loop": "none",
+      "decorator": "box",
+      "bg": "white"
+    }
+  },
+  {
+    "id": "rough-bracket-0",
+    "nameAr": "أقواس التوثيق",
+    "nameEn": "Rough Brackets",
+    "category": "rough-notation",
+    "descriptionAr": "قوسان متقابلان يحتضنان النص",
+    "recipe": {
+      "kind": "kinetic",
+      "enter": "wipeCenter",
+      "loop": "none",
+      "decorator": "bracket",
+      "bg": "white"
+    }
+  },
+  {
+    "id": "rough-strike-0",
+    "nameAr": "خط شطب متحرك",
+    "nameEn": "Rough Strike",
+    "category": "rough-notation",
+    "descriptionAr": "خط شطب برتقالي يمر عبر الكلمة",
+    "recipe": {
+      "kind": "kinetic",
+      "enter": "zoomIn",
+      "loop": "none",
+      "decorator": "strike",
+      "bg": "white"
+    }
+  },
+  {
+    "id": "rough-cross-0",
+    "nameAr": "علامة X يدوية",
+    "nameEn": "Rough Cross",
+    "category": "rough-notation",
+    "descriptionAr": "رسم علامة X متقاطعة فوق الكلمة",
+    "recipe": {
+      "kind": "kinetic",
+      "enter": "bounceIn",
+      "loop": "wobble",
+      "decorator": "cross",
+      "bg": "white"
+    }
+  },
+  {
+    "id": "rough-pill-0",
+    "nameAr": "كبسولة لونية بارزة",
+    "nameEn": "Caption Pill",
+    "category": "rough-notation",
+    "descriptionAr": "ظهور داخل كبسولة لونية أنيقة",
+    "recipe": {
+      "kind": "kinetic",
+      "enter": "jackInTheBox",
+      "loop": "pulse",
+      "decorator": "pill",
       "bg": "white"
     }
   },
   {
     "id": "rough-highlight-1",
-    "nameAr": "تظليل ماركر (داكن)",
+    "nameAr": "ماركر على خلفية داكنة",
     "nameEn": "Rough Highlight Dark",
     "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "zoomIn",
-      "loop": "none",
-      "decorator": "highlight",
-      "bg": "dark"
-    }
-  },
-  {
-    "id": "rough-highlight-2",
-    "nameAr": "تظليل ماركر + صعود ونبض",
-    "nameEn": "Rough Highlight + BackUp Pulse",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "backInUp",
-      "loop": "pulse",
-      "decorator": "highlight",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "rough-highlight-3",
-    "nameAr": "تظليل ماركر + ارتداد واهتزاز",
-    "nameEn": "Rough Highlight + Bounce Wobble",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "bounceIn",
-      "loop": "wobble",
-      "decorator": "highlight",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "rough-highlight-4",
-    "nameAr": "تظليل ماركر + مسح RTL",
-    "nameEn": "Rough Highlight + Wipe RTL",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "wipeRTL",
-      "loop": "jello",
-      "decorator": "highlight",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "rough-highlight-5",
-    "nameAr": "تظليل ماركر + قلب 3D داكن",
-    "nameEn": "Rough Highlight + Flip3D Dark",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
+    "descriptionAr": "تظليل ماركر بتباين قوي على خلفية داكنة",
     "recipe": {
       "kind": "kinetic",
       "enter": "flipInX",
       "loop": "heartBeat",
       "decorator": "highlight",
-      "bg": "dark"
-    }
-  },
-  {
-    "id": "rough-underline-0",
-    "nameAr": "تسطير يدوي (أبيض)",
-    "nameEn": "Rough Underline White",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "zoomIn",
-      "loop": "none",
-      "decorator": "underline",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "rough-underline-1",
-    "nameAr": "تسطير يدوي (داكن)",
-    "nameEn": "Rough Underline Dark",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "zoomIn",
-      "loop": "none",
-      "decorator": "underline",
-      "bg": "dark"
-    }
-  },
-  {
-    "id": "rough-underline-2",
-    "nameAr": "تسطير يدوي + صعود ونبض",
-    "nameEn": "Rough Underline + BackUp Pulse",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "backInUp",
-      "loop": "pulse",
-      "decorator": "underline",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "rough-underline-3",
-    "nameAr": "تسطير يدوي + ارتداد واهتزاز",
-    "nameEn": "Rough Underline + Bounce Wobble",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "bounceIn",
-      "loop": "wobble",
-      "decorator": "underline",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "rough-underline-4",
-    "nameAr": "تسطير يدوي + مسح RTL",
-    "nameEn": "Rough Underline + Wipe RTL",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "wipeRTL",
-      "loop": "jello",
-      "decorator": "underline",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "rough-underline-5",
-    "nameAr": "تسطير يدوي + قلب 3D داكن",
-    "nameEn": "Rough Underline + Flip3D Dark",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "flipInX",
-      "loop": "heartBeat",
-      "decorator": "underline",
-      "bg": "dark"
-    }
-  },
-  {
-    "id": "rough-doubleUnderline-0",
-    "nameAr": "تسطير مزدوج (أبيض)",
-    "nameEn": "Rough DoubleLine White",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "zoomIn",
-      "loop": "none",
-      "decorator": "doubleUnderline",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "rough-doubleUnderline-1",
-    "nameAr": "تسطير مزدوج (داكن)",
-    "nameEn": "Rough DoubleLine Dark",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "zoomIn",
-      "loop": "none",
-      "decorator": "doubleUnderline",
-      "bg": "dark"
-    }
-  },
-  {
-    "id": "rough-doubleUnderline-2",
-    "nameAr": "تسطير مزدوج + صعود ونبض",
-    "nameEn": "Rough DoubleLine + BackUp Pulse",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "backInUp",
-      "loop": "pulse",
-      "decorator": "doubleUnderline",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "rough-doubleUnderline-3",
-    "nameAr": "تسطير مزدوج + ارتداد واهتزاز",
-    "nameEn": "Rough DoubleLine + Bounce Wobble",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "bounceIn",
-      "loop": "wobble",
-      "decorator": "doubleUnderline",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "rough-doubleUnderline-4",
-    "nameAr": "تسطير مزدوج + مسح RTL",
-    "nameEn": "Rough DoubleLine + Wipe RTL",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "wipeRTL",
-      "loop": "jello",
-      "decorator": "doubleUnderline",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "rough-doubleUnderline-5",
-    "nameAr": "تسطير مزدوج + قلب 3D داكن",
-    "nameEn": "Rough DoubleLine + Flip3D Dark",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "flipInX",
-      "loop": "heartBeat",
-      "decorator": "doubleUnderline",
-      "bg": "dark"
-    }
-  },
-  {
-    "id": "rough-circle-0",
-    "nameAr": "دائرة يدوية (أبيض)",
-    "nameEn": "Rough Circle White",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "zoomIn",
-      "loop": "none",
-      "decorator": "circle",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "rough-circle-1",
-    "nameAr": "دائرة يدوية (داكن)",
-    "nameEn": "Rough Circle Dark",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "zoomIn",
-      "loop": "none",
-      "decorator": "circle",
-      "bg": "dark"
-    }
-  },
-  {
-    "id": "rough-circle-2",
-    "nameAr": "دائرة يدوية + صعود ونبض",
-    "nameEn": "Rough Circle + BackUp Pulse",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "backInUp",
-      "loop": "pulse",
-      "decorator": "circle",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "rough-circle-3",
-    "nameAr": "دائرة يدوية + ارتداد واهتزاز",
-    "nameEn": "Rough Circle + Bounce Wobble",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "bounceIn",
-      "loop": "wobble",
-      "decorator": "circle",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "rough-circle-4",
-    "nameAr": "دائرة يدوية + مسح RTL",
-    "nameEn": "Rough Circle + Wipe RTL",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "wipeRTL",
-      "loop": "jello",
-      "decorator": "circle",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "rough-circle-5",
-    "nameAr": "دائرة يدوية + قلب 3D داكن",
-    "nameEn": "Rough Circle + Flip3D Dark",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "flipInX",
-      "loop": "heartBeat",
-      "decorator": "circle",
-      "bg": "dark"
-    }
-  },
-  {
-    "id": "rough-box-0",
-    "nameAr": "صندوق مرسوم (أبيض)",
-    "nameEn": "Rough Box White",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "zoomIn",
-      "loop": "none",
-      "decorator": "box",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "rough-box-1",
-    "nameAr": "صندوق مرسوم (داكن)",
-    "nameEn": "Rough Box Dark",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "zoomIn",
-      "loop": "none",
-      "decorator": "box",
-      "bg": "dark"
-    }
-  },
-  {
-    "id": "rough-box-2",
-    "nameAr": "صندوق مرسوم + صعود ونبض",
-    "nameEn": "Rough Box + BackUp Pulse",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "backInUp",
-      "loop": "pulse",
-      "decorator": "box",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "rough-box-3",
-    "nameAr": "صندوق مرسوم + ارتداد واهتزاز",
-    "nameEn": "Rough Box + Bounce Wobble",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "bounceIn",
-      "loop": "wobble",
-      "decorator": "box",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "rough-box-4",
-    "nameAr": "صندوق مرسوم + مسح RTL",
-    "nameEn": "Rough Box + Wipe RTL",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "wipeRTL",
-      "loop": "jello",
-      "decorator": "box",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "rough-box-5",
-    "nameAr": "صندوق مرسوم + قلب 3D داكن",
-    "nameEn": "Rough Box + Flip3D Dark",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "flipInX",
-      "loop": "heartBeat",
-      "decorator": "box",
-      "bg": "dark"
-    }
-  },
-  {
-    "id": "rough-bracket-0",
-    "nameAr": "أقواس التوثيق (أبيض)",
-    "nameEn": "Rough Brackets White",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "zoomIn",
-      "loop": "none",
-      "decorator": "bracket",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "rough-bracket-1",
-    "nameAr": "أقواس التوثيق (داكن)",
-    "nameEn": "Rough Brackets Dark",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "zoomIn",
-      "loop": "none",
-      "decorator": "bracket",
-      "bg": "dark"
-    }
-  },
-  {
-    "id": "rough-bracket-2",
-    "nameAr": "أقواس التوثيق + صعود ونبض",
-    "nameEn": "Rough Brackets + BackUp Pulse",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "backInUp",
-      "loop": "pulse",
-      "decorator": "bracket",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "rough-bracket-3",
-    "nameAr": "أقواس التوثيق + ارتداد واهتزاز",
-    "nameEn": "Rough Brackets + Bounce Wobble",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "bounceIn",
-      "loop": "wobble",
-      "decorator": "bracket",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "rough-bracket-4",
-    "nameAr": "أقواس التوثيق + مسح RTL",
-    "nameEn": "Rough Brackets + Wipe RTL",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "wipeRTL",
-      "loop": "jello",
-      "decorator": "bracket",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "rough-bracket-5",
-    "nameAr": "أقواس التوثيق + قلب 3D داكن",
-    "nameEn": "Rough Brackets + Flip3D Dark",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "flipInX",
-      "loop": "heartBeat",
-      "decorator": "bracket",
-      "bg": "dark"
-    }
-  },
-  {
-    "id": "rough-strike-0",
-    "nameAr": "خط شطب (أبيض)",
-    "nameEn": "Rough Strike White",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "zoomIn",
-      "loop": "none",
-      "decorator": "strike",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "rough-strike-1",
-    "nameAr": "خط شطب (داكن)",
-    "nameEn": "Rough Strike Dark",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "zoomIn",
-      "loop": "none",
-      "decorator": "strike",
-      "bg": "dark"
-    }
-  },
-  {
-    "id": "rough-strike-2",
-    "nameAr": "خط شطب + صعود ونبض",
-    "nameEn": "Rough Strike + BackUp Pulse",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "backInUp",
-      "loop": "pulse",
-      "decorator": "strike",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "rough-strike-3",
-    "nameAr": "خط شطب + ارتداد واهتزاز",
-    "nameEn": "Rough Strike + Bounce Wobble",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "bounceIn",
-      "loop": "wobble",
-      "decorator": "strike",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "rough-strike-4",
-    "nameAr": "خط شطب + مسح RTL",
-    "nameEn": "Rough Strike + Wipe RTL",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "wipeRTL",
-      "loop": "jello",
-      "decorator": "strike",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "rough-strike-5",
-    "nameAr": "خط شطب + قلب 3D داكن",
-    "nameEn": "Rough Strike + Flip3D Dark",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "flipInX",
-      "loop": "heartBeat",
-      "decorator": "strike",
-      "bg": "dark"
-    }
-  },
-  {
-    "id": "rough-cross-0",
-    "nameAr": "علامة X يدوية (أبيض)",
-    "nameEn": "Rough Cross White",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "zoomIn",
-      "loop": "none",
-      "decorator": "cross",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "rough-cross-1",
-    "nameAr": "علامة X يدوية (داكن)",
-    "nameEn": "Rough Cross Dark",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "zoomIn",
-      "loop": "none",
-      "decorator": "cross",
-      "bg": "dark"
-    }
-  },
-  {
-    "id": "rough-cross-2",
-    "nameAr": "علامة X يدوية + صعود ونبض",
-    "nameEn": "Rough Cross + BackUp Pulse",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "backInUp",
-      "loop": "pulse",
-      "decorator": "cross",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "rough-cross-3",
-    "nameAr": "علامة X يدوية + ارتداد واهتزاز",
-    "nameEn": "Rough Cross + Bounce Wobble",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "bounceIn",
-      "loop": "wobble",
-      "decorator": "cross",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "rough-cross-4",
-    "nameAr": "علامة X يدوية + مسح RTL",
-    "nameEn": "Rough Cross + Wipe RTL",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "wipeRTL",
-      "loop": "jello",
-      "decorator": "cross",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "rough-cross-5",
-    "nameAr": "علامة X يدوية + قلب 3D داكن",
-    "nameEn": "Rough Cross + Flip3D Dark",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "flipInX",
-      "loop": "heartBeat",
-      "decorator": "cross",
-      "bg": "dark"
-    }
-  },
-  {
-    "id": "rough-pill-0",
-    "nameAr": "كبسولة لونية (أبيض)",
-    "nameEn": "Caption Pill White",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "zoomIn",
-      "loop": "none",
-      "decorator": "pill",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "rough-pill-1",
-    "nameAr": "كبسولة لونية (داكن)",
-    "nameEn": "Caption Pill Dark",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "zoomIn",
-      "loop": "none",
-      "decorator": "pill",
-      "bg": "dark"
-    }
-  },
-  {
-    "id": "rough-pill-2",
-    "nameAr": "كبسولة لونية + صعود ونبض",
-    "nameEn": "Caption Pill + BackUp Pulse",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "backInUp",
-      "loop": "pulse",
-      "decorator": "pill",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "rough-pill-3",
-    "nameAr": "كبسولة لونية + ارتداد واهتزاز",
-    "nameEn": "Caption Pill + Bounce Wobble",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "bounceIn",
-      "loop": "wobble",
-      "decorator": "pill",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "rough-pill-4",
-    "nameAr": "كبسولة لونية + مسح RTL",
-    "nameEn": "Caption Pill + Wipe RTL",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "wipeRTL",
-      "loop": "jello",
-      "decorator": "pill",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "rough-pill-5",
-    "nameAr": "كبسولة لونية + قلب 3D داكن",
-    "nameEn": "Caption Pill + Flip3D Dark",
-    "category": "rough-notation",
-    "descriptionAr": "رسم وتظليل حي بأسلوب Rough Notation متزامن مع دخول النص",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "flipInX",
-      "loop": "heartBeat",
-      "decorator": "pill",
       "bg": "dark"
     }
   },
   {
     "id": "viral-extrude3d-0",
-    "nameAr": "تجسيم 3D • ضربة هوك داكنة",
-    "nameEn": "3D Extrude • Slam Hook Dark",
+    "nameAr": "تجسيم 3D + ضربة هوك",
+    "nameEn": "3D Extrude Slam",
     "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
+    "descriptionAr": "نص مجسم بـ 10 طبقات 3D مع ضربة دخول واهتزاز",
     "recipe": {
       "kind": "kinetic",
       "enter": "zoomOutIn",
       "loop": "shakeX",
       "decorator": "extrude3d",
       "bg": "dark"
-    }
-  },
-  {
-    "id": "viral-extrude3d-1",
-    "nameAr": "تجسيم 3D • ضربة هوك بيضاء",
-    "nameEn": "3D Extrude • Slam Hook White",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "zoomOutIn",
-      "loop": "heartBeat",
-      "decorator": "extrude3d",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "viral-extrude3d-2",
-    "nameAr": "تجسيم 3D • اندفاع خاطف",
-    "nameEn": "3D Extrude • Whip Speed",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "lightSpeedInRight",
-      "loop": "skewPulse",
-      "decorator": "extrude3d",
-      "bg": "dark"
-    }
-  },
-  {
-    "id": "viral-extrude3d-3",
-    "nameAr": "تجسيم 3D • انفجار تفاعلي",
-    "nameEn": "3D Extrude • Jack Tada",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "jackInTheBox",
-      "loop": "tada",
-      "decorator": "extrude3d",
-      "bg": "orange"
-    }
-  },
-  {
-    "id": "viral-extrude3d-4",
-    "nameAr": "تجسيم 3D • قلب 3D وطفو",
-    "nameEn": "3D Extrude • Flip3D Float",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "flipInY",
-      "loop": "float",
-      "decorator": "extrude3d",
-      "bg": "dark"
-    }
-  },
-  {
-    "id": "viral-extrude3d-5",
-    "nameAr": "تجسيم 3D • سقوط جيلي مرن",
-    "nameEn": "3D Extrude • Drop Jello",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "bounceInDown",
-      "loop": "jello",
-      "decorator": "extrude3d",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "viral-extrude3d-6",
-    "nameAr": "تجسيم 3D • تعليق وبندول",
-    "nameEn": "3D Extrude • Hang Swing",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "backInDown",
-      "loop": "swing",
-      "decorator": "extrude3d",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "viral-extrude3d-7",
-    "nameAr": "تجسيم 3D • عدسة متوسعة",
-    "nameEn": "3D Extrude • Iris Pulse",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "irisOpen",
-      "loop": "pulse",
-      "decorator": "extrude3d",
-      "bg": "dark"
-    }
-  },
-  {
-    "id": "viral-extrude3d-8",
-    "nameAr": "تجسيم 3D • ستارة ومطاط",
-    "nameEn": "3D Extrude • Curtain Rubber",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "wipeCenter",
-      "loop": "rubberBand",
-      "decorator": "extrude3d",
-      "bg": "orange"
     }
   },
   {
     "id": "viral-rgbSplit-0",
-    "nameAr": "انقسام RGB • ضربة هوك داكنة",
-    "nameEn": "RGB Split • Slam Hook Dark",
+    "nameAr": "انقسام لوني RGB + هوك",
+    "nameEn": "RGB Split Slam",
     "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "zoomOutIn",
-      "loop": "shakeX",
-      "decorator": "rgbSplit",
-      "bg": "dark"
-    }
-  },
-  {
-    "id": "viral-rgbSplit-1",
-    "nameAr": "انقسام RGB • ضربة هوك بيضاء",
-    "nameEn": "RGB Split • Slam Hook White",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
+    "descriptionAr": "انقسام سيان وبرتقالي مع ارتطام قوي",
     "recipe": {
       "kind": "kinetic",
       "enter": "zoomOutIn",
       "loop": "heartBeat",
       "decorator": "rgbSplit",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "viral-rgbSplit-2",
-    "nameAr": "انقسام RGB • اندفاع خاطف",
-    "nameEn": "RGB Split • Whip Speed",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "lightSpeedInRight",
-      "loop": "skewPulse",
-      "decorator": "rgbSplit",
       "bg": "dark"
-    }
-  },
-  {
-    "id": "viral-rgbSplit-3",
-    "nameAr": "انقسام RGB • انفجار تفاعلي",
-    "nameEn": "RGB Split • Jack Tada",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "jackInTheBox",
-      "loop": "tada",
-      "decorator": "rgbSplit",
-      "bg": "orange"
-    }
-  },
-  {
-    "id": "viral-rgbSplit-4",
-    "nameAr": "انقسام RGB • قلب 3D وطفو",
-    "nameEn": "RGB Split • Flip3D Float",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "flipInY",
-      "loop": "float",
-      "decorator": "rgbSplit",
-      "bg": "dark"
-    }
-  },
-  {
-    "id": "viral-rgbSplit-5",
-    "nameAr": "انقسام RGB • سقوط جيلي مرن",
-    "nameEn": "RGB Split • Drop Jello",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "bounceInDown",
-      "loop": "jello",
-      "decorator": "rgbSplit",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "viral-rgbSplit-6",
-    "nameAr": "انقسام RGB • تعليق وبندول",
-    "nameEn": "RGB Split • Hang Swing",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "backInDown",
-      "loop": "swing",
-      "decorator": "rgbSplit",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "viral-rgbSplit-7",
-    "nameAr": "انقسام RGB • عدسة متوسعة",
-    "nameEn": "RGB Split • Iris Pulse",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "irisOpen",
-      "loop": "pulse",
-      "decorator": "rgbSplit",
-      "bg": "dark"
-    }
-  },
-  {
-    "id": "viral-rgbSplit-8",
-    "nameAr": "انقسام RGB • ستارة ومطاط",
-    "nameEn": "RGB Split • Curtain Rubber",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "wipeCenter",
-      "loop": "rubberBand",
-      "decorator": "rgbSplit",
-      "bg": "orange"
     }
   },
   {
     "id": "viral-goldShine-0",
-    "nameAr": "لمعان ذهبي • ضربة هوك داكنة",
-    "nameEn": "Gold Shine • Slam Hook Dark",
+    "nameAr": "لمعان ذهبي فاخر",
+    "nameEn": "Gold Foil Shine",
     "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "zoomOutIn",
-      "loop": "shakeX",
-      "decorator": "goldShine",
-      "bg": "dark"
-    }
-  },
-  {
-    "id": "viral-goldShine-1",
-    "nameAr": "لمعان ذهبي • ضربة هوك بيضاء",
-    "nameEn": "Gold Shine • Slam Hook White",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "zoomOutIn",
-      "loop": "heartBeat",
-      "decorator": "goldShine",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "viral-goldShine-2",
-    "nameAr": "لمعان ذهبي • اندفاع خاطف",
-    "nameEn": "Gold Shine • Whip Speed",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "lightSpeedInRight",
-      "loop": "skewPulse",
-      "decorator": "goldShine",
-      "bg": "dark"
-    }
-  },
-  {
-    "id": "viral-goldShine-3",
-    "nameAr": "لمعان ذهبي • انفجار تفاعلي",
-    "nameEn": "Gold Shine • Jack Tada",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "jackInTheBox",
-      "loop": "tada",
-      "decorator": "goldShine",
-      "bg": "orange"
-    }
-  },
-  {
-    "id": "viral-goldShine-4",
-    "nameAr": "لمعان ذهبي • قلب 3D وطفو",
-    "nameEn": "Gold Shine • Flip3D Float",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
+    "descriptionAr": "تدرج معدني ذهبي مع شعاع إضاءة متحرك",
     "recipe": {
       "kind": "kinetic",
       "enter": "flipInY",
       "loop": "float",
       "decorator": "goldShine",
       "bg": "dark"
-    }
-  },
-  {
-    "id": "viral-goldShine-5",
-    "nameAr": "لمعان ذهبي • سقوط جيلي مرن",
-    "nameEn": "Gold Shine • Drop Jello",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "bounceInDown",
-      "loop": "jello",
-      "decorator": "goldShine",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "viral-goldShine-6",
-    "nameAr": "لمعان ذهبي • تعليق وبندول",
-    "nameEn": "Gold Shine • Hang Swing",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "backInDown",
-      "loop": "swing",
-      "decorator": "goldShine",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "viral-goldShine-7",
-    "nameAr": "لمعان ذهبي • عدسة متوسعة",
-    "nameEn": "Gold Shine • Iris Pulse",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "irisOpen",
-      "loop": "pulse",
-      "decorator": "goldShine",
-      "bg": "dark"
-    }
-  },
-  {
-    "id": "viral-goldShine-8",
-    "nameAr": "لمعان ذهبي • ستارة ومطاط",
-    "nameEn": "Gold Shine • Curtain Rubber",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "wipeCenter",
-      "loop": "rubberBand",
-      "decorator": "goldShine",
-      "bg": "orange"
     }
   },
   {
     "id": "viral-sticker-0",
-    "nameAr": "ملصق 3D • ضربة هوك داكنة",
-    "nameEn": "3D Sticker • Slam Hook Dark",
+    "nameAr": "ملصق 3D بحدود بيضاء",
+    "nameEn": "3D Sticker Pop",
     "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "zoomOutIn",
-      "loop": "shakeX",
-      "decorator": "sticker",
-      "bg": "dark"
-    }
-  },
-  {
-    "id": "viral-sticker-1",
-    "nameAr": "ملصق 3D • ضربة هوك بيضاء",
-    "nameEn": "3D Sticker • Slam Hook White",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "zoomOutIn",
-      "loop": "heartBeat",
-      "decorator": "sticker",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "viral-sticker-2",
-    "nameAr": "ملصق 3D • اندفاع خاطف",
-    "nameEn": "3D Sticker • Whip Speed",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "lightSpeedInRight",
-      "loop": "skewPulse",
-      "decorator": "sticker",
-      "bg": "dark"
-    }
-  },
-  {
-    "id": "viral-sticker-3",
-    "nameAr": "ملصق 3D • انفجار تفاعلي",
-    "nameEn": "3D Sticker • Jack Tada",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
+    "descriptionAr": "ملصق بحدود بيضاء سميكة وظل عميق يقفز للشاشة",
     "recipe": {
       "kind": "kinetic",
       "enter": "jackInTheBox",
       "loop": "tada",
-      "decorator": "sticker",
-      "bg": "orange"
-    }
-  },
-  {
-    "id": "viral-sticker-4",
-    "nameAr": "ملصق 3D • قلب 3D وطفو",
-    "nameEn": "3D Sticker • Flip3D Float",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "flipInY",
-      "loop": "float",
-      "decorator": "sticker",
-      "bg": "dark"
-    }
-  },
-  {
-    "id": "viral-sticker-5",
-    "nameAr": "ملصق 3D • سقوط جيلي مرن",
-    "nameEn": "3D Sticker • Drop Jello",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "bounceInDown",
-      "loop": "jello",
-      "decorator": "sticker",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "viral-sticker-6",
-    "nameAr": "ملصق 3D • تعليق وبندول",
-    "nameEn": "3D Sticker • Hang Swing",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "backInDown",
-      "loop": "swing",
-      "decorator": "sticker",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "viral-sticker-7",
-    "nameAr": "ملصق 3D • عدسة متوسعة",
-    "nameEn": "3D Sticker • Iris Pulse",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "irisOpen",
-      "loop": "pulse",
-      "decorator": "sticker",
-      "bg": "dark"
-    }
-  },
-  {
-    "id": "viral-sticker-8",
-    "nameAr": "ملصق 3D • ستارة ومطاط",
-    "nameEn": "3D Sticker • Curtain Rubber",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "wipeCenter",
-      "loop": "rubberBand",
       "decorator": "sticker",
       "bg": "orange"
     }
   },
   {
     "id": "viral-pill-0",
-    "nameAr": "كبسولة ريلز • ضربة هوك داكنة",
-    "nameEn": "Reels Pill • Slam Hook Dark",
+    "nameAr": "كبسولة ريلز + شد مطاطي",
+    "nameEn": "Reels Pill Rubber",
     "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "zoomOutIn",
-      "loop": "shakeX",
-      "decorator": "pill",
-      "bg": "dark"
-    }
-  },
-  {
-    "id": "viral-pill-1",
-    "nameAr": "كبسولة ريلز • ضربة هوك بيضاء",
-    "nameEn": "Reels Pill • Slam Hook White",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "zoomOutIn",
-      "loop": "heartBeat",
-      "decorator": "pill",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "viral-pill-2",
-    "nameAr": "كبسولة ريلز • اندفاع خاطف",
-    "nameEn": "Reels Pill • Whip Speed",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "lightSpeedInRight",
-      "loop": "skewPulse",
-      "decorator": "pill",
-      "bg": "dark"
-    }
-  },
-  {
-    "id": "viral-pill-3",
-    "nameAr": "كبسولة ريلز • انفجار تفاعلي",
-    "nameEn": "Reels Pill • Jack Tada",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "jackInTheBox",
-      "loop": "tada",
-      "decorator": "pill",
-      "bg": "orange"
-    }
-  },
-  {
-    "id": "viral-pill-4",
-    "nameAr": "كبسولة ريلز • قلب 3D وطفو",
-    "nameEn": "Reels Pill • Flip3D Float",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "flipInY",
-      "loop": "float",
-      "decorator": "pill",
-      "bg": "dark"
-    }
-  },
-  {
-    "id": "viral-pill-5",
-    "nameAr": "كبسولة ريلز • سقوط جيلي مرن",
-    "nameEn": "Reels Pill • Drop Jello",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "bounceInDown",
-      "loop": "jello",
-      "decorator": "pill",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "viral-pill-6",
-    "nameAr": "كبسولة ريلز • تعليق وبندول",
-    "nameEn": "Reels Pill • Hang Swing",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "backInDown",
-      "loop": "swing",
-      "decorator": "pill",
-      "bg": "white"
-    }
-  },
-  {
-    "id": "viral-pill-7",
-    "nameAr": "كبسولة ريلز • عدسة متوسعة",
-    "nameEn": "Reels Pill • Iris Pulse",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "irisOpen",
-      "loop": "pulse",
-      "decorator": "pill",
-      "bg": "dark"
-    }
-  },
-  {
-    "id": "viral-pill-8",
-    "nameAr": "كبسولة ريلز • ستارة ومطاط",
-    "nameEn": "Reels Pill • Curtain Rubber",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
+    "descriptionAr": "كبسولة لونية للريلز مع مطاطية مستمرة",
     "recipe": {
       "kind": "kinetic",
       "enter": "wipeCenter",
@@ -2825,10 +639,10 @@
   },
   {
     "id": "viral-none-0",
-    "nameAr": "تايبوجرافي صافي • ضربة هوك داكنة",
-    "nameEn": "Pure Kinetic • Slam Hook Dark",
+    "nameAr": "هوك عملاق + اهتزاز",
+    "nameEn": "Slam Hook Dark",
     "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
+    "descriptionAr": "ضربة هوك لأول ثانية في الريلز على خلفية داكنة",
     "recipe": {
       "kind": "kinetic",
       "enter": "zoomOutIn",
@@ -2838,25 +652,11 @@
     }
   },
   {
-    "id": "viral-none-1",
-    "nameAr": "تايبوجرافي صافي • ضربة هوك بيضاء",
-    "nameEn": "Pure Kinetic • Slam Hook White",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "zoomOutIn",
-      "loop": "heartBeat",
-      "decorator": "none",
-      "bg": "white"
-    }
-  },
-  {
     "id": "viral-none-2",
-    "nameAr": "تايبوجرافي صافي • اندفاع خاطف",
-    "nameEn": "Pure Kinetic • Whip Speed",
+    "nameAr": "سحب خاطف + إمالة",
+    "nameEn": "Whip Speed Skew",
     "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
+    "descriptionAr": "اندفاع جانبي سريع مع إمالة إيقاعية",
     "recipe": {
       "kind": "kinetic",
       "enter": "lightSpeedInRight",
@@ -2866,39 +666,11 @@
     }
   },
   {
-    "id": "viral-none-3",
-    "nameAr": "تايبوجرافي صافي • انفجار تفاعلي",
-    "nameEn": "Pure Kinetic • Jack Tada",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "jackInTheBox",
-      "loop": "tada",
-      "decorator": "none",
-      "bg": "orange"
-    }
-  },
-  {
-    "id": "viral-none-4",
-    "nameAr": "تايبوجرافي صافي • قلب 3D وطفو",
-    "nameEn": "Pure Kinetic • Flip3D Float",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "flipInY",
-      "loop": "float",
-      "decorator": "none",
-      "bg": "dark"
-    }
-  },
-  {
     "id": "viral-none-5",
-    "nameAr": "تايبوجرافي صافي • سقوط جيلي مرن",
-    "nameEn": "Pure Kinetic • Drop Jello",
+    "nameAr": "سقوط جيلي مرن",
+    "nameEn": "Drop Jello",
     "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
+    "descriptionAr": "سقوط من الأعلى مع مرونة جيلي حية",
     "recipe": {
       "kind": "kinetic",
       "enter": "bounceInDown",
@@ -2909,10 +681,10 @@
   },
   {
     "id": "viral-none-6",
-    "nameAr": "تايبوجرافي صافي • تعليق وبندول",
-    "nameEn": "Pure Kinetic • Hang Swing",
+    "nameAr": "تعليق وبندول متأرجح",
+    "nameEn": "Hang Swing",
     "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
+    "descriptionAr": "دخول علوي مع تأرجح بندول سلس",
     "recipe": {
       "kind": "kinetic",
       "enter": "backInDown",
@@ -2923,30 +695,16 @@
   },
   {
     "id": "viral-none-7",
-    "nameAr": "تايبوجرافي صافي • عدسة متوسعة",
-    "nameEn": "Pure Kinetic • Iris Pulse",
+    "nameAr": "عدسة متوسعة + نبض",
+    "nameEn": "Iris Open Pulse",
     "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
+    "descriptionAr": "انفتاح دائري من المركز مع نبضة مستمرة",
     "recipe": {
       "kind": "kinetic",
       "enter": "irisOpen",
       "loop": "pulse",
       "decorator": "none",
       "bg": "dark"
-    }
-  },
-  {
-    "id": "viral-none-8",
-    "nameAr": "تايبوجرافي صافي • ستارة ومطاط",
-    "nameEn": "Pure Kinetic • Curtain Rubber",
-    "category": "viral-captions",
-    "descriptionAr": "تأثير ريلات وتايبوجرافي ثلاثي الأبعاد عالي التباين والحركة",
-    "recipe": {
-      "kind": "kinetic",
-      "enter": "wipeCenter",
-      "loop": "rubberBand",
-      "decorator": "none",
-      "bg": "orange"
     }
   }
 ]
