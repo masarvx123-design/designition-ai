@@ -1,4 +1,4 @@
-import { Moon, Sun, Bot, Layers, Sparkles, Video, Box, Smartphone, Monitor, Volume2, LayoutGrid, Shapes } from 'lucide-react';
+import { Moon, Sun, Bot, Layers, Sparkles, Video, Box, Smartphone, Monitor, Volume2, LayoutGrid, Shapes, Zap } from 'lucide-react';
 
 interface HeaderProps {
   darkMode: boolean;
@@ -17,6 +17,8 @@ interface HeaderProps {
   onToggleUi: () => void;
   stickersOpen: boolean;
   onToggleStickers: () => void;
+  promptMotionOpen: boolean;
+  onTogglePromptMotion: () => void;
   mobileView: boolean;
   onToggleMobileView: () => void;
 }
@@ -38,6 +40,8 @@ export function Header({
   onToggleUi,
   stickersOpen,
   onToggleStickers,
+  promptMotionOpen,
+  onTogglePromptMotion,
   mobileView,
   onToggleMobileView,
 }: HeaderProps) {
@@ -111,6 +115,20 @@ export function Header({
           >
             <Box className="h-4 w-4" />
             <span className="hidden md:inline">مجسمات 3D</span>
+          </button>
+
+          <button
+            type="button"
+            onClick={onTogglePromptMotion}
+            className={`inline-flex h-9 items-center gap-1.5 rounded-xl border px-3 text-xs font-bold transition active:scale-95 focus:outline-none focus:ring-2 focus:ring-[#FF5500] ${
+              promptMotionOpen
+                ? 'border-slate-900 bg-slate-900 text-white dark:border-white dark:bg-white dark:text-slate-900'
+                : 'border-orange-200 bg-orange-50 text-[#FF5500] hover:bg-orange-100 dark:border-orange-900/50 dark:bg-orange-950/40 dark:text-orange-400'
+            }`}
+            title="استوديو Prompt Motion المدمج (120 BPM)"
+          >
+            <Zap className="h-4 w-4" />
+            <span className="hidden lg:inline">Prompt Motion</span>
           </button>
 
           <button

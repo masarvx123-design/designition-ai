@@ -85,6 +85,7 @@ const llmsTxt = `# ديزاينيشن AI (Designition AI) — AI-First Font Libr
 AI agents can open or link directly to generate a 5s Match Cut / Alpha WebM video or access 200 unique SVG vectors (static + animated video):
 - Video Studio (Multi-Scene + Alpha WebM): \`/?studio=1&word=<WORD>&effect=<EFFECT_ID>&font=<FONT_ID>&duration=5&autoExport=1\`
 - 200 Unique Vector Stickers (Static + 12 Video Animations): \`/?stickers=1\`
+- Prompt Motion Engine (120 BPM Continuous Morph): \`/?prompt-motion=1\`
 
 Popular Effect IDs:
 - \`match-cut-classic\`: Newspaper/editorial Match Cut with locked highlighted word (Arabic & English)

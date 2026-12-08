@@ -15,6 +15,7 @@ import { SfxLibraryPanel } from './components/SfxLibraryPanel';
 import { UiArsenalPanel } from './components/UiArsenalPanel';
 import { WritingMotionHero } from './components/WritingMotionHero';
 import { VectorStickersPanel } from './components/VectorStickersPanel';
+import { PromptMotionStudio } from './components/PromptMotionStudio';
 import { toArabicDigits } from './utils/fontLoader';
 
 type SortOption = 'default' | 'weights' | 'alpha';
@@ -47,6 +48,7 @@ export function App() {
   const [sfxOpen, setSfxOpen] = useState<boolean>(() => urlParams.get('sfx') === '1');
   const [uiOpen, setUiOpen] = useState<boolean>(() => urlParams.get('ui') === '1');
   const [stickersOpen, setStickersOpen] = useState<boolean>(() => urlParams.get('stickers') === '1');
+  const [promptMotionOpen, setPromptMotionOpen] = useState<boolean>(() => urlParams.get('prompt-motion') === '1');
   const [studioWord, setStudioWord] = useState<string>(() => urlParams.get('word') || 'مسار');
   const [studioEffect, setStudioEffect] = useState<string>(
     () => urlParams.get('effect') || 'match-cut-classic'
@@ -184,6 +186,7 @@ export function App() {
           setSfxOpen(false);
           setUiOpen(false);
           setStickersOpen(false);
+          setPromptMotionOpen(false);
           setStudioOpen((s) => !s);
         }}
         blenderOpen={blenderOpen}
@@ -192,6 +195,7 @@ export function App() {
           setSfxOpen(false);
           setUiOpen(false);
           setStickersOpen(false);
+          setPromptMotionOpen(false);
           setBlenderOpen((b) => !b);
         }}
         sfxOpen={sfxOpen}
@@ -200,6 +204,7 @@ export function App() {
           setBlenderOpen(false);
           setUiOpen(false);
           setStickersOpen(false);
+          setPromptMotionOpen(false);
           setSfxOpen((x) => !x);
         }}
         uiOpen={uiOpen}
@@ -208,6 +213,7 @@ export function App() {
           setBlenderOpen(false);
           setSfxOpen(false);
           setStickersOpen(false);
+          setPromptMotionOpen(false);
           setUiOpen((u) => !u);
         }}
         stickersOpen={stickersOpen}
@@ -216,7 +222,17 @@ export function App() {
           setBlenderOpen(false);
           setSfxOpen(false);
           setUiOpen(false);
+          setPromptMotionOpen(false);
           setStickersOpen((st) => !st);
+        }}
+        promptMotionOpen={promptMotionOpen}
+        onTogglePromptMotion={() => {
+          setStudioOpen(false);
+          setBlenderOpen(false);
+          setSfxOpen(false);
+          setUiOpen(false);
+          setStickersOpen(false);
+          setPromptMotionOpen((pm) => !pm);
         }}
         mobileView={mobileView}
         onToggleMobileView={() => setMobileView((m) => !m)}
@@ -251,10 +267,19 @@ export function App() {
             setBlenderOpen(false);
             setSfxOpen(false);
             setUiOpen(false);
+            setPromptMotionOpen(false);
             setStickersOpen(true);
           }}
+          onOpenPromptMotion={() => {
+            setStudioOpen(false);
+            setBlenderOpen(false);
+            setSfxOpen(false);
+            setUiOpen(false);
+            setStickersOpen(false);
+            setPromptMotionOpen(true);
+          }}
           studioOpen={studioOpen}
-          blenderOpen={blenderOpen || sfxOpen || uiOpen || stickersOpen}
+          blenderOpen={blenderOpen || sfxOpen || uiOpen || stickersOpen || promptMotionOpen}
         />
 
         {studioOpen && (
@@ -275,6 +300,8 @@ export function App() {
         {uiOpen && <UiArsenalPanel />}
 
         {stickersOpen && <VectorStickersPanel />}
+
+        {promptMotionOpen && <PromptMotionStudio />}
 
         <SearchFilterBar
           searchQuery={searchQuery}

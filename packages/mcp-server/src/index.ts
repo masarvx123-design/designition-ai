@@ -280,5 +280,22 @@ server.tool(
   }
 );
 
+server.tool(
+  'generate_prompt_motion',
+  'Generate a Prompt Motion (120 BPM continuous-transformation) spec & direct studio URL (?prompt-motion=1).',
+  {
+    headline: z.string().describe('Main headline text'),
+    preset: z.enum(['continuous-morph', 'bpm-showreel', 'bento-card-wall', 'editorial-reveal', 'orbit-pulse']).optional(),
+    bpm: z.number().optional(),
+    duration: z.number().optional(),
+  },
+  async ({ headline, preset = 'continuous-morph', bpm = 120, duration = 6 }) => {
+    const url = `https://masarvx123-design.github.io/designition-ai/?prompt-motion=1`;
+    return {
+      content: [{ type: 'text', text: JSON.stringify({ headline, preset, bpm, duration, url }, null, 2) }],
+    };
+  }
+);
+
 const transport = new StdioServerTransport();
 await server.connect(transport);

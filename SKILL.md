@@ -27,7 +27,7 @@ This repository ships **7 ready-to-use AI skills** inside `skills/`:
 4. `skills/rough-sketch-annotations/SKILL.md` — Hand-drawn circles, underlines & arrows
 5. `skills/viral-arabic-captions/SKILL.md` — RTL Arabic word-synced viral captions
 6. `skills/threejs-blender-3d/SKILL.md` — Pure geometry 3D extrusion & Blender Python export
-7. `skills/web-bento-ui-arsenal/SKILL.md` — White + `#FF5500` Bento UI & 150 interactive components
+8. `skills/prompt-motion/SKILL.md` — Continuous-transformation 120 BPM motion (`?prompt-motion=1`)
 
 ## 5. Non-Negotiable Arabic Typography Rules
 - **NEVER** add `letter-spacing` to Arabic text or split Arabic words into individual character animations.
