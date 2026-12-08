@@ -1,4 +1,4 @@
-import { Box, LayoutGrid, Shapes, Sparkles, Video, Volume2, Zap } from 'lucide-react';
+import { Box, LayoutGrid, Shapes, Sparkles, Video, Volume2 } from 'lucide-react';
 import { useEffect, useState } from 'react';
 
 interface WritingMotionHeroProps {
@@ -7,7 +7,6 @@ interface WritingMotionHeroProps {
   onOpenUiArsenal: () => void;
   onOpenSfx: () => void;
   onOpenStickers: () => void;
-  onOpenPromptMotion: () => void;
   studioOpen: boolean;
   blenderOpen: boolean;
 }
@@ -20,7 +19,6 @@ export function WritingMotionHero({
   onOpenUiArsenal,
   onOpenSfx,
   onOpenStickers,
-  onOpenPromptMotion,
   studioOpen,
   blenderOpen,
 }: WritingMotionHeroProps) {
@@ -72,15 +70,6 @@ export function WritingMotionHero({
             >
               <Video className="h-4 w-4" />
               <span>استوديو الفيديو (5 ثوانٍ)</span>
-            </button>
-
-            <button
-              type="button"
-              onClick={onOpenPromptMotion}
-              className="inline-flex items-center gap-1.5 rounded-2xl border border-slate-200 bg-white px-4 py-2.5 text-xs font-bold text-slate-800 transition hover:border-[#FF5500] hover:text-[#FF5500] dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
-            >
-              <Zap className="h-4 w-4 text-[#FF5500]" />
-              <span>Prompt Motion</span>
             </button>
 
             <button

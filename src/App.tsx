@@ -225,15 +225,6 @@ export function App() {
           setPromptMotionOpen(false);
           setStickersOpen((st) => !st);
         }}
-        promptMotionOpen={promptMotionOpen}
-        onTogglePromptMotion={() => {
-          setStudioOpen(false);
-          setBlenderOpen(false);
-          setSfxOpen(false);
-          setUiOpen(false);
-          setStickersOpen(false);
-          setPromptMotionOpen((pm) => !pm);
-        }}
         mobileView={mobileView}
         onToggleMobileView={() => setMobileView((m) => !m)}
       />
@@ -269,14 +260,6 @@ export function App() {
             setUiOpen(false);
             setPromptMotionOpen(false);
             setStickersOpen(true);
-          }}
-          onOpenPromptMotion={() => {
-            setStudioOpen(false);
-            setBlenderOpen(false);
-            setSfxOpen(false);
-            setUiOpen(false);
-            setStickersOpen(false);
-            setPromptMotionOpen(true);
           }}
           studioOpen={studioOpen}
           blenderOpen={blenderOpen || sfxOpen || uiOpen || stickersOpen || promptMotionOpen}
